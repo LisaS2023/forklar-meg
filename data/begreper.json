@@ -149,7 +149,8 @@
       "se_ogsa": [
         "nerver",
         "sovn"
-      ]
+      ],
+      "bilde": "bilder/ord/hjernen.webp?v=3"
     },
     {
       "id": "hjertet",
@@ -166,7 +167,7 @@
         "blod",
         "puls"
       ],
-      "bilde": "bilder/ord/hjertet.webp"
+      "bilde": "bilder/ord/hjertet.webp?v=3"
     },
     {
       "id": "blod",
@@ -213,7 +214,8 @@
       "se_ogsa": [
         "oksygen",
         "blod"
-      ]
+      ],
+      "bilde": "bilder/ord/lungene.webp?v=3"
     },
     {
       "id": "oksygen",
@@ -244,7 +246,7 @@
       "se_ogsa": [
         "naering"
       ],
-      "bilde": "bilder/ord/magen.webp"
+      "bilde": "bilder/ord/magen.webp?v=3"
     },
     {
       "id": "naering",
@@ -355,7 +357,7 @@
         "hjernen",
         "overkropp"
       ],
-      "bilde": "bilder/ord/hode.webp"
+      "bilde": "bilder/ord/hode.webp?v=3"
     },
     {
       "id": "arm",
@@ -372,7 +374,7 @@
         "muskler",
         "ledd"
       ],
-      "bilde": "bilder/ord/arm.webp"
+      "bilde": "bilder/ord/arm.webp?v=3"
     },
     {
       "id": "bein",
@@ -389,7 +391,7 @@
         "muskler",
         "ledd"
       ],
-      "bilde": "bilder/ord/bein.webp"
+      "bilde": "bilder/ord/bein.webp?v=3"
     },
     {
       "id": "overkropp",
@@ -406,7 +408,7 @@
         "organ",
         "hode"
       ],
-      "bilde": "bilder/ord/overkropp.webp"
+      "bilde": "bilder/ord/overkropp.webp?v=3"
     },
     {
       "id": "organ",
@@ -424,7 +426,7 @@
         "lungene",
         "hjernen"
       ],
-      "bilde": "bilder/ord/organ.webp"
+      "bilde": "bilder/ord/organ.webp?v=3"
     },
     {
       "id": "knokkel",
@@ -475,7 +477,8 @@
         "har",
         "negl",
         "sanser"
-      ]
+      ],
+      "bilde": "bilder/ord/hud.webp?v=3"
     },
     {
       "id": "har",
@@ -491,7 +494,7 @@
       "se_ogsa": [
         "hud"
       ],
-      "bilde": "bilder/ord/har.webp"
+      "bilde": "bilder/ord/har.webp?v=3"
     },
     {
       "id": "negl",
@@ -506,7 +509,8 @@
       "eksempel": "Han klipper neglene hver uke.",
       "se_ogsa": [
         "hud"
-      ]
+      ],
+      "bilde": "bilder/ord/negl.webp?v=3"
     },
     {
       "id": "blodarer",
