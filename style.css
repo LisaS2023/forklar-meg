@@ -177,6 +177,13 @@ h2 { font-size: 1.25rem; margin: 24px 0 10px; }
 @supports (height: 100dvh) {
   .bildeboks.oppgave { width: min(100%, calc((100dvh - 240px) * var(--forhold))); }
 }
+/* Større skjerm: tittel og brett tar mer plass, så bildet må være litt lavere */
+@media (min-width: 700px) {
+  .bildeboks.oppgave { width: min(100%, calc((100vh - 330px) * var(--forhold))); }
+  @supports (height: 100dvh) {
+    .bildeboks.oppgave { width: min(100%, calc((100dvh - 330px) * var(--forhold))); }
+  }
+}
 .oppgavemodus .topp { position: static; }
 .oppgavemodus h1 { font-size: 1.4rem; margin-bottom: 8px; }
 .mal {

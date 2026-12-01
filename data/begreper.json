@@ -239,7 +239,8 @@
             }
           ],
           "bilder": [
-            "funksjoner"
+            "funksjoner",
+            "funksjoner-ord"
           ],
           "bilde": "bilder/del-funksjoner.webp"
         }
@@ -2560,6 +2561,91 @@
           "x": 13,
           "y": 68,
           "id": "muskler"
+        }
+      ]
+    },
+    {
+      "id": "funksjoner-ord",
+      "tittel": "Ord og bilder",
+      "tema": "kroppen",
+      "fil": "bilder/funksjoner-ord.webp",
+      "bredde": 900,
+      "hoyde": 1200,
+      "alt": "Tolv små tegninger: mat, en jente som løper, blod, blodårer, puls, oksygen, nerver, en jente som sover, fordøyelse, tarmer, hjertet og lungene.",
+      "punkter": [
+        {
+          "ord": "næring",
+          "x": 16.7,
+          "y": 21.8,
+          "id": "naering"
+        },
+        {
+          "ord": "bevegelse",
+          "form": "en bevegelse",
+          "x": 50.0,
+          "y": 21.8,
+          "id": "bevegelse"
+        },
+        {
+          "ord": "blod",
+          "x": 83.3,
+          "y": 21.8,
+          "id": "blod"
+        },
+        {
+          "ord": "blodårer",
+          "x": 16.7,
+          "y": 46.8,
+          "id": "blodarer"
+        },
+        {
+          "ord": "puls",
+          "form": "en puls",
+          "x": 50.0,
+          "y": 46.8,
+          "id": "puls"
+        },
+        {
+          "ord": "oksygen",
+          "x": 83.3,
+          "y": 46.8,
+          "id": "oksygen"
+        },
+        {
+          "ord": "nerver",
+          "x": 16.7,
+          "y": 71.8,
+          "id": "nerver"
+        },
+        {
+          "ord": "søvn",
+          "x": 50.0,
+          "y": 71.8,
+          "id": "sovn"
+        },
+        {
+          "ord": "fordøyelse",
+          "x": 83.3,
+          "y": 71.8,
+          "id": "fordoyelse"
+        },
+        {
+          "ord": "tarmene",
+          "x": 16.7,
+          "y": 96.8,
+          "id": "tarmene"
+        },
+        {
+          "ord": "hjertet",
+          "x": 50.0,
+          "y": 96.8,
+          "id": "hjertet"
+        },
+        {
+          "ord": "lungene",
+          "x": 83.3,
+          "y": 96.8,
+          "id": "lungene"
         }
       ]
     }
