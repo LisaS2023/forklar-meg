@@ -305,13 +305,13 @@ main .sok input { border: 2px solid var(--aksent); }
 .ovemodus .lesmer { visibility: hidden; }
 
 /* Oppgave: koble ord til forklaring */
-.koble, .sorter { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
-.koble .mal, .sorter .mal {
+.koble { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+.koble .mal {
   position: static; transform: none; width: 100%; height: auto; border-radius: var(--radius);
   font: inherit; color: var(--tekst); text-align: left; background: var(--kort);
   border: 2px dashed var(--aksent); padding: 12px;
 }
-.koble .mal.over, .sorter .mal.over { transform: none; background: #fff3bf; color: #1a1d21; }
+.koble .mal.over { transform: none; background: #fff3bf; color: #1a1d21; }
 .koblekort { display: flex; align-items: center; gap: 12px; }
 .luke {
   flex: none; min-width: 92px; padding: 6px 10px; border-radius: 10px; text-align: center;
@@ -321,11 +321,24 @@ main .sok input { border: 2px solid var(--aksent); }
 .koble .mal.riktig { border: 2px solid #2b8a3e; background: var(--kort); width: 100%; height: auto; }
 .koble .mal.riktig .luke { background: #2b8a3e; border-color: #2b8a3e; color: #fff; }
 
-/* Oppgave: sorter ordene */
-.sorter { grid-template-columns: 1fr 1fr; }
-.sortboks { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; min-height: 120px; }
-.sortboks img { height: 48px; width: auto; max-width: 100%; object-fit: contain; }
-.sortboks strong { font-size: 1rem; line-height: 1.25; }
-.lagt { display: flex; flex-wrap: wrap; gap: 4px; }
-.lapp { background: #2b8a3e; color: #fff; border-radius: 8px; padding: 2px 8px; font-size: .9rem; font-weight: 600; }
-@media (min-width: 700px) { .sorter { grid-template-columns: repeat(3, 1fr); } }
+/* Spill: Ordhopp */
+.spill { position: relative; margin: 0 -16px; }
+.spill canvas { display: block; width: 100%; height: auto; background: #bfe3f7; touch-action: none; }
+@media (min-width: 700px) { .spill { margin: 0; } .spill canvas { border-radius: var(--radius); } }
+.spill-melding {
+  position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
+  background: rgba(255,255,255,.88); color: #1a1d21; text-align: center; font-size: 1.15rem; padding: 12px;
+}
+.spill-melding[hidden] { display: none; }
+.spill-melding p { margin: 4px 0; }
+.spill-melding .stor { font-size: 2rem; font-weight: 800; }
+.pc-hjelp { margin-top: 12px; }
+.spill-knapper { display: flex; gap: 10px; margin-top: 12px; user-select: none; -webkit-user-select: none; }
+.sk {
+  flex: 1; font: inherit; font-size: 1.6rem; font-weight: 700; padding: 18px 0; border-radius: 16px;
+  background: var(--kort); color: var(--tekst); border: 3px solid var(--aksent); touch-action: none; cursor: pointer;
+}
+.sk.hopp { flex: 1.4; background: var(--aksent); color: #fff; font-size: 1.3rem; }
+.sk.trykket { transform: scale(.96); filter: brightness(.9); }
+@media (hover: hover) and (pointer: fine) { .spill-knapper { display: none; } }
+@media not ((hover: hover) and (pointer: fine)) { .pc-hjelp { display: none; } }

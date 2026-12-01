@@ -122,8 +122,8 @@ function visTema(id) {
         <span class="deltekst"><strong>${esc(d.navn)}</strong><small>${esc(d.kort)}</small></span>
         ${d.bilde ? `<img class="delbilde" src="${esc(d.bilde)}" alt="" loading="lazy">` : ''}
       </a></li>`).join('')}</ul>
-      <h2>Oppgave</h2>
-      <ul class="ordliste">${oppgaveLenke(`#/sorter/${esc(id)}`, '🗂️ Sorter ordene', 'Dra ordene til riktig kategori.')}</ul>` : ''}
+      <h2>Spill</h2>
+      <ul class="ordliste">${oppgaveLenke(`#/spill/${esc(id)}`, '🎮 Ordhopp', 'Et spill: hopp opp i blokka med riktig ord.')}</ul>` : ''}
     ${bildeSeksjon(bilder)}
     ${liste.length ? `${deler.length || bilder.length ? `<h2>${deler.length ? 'Flere ord' : 'Ord'}</h2>` : ''}${ordliste(liste)}` : ''}
   `;
@@ -459,44 +459,6 @@ function visKoble(temaId, delId) {
   });
 }
 
-// Oppgave: sorter ordene i riktig del av temaet
-function visSorter(temaId) {
-  const tema = finnTema(temaId);
-  if (!tema || !tema.deler) return visIkkeFunnet();
-  document.title = `Sorter ordene: ${tema.navn} – Forklar meg`;
-  const teller = {};
-  tema.deler.forEach((d) => new Set(delOrd(d)).forEach((o) => { teller[o] = (teller[o] || 0) + 1; }));
-  // Bare ord som hører til én del, to fra hver del
-  const ord = stokk(tema.deler.flatMap((d) =>
-    stokk([...new Set(delOrd(d))].filter((o) => teller[o] === 1).map(finnBegrep).filter(Boolean))
-      .slice(0, 2).map((b) => ({ nokkel: d.id, tekst: b.ord }))));
-  innhold.innerHTML = `
-    ${oppgaveTopp(`<a class="tilbake" href="#/tema/${esc(temaId)}">← ${esc(tema.navn)}</a>`,
-      'Sorter ordene', 'Dra hvert ord til riktig kategori. Du kan også trykke på et ord og så på en kategori.')}
-    <ul class="sorter">${tema.deler.map((d, i) => `
-      <li><button type="button" class="mal sortboks" data-mal="${esc(d.id)}">
-        ${d.bilde ? `<img src="${esc(d.bilde)}" alt="">` : ''}
-        <strong>${i + 1}. ${esc(d.navn)}</strong>
-        <span class="lagt"></span>
-      </button></li>`).join('')}</ul>
-    ${brett(ord.length, ord)}
-  `;
-  document.body.classList.add('oppgavemodus');
-  const boks = innhold.querySelector('.sorter');
-  dragOgSlipp(boks, {
-    total: ord.length,
-    igjen: () => visSorter(temaId),
-    finnMal: (x, y) => malUnder(boks, x, y),
-    vedRiktig: (brikke, mal) => {
-      const lapp = document.createElement('span');
-      lapp.className = 'lapp';
-      lapp.textContent = brikke.textContent;
-      mal.querySelector('.lagt').appendChild(lapp);
-      brikke.remove();
-    },
-  });
-}
-
 function si(tekst) {
   if (!('speechSynthesis' in window)) return;
   speechSynthesis.cancel();
@@ -526,13 +488,14 @@ function visIkkeFunnet() {
 }
 
 function ruter() {
+  if (stoppSpill) stoppSpill();
   document.body.classList.remove('oppgavemodus');
   document.getElementById('hero').hidden = true;
   document.body.classList.remove('forside');
   if ('speechSynthesis' in window) speechSynthesis.cancel();
   const deler = location.hash.replace(/^#\/?/, '').split('/').map(decodeURIComponent);
   if (deler[0] === 'koble' && deler[1] && deler[2]) visKoble(deler[1], deler[2]);
-  else if (deler[0] === 'sorter' && deler[1]) visSorter(deler[1]);
+  else if (deler[0] === 'spill' && deler[1]) visSpill(deler[1]);
   else if (deler[0] === 'tema' && deler[1] && deler[2]) visDel(deler[1], deler[2]);
   else if (deler[0] === 'tema' && deler[1]) visTema(deler[1]);
   else if (deler[0] === 'ord' && deler[1]) visBegrep(deler[1]);
