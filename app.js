@@ -125,7 +125,7 @@ function visTema(id) {
       <h2>Spill</h2>
       <ul class="ordliste">${oppgaveLenke(`#/spill/${esc(id)}`, '🎮 Ordhopp', 'Et spill: hopp opp i blokka med riktig ord.')}</ul>` : ''}
     ${bildeSeksjon(bilder)}
-    ${liste.length ? `${deler.length || bilder.length ? `<h2>${deler.length ? 'Flere ord' : 'Ord'}</h2>` : ''}${ordliste(liste)}` : ''}
+    ${liste.length ? `${deler.length || bilder.length ? `<h2>${deler.length ? esc(tema.flere_navn || 'Flere ord') : 'Ord'}</h2>` : ''}${ordliste(liste)}` : ''}
   `;
 }
 

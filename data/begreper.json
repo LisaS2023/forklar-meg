@@ -250,7 +250,8 @@
         "mobil": "bilder/hero-kroppen-mobil.webp",
         "tekst": "Lær ord om kroppen og hvordan den fungerer",
         "alt": "To elever ser på en skjerm med en kropp, et bein, et hjerte og lunger."
-      }
+      },
+      "flere_navn": "Når kroppen er syk"
     },
     {
       "id": "geografi",
@@ -499,8 +500,9 @@
       ],
       "eksempel": "Hun hadde feber og var hjemme fra skolen.",
       "se_ogsa": [
-        "fastlege",
-        "fravaer"
+        "termometer",
+        "syk",
+        "lege"
       ],
       "bilde": "bilder/ord/feber.webp"
     },
@@ -1991,6 +1993,219 @@
         "puste"
       ],
       "bilde": "bilder/ord/hjernestammen.webp"
+    },
+    {
+      "id": "syk",
+      "ord": "syk",
+      "tema": "kroppen",
+      "kort": "Når kroppen ikke fungerer som den skal.",
+      "forklaring": [
+        "Når du er syk, føler du deg dårlig.",
+        "Du kan ha feber, hoste eller vondt.",
+        "Da må du ofte være hjemme og hvile."
+      ],
+      "eksempel": "Jeg er syk i dag og kan ikke komme på skolen.",
+      "se_ogsa": [
+        "feber",
+        "frisk",
+        "lege"
+      ]
+    },
+    {
+      "id": "frisk",
+      "ord": "frisk",
+      "tema": "kroppen",
+      "kort": "Når kroppen er sunn og ikke syk.",
+      "forklaring": [
+        "Når du er frisk, har du det bra i kroppen.",
+        "Søvn, mat og bevegelse hjelper deg å holde deg frisk."
+      ],
+      "eksempel": "Etter tre dager var han frisk igjen.",
+      "se_ogsa": [
+        "syk",
+        "sovn"
+      ]
+    },
+    {
+      "id": "vondt",
+      "ord": "vondt",
+      "tema": "kroppen",
+      "kort": "Når noe i kroppen gjør vondt, kjenner du smerte.",
+      "forklaring": [
+        "Vi sier «Jeg har vondt i …».",
+        "For eksempel vondt i hodet, magen eller halsen.",
+        "Nervene sender beskjed om smerte til hjernen."
+      ],
+      "eksempel": "Jeg har vondt i magen.",
+      "se_ogsa": [
+        "nerver",
+        "hodepine",
+        "syk"
+      ]
+    },
+    {
+      "id": "hodepine",
+      "ord": "hodepine",
+      "tema": "kroppen",
+      "kort": "Når du har vondt i hodet.",
+      "forklaring": [
+        "Hodepine kan komme av lite søvn eller lite vann.",
+        "Det kan også komme av stress eller sykdom.",
+        "Hvile og vann hjelper ofte."
+      ],
+      "eksempel": "Hun fikk hodepine av den høye musikken.",
+      "se_ogsa": [
+        "vondt",
+        "hode",
+        "sovn"
+      ]
+    },
+    {
+      "id": "forkjolelse",
+      "ord": "forkjølelse",
+      "tema": "kroppen",
+      "kort": "En vanlig sykdom i nesa og halsen.",
+      "forklaring": [
+        "Du blir tett i nesa og nyser.",
+        "Du kan få vondt i halsen og hoste.",
+        "Det går over av seg selv etter noen dager."
+      ],
+      "eksempel": "Mange får forkjølelse om vinteren.",
+      "se_ogsa": [
+        "hoste",
+        "nese",
+        "syk"
+      ]
+    },
+    {
+      "id": "hoste",
+      "ord": "hoste",
+      "tema": "kroppen",
+      "kort": "Når lufta presses hardt og raskt ut av lungene.",
+      "forklaring": [
+        "Kroppen hoster for å rense luftrøret.",
+        "Du hoster ofte når du er forkjølet."
+      ],
+      "eksempel": "Han hostet hele natta.",
+      "se_ogsa": [
+        "lungene",
+        "luftror",
+        "forkjolelse"
+      ]
+    },
+    {
+      "id": "sar",
+      "ord": "sår",
+      "tema": "kroppen",
+      "kort": "Et sted der huden er skadet.",
+      "forklaring": [
+        "Et sår kan komme av et kutt eller et fall.",
+        "Det kan blø litt.",
+        "Vask såret og sett på et plaster."
+      ],
+      "eksempel": "Hun falt og fikk et sår på kneet.",
+      "se_ogsa": [
+        "hud",
+        "blod",
+        "plaster"
+      ]
+    },
+    {
+      "id": "plaster",
+      "ord": "plaster",
+      "tema": "kroppen",
+      "kort": "En liten lapp du setter på et sår.",
+      "forklaring": [
+        "Plasteret holder såret rent.",
+        "Det beskytter mot skitt og bakterier."
+      ],
+      "eksempel": "Kan jeg få et plaster? Jeg har kuttet meg.",
+      "se_ogsa": [
+        "sar",
+        "hud"
+      ]
+    },
+    {
+      "id": "allergi",
+      "ord": "allergi",
+      "tema": "kroppen",
+      "kort": "Når kroppen reagerer på noe som ikke er farlig.",
+      "forklaring": [
+        "Noen er allergiske mot nøtter, pollen eller dyr.",
+        "Du kan få kløe, utslett eller tett nese.",
+        "Noen allergier kan være farlige. Si fra til læreren."
+      ],
+      "eksempel": "Jeg har allergi mot katter.",
+      "se_ogsa": [
+        "hud",
+        "nese",
+        "medisin"
+      ]
+    },
+    {
+      "id": "medisin",
+      "ord": "medisin",
+      "tema": "kroppen",
+      "kort": "Noe du tar for å bli frisk eller få mindre vondt.",
+      "forklaring": [
+        "Medisin kan være tabletter, mikstur eller salve.",
+        "Noen medisiner må du få fra legen.",
+        "Les alltid hvor mye du skal ta."
+      ],
+      "eksempel": "Legen ga meg medisin mot hosten.",
+      "se_ogsa": [
+        "lege",
+        "syk",
+        "frisk"
+      ]
+    },
+    {
+      "id": "vaksine",
+      "ord": "vaksine",
+      "tema": "kroppen",
+      "kort": "En sprøyte som beskytter mot sykdom.",
+      "forklaring": [
+        "Vaksinen lærer kroppen å kjempe mot en sykdom.",
+        "Da blir du ikke så syk, eller ikke syk i det hele tatt.",
+        "I Norge får barn vaksiner på helsestasjonen og skolen."
+      ],
+      "eksempel": "Alle i klassen fikk vaksine i dag.",
+      "se_ogsa": [
+        "syk",
+        "lege"
+      ]
+    },
+    {
+      "id": "termometer",
+      "ord": "termometer",
+      "tema": "kroppen",
+      "kort": "Et apparat som måler hvor varm kroppen er.",
+      "forklaring": [
+        "Du kan måle temperaturen i munnen, under armen eller i øret.",
+        "Over 38 grader betyr at du har feber."
+      ],
+      "eksempel": "Mamma målte feberen med et termometer.",
+      "se_ogsa": [
+        "feber"
+      ],
+      "bilde": "bilder/ord/termometer.webp"
+    },
+    {
+      "id": "lege",
+      "ord": "lege",
+      "tema": "kroppen",
+      "kort": "En person som hjelper deg når du er syk.",
+      "forklaring": [
+        "Legen undersøker kroppen og finner ut hva som er galt.",
+        "I Norge har alle en fastlege.",
+        "Når det haster om kvelden, går du på legevakten."
+      ],
+      "eksempel": "Jeg må gå til legen fordi jeg har vondt i øret.",
+      "se_ogsa": [
+        "fastlege",
+        "legevakt",
+        "medisin"
+      ]
     }
   ],
   "bilder": [
