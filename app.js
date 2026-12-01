@@ -2,7 +2,6 @@
 // Alle ord ligger i data/begreper.json.
 
 const innhold = document.getElementById('innhold');
-const sokefelt = document.getElementById('sok');
 let data = { temaer: [], begreper: [] };
 
 function esc(tekst) {
@@ -24,7 +23,7 @@ function ordliste(liste) {
   ).join('') + '</ul>';
 }
 
-function visForside() {
+function visForside(q = '') {
   document.title = 'Forklar meg';
   document.getElementById('hero').hidden = false;
   innhold.innerHTML = `
@@ -37,9 +36,38 @@ function visForside() {
           <span class="liten">${esc(t.kort)}</span>
         </a></li>`).join('')}
     </ul>
-    <h2>Alle ord (${data.begreper.length})</h2>
-    ${ordliste(sortert(data.begreper))}
+    <h2 id="ordtittel">Finn et ord</h2>
+    <label class="sok">
+      <span class="skjult">Søk etter et ord</span>
+      <input id="sok" type="search" placeholder="🔍 Søk etter et ord …" autocomplete="off" enterkeyhint="search">
+    </label>
+    <div id="treff"></div>
   `;
+  const felt = document.getElementById('sok');
+  felt.value = q;
+  visTreff(q);
+  felt.addEventListener('input', () => {
+    const verdi = felt.value.trim();
+    history.replaceState(null, '', verdi ? '#/sok/' + encodeURIComponent(verdi) : '#/');
+    visTreff(verdi);
+  });
+  felt.addEventListener('keydown', (e) => { if (e.key === 'Enter') felt.blur(); });
+}
+
+function visTreff(q) {
+  const boks = document.getElementById('treff');
+  if (!q) {
+    boks.innerHTML = `<p class="antall">Alle ord (${data.begreper.length})</p>${ordliste(sortert(data.begreper))}`;
+    return;
+  }
+  const n = normaliser(q);
+  const treff = data.begreper.filter((b) =>
+    normaliser(b.ord).includes(n) || normaliser(b.kort).includes(n));
+  // Ord som starter med søket kommer først
+  treff.sort((a, b) =>
+    (normaliser(b.ord).startsWith(n) - normaliser(a.ord).startsWith(n)) ||
+    a.ord.localeCompare(b.ord, 'nb'));
+  boks.innerHTML = `<p class="antall">${treff.length} treff</p>${ordliste(treff)}`;
 }
 
 function visTema(id) {
@@ -288,18 +316,6 @@ function les(b) {
 
 function normaliser(t) { return t.toLowerCase().trim(); }
 
-function visSok(q) {
-  const n = normaliser(q);
-  const treff = data.begreper.filter((b) =>
-    normaliser(b.ord).includes(n) || normaliser(b.kort).includes(n)
-  );
-  // Ord som starter med søket kommer først
-  treff.sort((a, b) =>
-    (normaliser(b.ord).startsWith(n) - normaliser(a.ord).startsWith(n)) ||
-    a.ord.localeCompare(b.ord, 'nb'));
-  innhold.innerHTML = `<h1>Søk: «${esc(q)}»</h1>${ordliste(treff)}`;
-}
-
 function visIkkeFunnet() {
   innhold.innerHTML = '<h1>Fant ikke siden</h1><p><a href="#/">Gå til forsiden</a></p>';
 }
@@ -313,34 +329,20 @@ function ruter() {
   else if (deler[0] === 'ord' && deler[1]) visBegrep(deler[1]);
   else if (deler[0] === 'bilde' && deler[1]) visBilde(deler[1]);
   else if (deler[0] === 'oppgave' && deler[1]) visOppgave(deler[1]);
-  else if (deler[0] === 'sok') visSok(deler.slice(1).join('/'));
+  else if (deler[0] === 'sok') {
+    visForside(deler.slice(1).join('/'));
+    return; // behold plassen på siden
+  }
   else visForside();
   window.scrollTo(0, 0);
 }
 
-sokefelt.addEventListener('input', () => {
-  const q = sokefelt.value.trim();
-  const ny = q ? '#/sok/' + encodeURIComponent(q) : '#/';
-  history.replaceState(null, '', ny);
-  document.getElementById('hero').hidden = true;
-  q ? visSok(q) : visForside();
-});
-sokefelt.addEventListener('keydown', (e) => {
-  if (e.key === 'Enter') sokefelt.blur();
-});
-
-window.addEventListener('hashchange', () => {
-  if (!location.hash.startsWith('#/sok/')) sokefelt.value = '';
-  ruter();
-});
+window.addEventListener('hashchange', ruter);
 
 fetch('data/begreper.json', { cache: 'no-cache' })
   .then((r) => r.json())
   .then((json) => {
     data = json;
-    if (location.hash.startsWith('#/sok/')) {
-      sokefelt.value = decodeURIComponent(location.hash.slice(6));
-    }
     ruter();
   })
   .catch(() => {

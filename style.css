@@ -248,3 +248,8 @@ h2 { font-size: 1.25rem; margin: 24px 0 10px; }
 @media (min-width: 700px) and (max-width: 999px) {
   .hero-tekst { max-width: 680px; margin: 0 auto; }
 }
+
+/* Søk på forsiden */
+main .sok { display: block; margin-bottom: 12px; }
+main .sok input { border: 2px solid var(--aksent); }
+.antall { color: var(--dempet); margin: 4px 0 10px; font-size: 1rem; }
