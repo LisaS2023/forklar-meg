@@ -1,11 +1,238 @@
 {
   "temaer": [
-    { "id": "samfunn", "navn": "Samfunn", "ikon": "🏛️", "kort": "Hvordan Norge styres" },
-    { "id": "skole", "navn": "Skole", "ikon": "🎒", "kort": "Ord du trenger på skolen" },
-    { "id": "hverdag", "navn": "Hverdag", "ikon": "🏠", "kort": "Lege, bank og papirer" },
-    { "id": "arbeid", "navn": "Arbeid og penger", "ikon": "💼", "kort": "Jobb, lønn og skatt" }
+    {
+      "id": "kroppen",
+      "navn": "Kroppen min",
+      "ikon": "🧍",
+      "kort": "Hvordan kroppen virker"
+    },
+    {
+      "id": "samfunn",
+      "navn": "Samfunn",
+      "ikon": "🏛️",
+      "kort": "Hvordan Norge styres"
+    },
+    {
+      "id": "skole",
+      "navn": "Skole",
+      "ikon": "🎒",
+      "kort": "Ord du trenger på skolen"
+    },
+    {
+      "id": "hverdag",
+      "navn": "Hverdag",
+      "ikon": "🏠",
+      "kort": "Lege, bank og papirer"
+    },
+    {
+      "id": "arbeid",
+      "navn": "Arbeid og penger",
+      "ikon": "💼",
+      "kort": "Jobb, lønn og skatt"
+    }
   ],
   "begreper": [
+    {
+      "id": "hjernen",
+      "ord": "hjernen",
+      "tema": "kroppen",
+      "kort": "Kroppens sjef. Den sitter i hodet.",
+      "forklaring": [
+        "Hjernen styrer hele kroppen.",
+        "Du tenker, husker og føler med hjernen.",
+        "Hjernen trenger søvn for å virke godt."
+      ],
+      "eksempel": "Når du lærer noe nytt, jobber hjernen.",
+      "se_ogsa": [
+        "nerver",
+        "sovn"
+      ]
+    },
+    {
+      "id": "hjertet",
+      "ord": "hjertet",
+      "tema": "kroppen",
+      "kort": "En muskel som pumper blod.",
+      "forklaring": [
+        "Hjertet sitter i brystet.",
+        "Det pumper blod rundt i hele kroppen.",
+        "Hjertet slår hele livet, også når du sover."
+      ],
+      "eksempel": "Når du løper, slår hjertet fortere.",
+      "se_ogsa": [
+        "blod",
+        "puls"
+      ]
+    },
+    {
+      "id": "blod",
+      "ord": "blod",
+      "tema": "kroppen",
+      "kort": "Rød væske som går rundt i kroppen.",
+      "forklaring": [
+        "Blodet går i årer.",
+        "Blodet frakter oksygen og mat til hele kroppen.",
+        "Et voksent menneske har ca. 5 liter blod."
+      ],
+      "eksempel": "Han skar seg i fingeren og begynte å blø.",
+      "se_ogsa": [
+        "hjertet",
+        "lungene"
+      ]
+    },
+    {
+      "id": "puls",
+      "ord": "puls",
+      "tema": "kroppen",
+      "kort": "Hvor fort hjertet slår.",
+      "forklaring": [
+        "Pulsen måles i slag per minutt.",
+        "Vanlig puls i ro er 60–100 slag.",
+        "Du kan kjenne pulsen på håndleddet eller halsen."
+      ],
+      "eksempel": "Etter trening var pulsen min 150.",
+      "se_ogsa": [
+        "hjertet"
+      ]
+    },
+    {
+      "id": "lungene",
+      "ord": "lungene",
+      "tema": "kroppen",
+      "kort": "Organene du puster med.",
+      "forklaring": [
+        "Du har to lunger i brystet.",
+        "Lungene tar oksygen fra lufta.",
+        "Røyking skader lungene."
+      ],
+      "eksempel": "Pust dypt inn, så fylles lungene med luft.",
+      "se_ogsa": [
+        "oksygen",
+        "blod"
+      ]
+    },
+    {
+      "id": "oksygen",
+      "ord": "oksygen",
+      "tema": "kroppen",
+      "kort": "En gass i lufta som kroppen trenger.",
+      "forklaring": [
+        "Vi puster inn oksygen.",
+        "Uten oksygen kan vi ikke leve.",
+        "Planter lager oksygen."
+      ],
+      "eksempel": "Det er mindre oksygen høyt oppe på fjellet.",
+      "se_ogsa": [
+        "lungene"
+      ]
+    },
+    {
+      "id": "magen",
+      "ord": "magen",
+      "tema": "kroppen",
+      "kort": "Der maten blir brutt ned.",
+      "forklaring": [
+        "Maten går fra munnen ned til magesekken.",
+        "Så går den videre til tarmene.",
+        "Kroppen tar næring fra maten. Det kalles fordøyelse."
+      ],
+      "eksempel": "Jeg har vondt i magen etter middagen.",
+      "se_ogsa": [
+        "naering"
+      ]
+    },
+    {
+      "id": "naering",
+      "ord": "næring",
+      "tema": "kroppen",
+      "kort": "Det kroppen trenger fra maten.",
+      "forklaring": [
+        "Mat gir kroppen energi og byggesteiner.",
+        "Eksempler: protein, karbohydrater, fett, vitaminer.",
+        "Variert mat gir mest næring."
+      ],
+      "eksempel": "Grønnsaker har mye næring.",
+      "se_ogsa": [
+        "magen"
+      ]
+    },
+    {
+      "id": "skjelettet",
+      "ord": "skjelettet",
+      "tema": "kroppen",
+      "kort": "Alle knoklene i kroppen.",
+      "forklaring": [
+        "Skjelettet holder kroppen oppe.",
+        "Et voksent menneske har 206 knokler.",
+        "Skjelettet beskytter organene, for eksempel hjernen og hjertet."
+      ],
+      "eksempel": "Hun brakk en knokkel i armen.",
+      "se_ogsa": [
+        "muskler"
+      ]
+    },
+    {
+      "id": "muskler",
+      "ord": "muskler",
+      "tema": "kroppen",
+      "kort": "Det som får kroppen til å bevege seg.",
+      "forklaring": [
+        "Musklene sitter festet til skjelettet.",
+        "Når musklene trekker seg sammen, beveger du deg.",
+        "Trening gjør musklene sterkere."
+      ],
+      "eksempel": "Etter trening har jeg vondt i musklene.",
+      "se_ogsa": [
+        "skjelettet",
+        "hjertet"
+      ]
+    },
+    {
+      "id": "nerver",
+      "ord": "nerver",
+      "tema": "kroppen",
+      "kort": "Tråder som sender beskjeder i kroppen.",
+      "forklaring": [
+        "Nervene går fra hjernen ut i hele kroppen.",
+        "De sender beskjeder, for eksempel om smerte.",
+        "Derfor kjenner du det hvis du brenner deg."
+      ],
+      "eksempel": "Nervene sier fra når vannet er for varmt.",
+      "se_ogsa": [
+        "hjernen"
+      ]
+    },
+    {
+      "id": "sovn",
+      "ord": "søvn",
+      "tema": "kroppen",
+      "kort": "Når kroppen hviler om natten.",
+      "forklaring": [
+        "Under søvn hviler kroppen og hjernen.",
+        "Unge trenger 8–10 timer søvn.",
+        "Lite søvn gjør det vanskelig å lære."
+      ],
+      "eksempel": "Jeg fikk god søvn i natt.",
+      "se_ogsa": [
+        "hjernen"
+      ]
+    },
+    {
+      "id": "feber",
+      "ord": "feber",
+      "tema": "kroppen",
+      "kort": "Kroppen er varmere enn vanlig.",
+      "forklaring": [
+        "Vanlig temperatur er ca. 37 grader.",
+        "Over 38 grader er feber.",
+        "Feber betyr ofte at kroppen kjemper mot sykdom."
+      ],
+      "eksempel": "Hun hadde feber og var hjemme fra skolen.",
+      "se_ogsa": [
+        "fastlege",
+        "fravaer"
+      ]
+    },
     {
       "id": "demokrati",
       "ord": "demokrati",
@@ -17,7 +244,10 @@
         "Alle kan si hva de mener."
       ],
       "eksempel": "Norge er et demokrati. Vi har valg hvert fjerde år.",
-      "se_ogsa": ["valg", "stortinget"]
+      "se_ogsa": [
+        "valg",
+        "stortinget"
+      ]
     },
     {
       "id": "valg",
@@ -30,7 +260,11 @@
         "Du kan stemme når du er 18 år."
       ],
       "eksempel": "Det er stortingsvalg i Norge hvert fjerde år.",
-      "se_ogsa": ["demokrati", "parti", "stortinget"]
+      "se_ogsa": [
+        "demokrati",
+        "parti",
+        "stortinget"
+      ]
     },
     {
       "id": "parti",
@@ -43,7 +277,9 @@
         "Partiene vil få stemmer ved valg."
       ],
       "eksempel": "Det er mange partier i Norge.",
-      "se_ogsa": ["valg"]
+      "se_ogsa": [
+        "valg"
+      ]
     },
     {
       "id": "stortinget",
@@ -56,7 +292,11 @@
         "De lager lover og bestemmer hvordan pengene skal brukes."
       ],
       "eksempel": "Stortinget bestemte en ny lov om skolen.",
-      "se_ogsa": ["lov", "regjeringen", "valg"]
+      "se_ogsa": [
+        "lov",
+        "regjeringen",
+        "valg"
+      ]
     },
     {
       "id": "regjeringen",
@@ -69,7 +309,9 @@
         "Regjeringen må følge det Stortinget bestemmer."
       ],
       "eksempel": "Regjeringen vil bruke mer penger på helse.",
-      "se_ogsa": ["stortinget"]
+      "se_ogsa": [
+        "stortinget"
+      ]
     },
     {
       "id": "lov",
@@ -82,7 +324,9 @@
         "Hvis du bryter loven, kan du få straff."
       ],
       "eksempel": "Det er mot loven å kjøre bil uten førerkort.",
-      "se_ogsa": ["stortinget"]
+      "se_ogsa": [
+        "stortinget"
+      ]
     },
     {
       "id": "kommune",
@@ -95,7 +339,9 @@
         "Du bor alltid i en kommune."
       ],
       "eksempel": "Oslo er en kommune.",
-      "se_ogsa": ["fastlege"]
+      "se_ogsa": [
+        "fastlege"
+      ]
     },
     {
       "id": "fravaer",
@@ -108,7 +354,9 @@
         "Har du mer, kan du miste karakteren i faget."
       ],
       "eksempel": "Jeg var syk i to dager. Det er fravær.",
-      "se_ogsa": ["karakter"]
+      "se_ogsa": [
+        "karakter"
+      ]
     },
     {
       "id": "karakter",
@@ -121,7 +369,10 @@
         "Du får karakter i hvert fag."
       ],
       "eksempel": "Jeg fikk 4 i matte.",
-      "se_ogsa": ["vitnemal", "fravaer"]
+      "se_ogsa": [
+        "vitnemal",
+        "fravaer"
+      ]
     },
     {
       "id": "vitnemal",
@@ -134,7 +385,9 @@
         "Du trenger det for å søke jobb eller studier."
       ],
       "eksempel": "Hun sendte vitnemålet sitt til universitetet.",
-      "se_ogsa": ["karakter"]
+      "se_ogsa": [
+        "karakter"
+      ]
     },
     {
       "id": "fastlege",
@@ -147,7 +400,9 @@
         "Du må bestille time først."
       ],
       "eksempel": "Jeg har vondt i halsen. Jeg ringer fastlegen.",
-      "se_ogsa": ["legevakt"]
+      "se_ogsa": [
+        "legevakt"
+      ]
     },
     {
       "id": "legevakt",
@@ -160,7 +415,9 @@
         "Ved fare for liv: ring 113."
       ],
       "eksempel": "Han skadet foten på lørdag og dro til legevakten.",
-      "se_ogsa": ["fastlege"]
+      "se_ogsa": [
+        "fastlege"
+      ]
     },
     {
       "id": "bankid",
@@ -173,7 +430,9 @@
         "Ikke gi koden din til noen."
       ],
       "eksempel": "Jeg logger inn med BankID.",
-      "se_ogsa": ["nav"]
+      "se_ogsa": [
+        "nav"
+      ]
     },
     {
       "id": "nav",
@@ -186,7 +445,10 @@
         "Nettsiden er nav.no."
       ],
       "eksempel": "Hun mistet jobben og kontaktet NAV.",
-      "se_ogsa": ["bankid", "lonn"]
+      "se_ogsa": [
+        "bankid",
+        "lonn"
+      ]
     },
     {
       "id": "skatt",
@@ -199,7 +461,9 @@
         "Du trenger et skattekort når du jobber."
       ],
       "eksempel": "En del av lønnen min går til skatt.",
-      "se_ogsa": ["lonn"]
+      "se_ogsa": [
+        "lonn"
+      ]
     },
     {
       "id": "lonn",
@@ -212,7 +476,9 @@
         "Du betaler skatt av lønnen."
       ],
       "eksempel": "Jeg får lønn den 20. hver måned.",
-      "se_ogsa": ["skatt"]
+      "se_ogsa": [
+        "skatt"
+      ]
     }
   ]
 }

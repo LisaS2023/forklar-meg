@@ -15,7 +15,7 @@ Alle ord ligger i én fil: [`data/begreper.json`](data/begreper.json).
 |---|---|
 | `id` | Kort navn uten mellomrom og uten æøå. Eksempel: `vitnemal` |
 | `ord` | Ordet slik elevene ser det. Eksempel: `vitnemål` |
-| `tema` | Et av temaene: `samfunn`, `skole`, `hverdag`, `arbeid` |
+| `tema` | Et av temaene: `kroppen`, `samfunn`, `skole`, `hverdag`, `arbeid` |
 | `kort` | Én kort setning. Det viktigste. |
 | `forklaring` | 2–4 korte setninger, hver i egne `" "` |
 | `eksempel` | Én setning der ordet brukes |
