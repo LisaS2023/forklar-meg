@@ -2009,7 +2009,8 @@
         "feber",
         "frisk",
         "lege"
-      ]
+      ],
+      "bilde": "bilder/ord/syk.webp"
     },
     {
       "id": "frisk",
@@ -2024,7 +2025,8 @@
       "se_ogsa": [
         "syk",
         "sovn"
-      ]
+      ],
+      "bilde": "bilder/ord/frisk.webp"
     },
     {
       "id": "vondt",
@@ -2041,7 +2043,8 @@
         "nerver",
         "hodepine",
         "syk"
-      ]
+      ],
+      "bilde": "bilder/ord/vondt.webp"
     },
     {
       "id": "hodepine",
@@ -2058,7 +2061,8 @@
         "vondt",
         "hode",
         "sovn"
-      ]
+      ],
+      "bilde": "bilder/ord/hodepine.webp"
     },
     {
       "id": "forkjolelse",
@@ -2075,7 +2079,8 @@
         "hoste",
         "nese",
         "syk"
-      ]
+      ],
+      "bilde": "bilder/ord/forkjolelse.webp"
     },
     {
       "id": "hoste",
@@ -2091,7 +2096,8 @@
         "lungene",
         "luftror",
         "forkjolelse"
-      ]
+      ],
+      "bilde": "bilder/ord/hoste.webp"
     },
     {
       "id": "sar",
@@ -2108,7 +2114,8 @@
         "hud",
         "blod",
         "plaster"
-      ]
+      ],
+      "bilde": "bilder/ord/sar.webp"
     },
     {
       "id": "plaster",
@@ -2123,7 +2130,8 @@
       "se_ogsa": [
         "sar",
         "hud"
-      ]
+      ],
+      "bilde": "bilder/ord/plaster.webp"
     },
     {
       "id": "allergi",
@@ -2140,7 +2148,8 @@
         "hud",
         "nese",
         "medisin"
-      ]
+      ],
+      "bilde": "bilder/ord/allergi.webp"
     },
     {
       "id": "medisin",
@@ -2157,7 +2166,8 @@
         "lege",
         "syk",
         "frisk"
-      ]
+      ],
+      "bilde": "bilder/ord/medisin.webp"
     },
     {
       "id": "vaksine",
@@ -2173,7 +2183,8 @@
       "se_ogsa": [
         "syk",
         "lege"
-      ]
+      ],
+      "bilde": "bilder/ord/vaksine.webp"
     },
     {
       "id": "termometer",
@@ -2205,7 +2216,8 @@
         "fastlege",
         "legevakt",
         "medisin"
-      ]
+      ],
+      "bilde": "bilder/ord/lege.webp"
     }
   ],
   "bilder": [
