@@ -32,6 +32,11 @@
             "knokkel",
             "ledd",
             "muskler"
+          ],
+          "bilder": [
+            "skjelett",
+            "kneledd",
+            "overarm"
           ]
         },
         {
@@ -1235,6 +1240,147 @@
           "form": "en hals",
           "x": 50.5,
           "y": 70.7
+        }
+      ]
+    },
+    {
+      "id": "skjelett",
+      "tittel": "Skjelettet",
+      "tema": "kroppen",
+      "fil": "bilder/skjelett-stor.webp",
+      "bredde": 500,
+      "hoyde": 1056,
+      "alt": "Tegning av et skjelett.",
+      "punkter": [
+        {
+          "ord": "hodeskalle",
+          "form": "en hodeskalle",
+          "x": 50,
+          "y": 6
+        },
+        {
+          "ord": "kragebein",
+          "form": "et kragebein",
+          "x": 33,
+          "y": 19.5
+        },
+        {
+          "ord": "ribbein",
+          "form": "et ribbein",
+          "x": 59,
+          "y": 25
+        },
+        {
+          "ord": "overarmsbein",
+          "form": "et overarmsbein",
+          "x": 75,
+          "y": 30
+        },
+        {
+          "ord": "ryggrad",
+          "form": "en ryggrad",
+          "x": 50,
+          "y": 36
+        },
+        {
+          "ord": "bekken",
+          "form": "et bekken",
+          "x": 36,
+          "y": 44
+        },
+        {
+          "ord": "lårbein",
+          "form": "et lårbein",
+          "x": 65,
+          "y": 60
+        },
+        {
+          "ord": "kneskål",
+          "form": "en kneskål",
+          "x": 37,
+          "y": 70
+        },
+        {
+          "ord": "leggbein",
+          "form": "et leggbein",
+          "x": 64,
+          "y": 82
+        }
+      ]
+    },
+    {
+      "id": "kneledd",
+      "tittel": "Kneet",
+      "tema": "kroppen",
+      "fil": "bilder/kne-stor.webp",
+      "bredde": 600,
+      "hoyde": 851,
+      "alt": "Tegning av kneleddet, sett fra siden.",
+      "punkter": [
+        {
+          "ord": "lårbein",
+          "form": "et lårbein",
+          "x": 45,
+          "y": 20
+        },
+        {
+          "ord": "kneskål",
+          "form": "en kneskål",
+          "x": 89,
+          "y": 40
+        },
+        {
+          "ord": "brusk",
+          "form": "en brusk",
+          "x": 65,
+          "y": 51.5
+        },
+        {
+          "ord": "leggbein",
+          "form": "et leggbein",
+          "x": 60,
+          "y": 75
+        }
+      ]
+    },
+    {
+      "id": "overarm",
+      "tittel": "Muskel i armen",
+      "tema": "kroppen",
+      "fil": "bilder/arm-stor.webp",
+      "bredde": 600,
+      "hoyde": 721,
+      "alt": "Tegning av muskelen i overarmen.",
+      "punkter": [
+        {
+          "ord": "skulder",
+          "form": "en skulder",
+          "x": 82,
+          "y": 15
+        },
+        {
+          "ord": "muskel",
+          "form": "en muskel",
+          "x": 55,
+          "y": 50
+        },
+        {
+          "ord": "sene",
+          "form": "en sene",
+          "x": 35,
+          "y": 80
+        },
+        {
+          "ord": "albue",
+          "form": "en albue",
+          "x": 28,
+          "y": 91
+        },
+        {
+          "ord": "underarm",
+          "form": "en underarm",
+          "x": 8,
+          "y": 70
         }
       ]
     }
