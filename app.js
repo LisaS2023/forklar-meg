@@ -86,7 +86,7 @@ function visTreff(q) {
   const boks = document.getElementById('treff');
   const ord = synligeOrd();
   if (!q) {
-    boks.innerHTML = `<p class="antall">Alle ord (${ord.length})</p>${ordliste(sortert(ord))}`;
+    boks.innerHTML = `<p class="antall">Skriv et ord for å søke blant ${ord.length} ord.</p>`;
     return;
   }
   const n = normaliser(q);
@@ -96,7 +96,9 @@ function visTreff(q) {
   treff.sort((a, b) =>
     (normaliser(b.ord).startsWith(n) - normaliser(a.ord).startsWith(n)) ||
     a.ord.localeCompare(b.ord, 'nb'));
-  boks.innerHTML = `<p class="antall">${treff.length} treff</p>${ordliste(treff)}`;
+  boks.innerHTML = treff.length
+    ? `<p class="antall">${treff.length} treff</p>${ordliste(treff)}`
+    : `<p class="antall">Fant ingen ord. Prøv et annet ord.</p>`;
 }
 
 function visTema(id) {
