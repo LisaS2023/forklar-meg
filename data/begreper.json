@@ -332,7 +332,8 @@
       "se_ogsa": [
         "hjertet",
         "lungene"
-      ]
+      ],
+      "bilde": "bilder/ord/blod.webp"
     },
     {
       "id": "puls",
@@ -347,7 +348,8 @@
       "eksempel": "Etter trening var pulsen min 150.",
       "se_ogsa": [
         "hjertet"
-      ]
+      ],
+      "bilde": "bilder/ord/puls.webp"
     },
     {
       "id": "lungene",
@@ -379,7 +381,8 @@
       "eksempel": "Det er mindre oksygen høyt oppe på fjellet.",
       "se_ogsa": [
         "lungene"
-      ]
+      ],
+      "bilde": "bilder/ord/oksygen.webp"
     },
     {
       "id": "magen",
@@ -410,7 +413,8 @@
       "eksempel": "Grønnsaker har mye næring.",
       "se_ogsa": [
         "magen"
-      ]
+      ],
+      "bilde": "bilder/ord/naering.webp"
     },
     {
       "id": "skjelettet",
@@ -458,7 +462,8 @@
       "eksempel": "Nervene sier fra når vannet er for varmt.",
       "se_ogsa": [
         "hjernen"
-      ]
+      ],
+      "bilde": "bilder/ord/nerver.webp"
     },
     {
       "id": "sovn",
@@ -473,7 +478,8 @@
       "eksempel": "Jeg fikk god søvn i natt.",
       "se_ogsa": [
         "hjernen"
-      ]
+      ],
+      "bilde": "bilder/ord/sovn.webp"
     },
     {
       "id": "feber",
@@ -675,7 +681,8 @@
       "se_ogsa": [
         "blod",
         "hjertet"
-      ]
+      ],
+      "bilde": "bilder/ord/blodarer.webp"
     },
     {
       "id": "puste",
@@ -727,7 +734,8 @@
         "magen",
         "tarmene",
         "naering"
-      ]
+      ],
+      "bilde": "bilder/ord/fordoyelse.webp"
     },
     {
       "id": "tarmene",
@@ -743,7 +751,8 @@
       "se_ogsa": [
         "fordoyelse",
         "magen"
-      ]
+      ],
+      "bilde": "bilder/ord/tarmene.webp"
     },
     {
       "id": "bevegelse",
@@ -759,7 +768,8 @@
       "se_ogsa": [
         "muskler",
         "ledd"
-      ]
+      ],
+      "bilde": "bilder/ord/bevegelse.webp"
     },
     {
       "id": "hodeskalle",
