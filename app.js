@@ -26,8 +26,9 @@ function ordliste(liste) {
 
 function visForside() {
   document.title = 'Forklar meg';
+  document.getElementById('hero').hidden = false;
   innhold.innerHTML = `
-    <h1>Hva vil du lære?</h1>
+    <h2 class="forside-tittel">Hva vil du lære?</h2>
     <ul class="temaer">
       ${data.temaer.map((t) => `
         <li><a class="tema" href="#/tema/${esc(t.id)}">
@@ -305,6 +306,7 @@ function visIkkeFunnet() {
 
 function ruter() {
   document.body.classList.remove('oppgavemodus');
+  document.getElementById('hero').hidden = true;
   if ('speechSynthesis' in window) speechSynthesis.cancel();
   const deler = location.hash.replace(/^#\/?/, '').split('/').map(decodeURIComponent);
   if (deler[0] === 'tema' && deler[1]) visTema(deler[1]);
@@ -320,6 +322,7 @@ sokefelt.addEventListener('input', () => {
   const q = sokefelt.value.trim();
   const ny = q ? '#/sok/' + encodeURIComponent(q) : '#/';
   history.replaceState(null, '', ny);
+  document.getElementById('hero').hidden = true;
   q ? visSok(q) : visForside();
 });
 sokefelt.addEventListener('keydown', (e) => {
