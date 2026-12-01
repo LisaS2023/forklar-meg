@@ -80,9 +80,10 @@ function visTema(id) {
   if (!tema) return visIkkeFunnet();
   document.title = `${tema.navn} – Forklar meg`;
   const deler = tema.deler || [];
-  const iGruppe = new Set(deler.flatMap((d) => d.grupper.flatMap((g) => g.ord)));
+  const iGruppe = new Set(deler.flatMap(delOrd));
+  const iDel = new Set(deler.flatMap((d) => d.bilder || []));
   const liste = sortert(data.begreper.filter((b) => b.tema === id && !iGruppe.has(b.id)));
-  const bilder = (data.bilder || []).filter((b) => b.tema === id);
+  const bilder = (data.bilder || []).filter((b) => b.tema === id && !iDel.has(b.id));
   innhold.innerHTML = `
     <a class="tilbake" href="#/">← Tilbake</a>
     <h1>${esc(tema.ikon)} ${esc(tema.navn)}</h1>
@@ -91,15 +92,7 @@ function visTema(id) {
         <span class="delnr">${i + 1}</span>
         <span><strong>${esc(d.navn)}</strong><small>${esc(d.kort)}</small></span>
       </a></li>`).join('')}</ul>` : ''}
-    ${bilder.length ? `<h2>Bilder</h2><ul class="bildeliste">${bilder.map((b) => `
-      <li><a href="#/bilde/${esc(b.id)}">
-        <img src="${esc(b.fil)}" alt="" loading="lazy">
-        <span>${esc(b.tittel)}<small>${b.punkter.length} ord</small></span>
-      </a></li>`).join('')}</ul>
-      <h2>Oppgaver</h2>
-      <ul class="ordliste">${bilder.map((b) => `
-        <li><a href="#/oppgave/${esc(b.id)}"><strong>✋ Dra ordene: ${esc(b.tittel)}</strong>
-          <span>Dra hvert ord til riktig sted på bildet.</span></a></li>`).join('')}</ul>` : ''}
+    ${bildeSeksjon(bilder)}
     ${liste.length ? `${deler.length || bilder.length ? `<h2>${deler.length ? 'Flere ord' : 'Ord'}</h2>` : ''}${ordliste(liste)}` : ''}
   `;
 }
@@ -114,12 +107,38 @@ function visDel(temaId, delId) {
     <a class="tilbake" href="#/tema/${esc(temaId)}">← ${esc(tema.navn)}</a>
     <h1>${nr}. ${esc(del.navn)}</h1>
     <p class="ingress">${esc(del.kort)}</p>
-    ${del.grupper.map((g) => `
+    ${bildeSeksjon((del.bilder || []).map((b) => (data.bilder || []).find((x) => x.id === b)).filter(Boolean))}
+    ${del.ord ? `${del.bilder ? '<h2>Ord</h2>' : ''}${ordliste(del.ord.map(finnBegrep).filter(Boolean))}` : ''}
+    ${(del.grupper || []).map((g) => `
       <section class="gruppe">
         <h2>${esc(g.navn)}</h2>
         ${ordliste(g.ord.map(finnBegrep).filter(Boolean))}
       </section>`).join('')}
   `;
+}
+
+function delOrd(d) {
+  return [...(d.ord || []), ...(d.grupper || []).flatMap((g) => g.ord)];
+}
+
+// Finn delen et bilde hører til, så tilbake-lenker går riktig sted
+function delForBilde(b) {
+  const tema = finnTema(b.tema);
+  const del = (tema?.deler || []).find((d) => (d.bilder || []).includes(b.id));
+  return del ? { href: `#/tema/${b.tema}/${del.id}`, navn: del.navn } : { href: `#/tema/${b.tema}`, navn: tema ? tema.navn : 'Tilbake' };
+}
+
+function bildeSeksjon(bilder) {
+  if (!bilder.length) return '';
+  return `<h2>Bilder</h2><ul class="bildeliste">${bilder.map((b) => `
+      <li><a href="#/bilde/${esc(b.id)}">
+        <img src="${esc(b.fil)}" alt="" loading="lazy">
+        <span>${esc(b.tittel)}<small>${b.punkter.length} ord</small></span>
+      </a></li>`).join('')}</ul>
+    <h2>Oppgaver</h2>
+    <ul class="ordliste">${bilder.map((b) => `
+      <li><a href="#/oppgave/${esc(b.id)}"><span class="tekst"><strong>✋ Dra ordene: ${esc(b.tittel)}</strong>
+        <span>Dra hvert ord til riktig sted på bildet.</span></span></a></li>`).join('')}</ul>`;
 }
 
 let forrigeHash = '';
@@ -166,7 +185,7 @@ function visBilde(id) {
   const tema = finnTema(b.tema);
   document.title = `${b.tittel} – Forklar meg`;
   innhold.innerHTML = `
-    <a class="tilbake" href="#/tema/${esc(b.tema)}">← ${tema ? esc(tema.navn) : 'Tilbake'}</a>
+    <a class="tilbake" href="${esc(delForBilde(b).href)}">← ${esc(delForBilde(b).navn)}</a>
     <h1>${esc(b.tittel)}</h1>
     <p class="hjelp">Trykk på et tall eller et ord.</p>
     <div class="bildeboks" style="aspect-ratio: ${b.bredde} / ${b.hoyde}">

@@ -10,44 +10,49 @@
         {
           "id": "oppbygning",
           "navn": "Kroppens oppbygning",
-          "kort": "Hva kroppen består av.",
-          "grupper": [
-            {
-              "navn": "Kroppsdeler",
-              "ord": [
-                "hode",
-                "arm",
-                "bein",
-                "overkropp",
-                "organ"
-              ]
-            },
-            {
-              "navn": "Skjelett og muskler",
-              "ord": [
-                "skjelettet",
-                "knokkel",
-                "ledd",
-                "muskler"
-              ]
-            },
-            {
-              "navn": "Hud, hår og negler",
-              "ord": [
-                "hud",
-                "har",
-                "negl"
-              ]
-            },
-            {
-              "navn": "Indre organer",
-              "ord": [
-                "hjertet",
-                "lungene",
-                "hjernen",
-                "magen"
-              ]
-            }
+          "kort": "Kroppsdeler og hva kroppen består av.",
+          "bilder": [
+            "kroppen",
+            "ansiktet"
+          ],
+          "ord": [
+            "hode",
+            "arm",
+            "bein",
+            "overkropp",
+            "organ"
+          ]
+        },
+        {
+          "id": "skjelett",
+          "navn": "Skjelett og muskler",
+          "kort": "Det som holder kroppen oppe og får den til å bevege seg.",
+          "ord": [
+            "skjelettet",
+            "knokkel",
+            "ledd",
+            "muskler"
+          ]
+        },
+        {
+          "id": "hud",
+          "navn": "Hud, hår og negler",
+          "kort": "Det som er ytterst på kroppen.",
+          "ord": [
+            "hud",
+            "har",
+            "negl"
+          ]
+        },
+        {
+          "id": "organer",
+          "navn": "Indre organer",
+          "kort": "De viktige delene inne i kroppen.",
+          "ord": [
+            "hjertet",
+            "lungene",
+            "hjernen",
+            "magen"
           ]
         },
         {

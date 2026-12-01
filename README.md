@@ -80,4 +80,4 @@ Et tema kan ha et bilde i stedet for ikon. Legg bildet i `bilder/` og skriv for 
 
 ## Deler og grupper i et tema
 
-Et tema kan deles opp, slik som «Kroppen min». Under temaet i `data/begreper.json` står `"deler"`. Hver del har `navn`, `kort` og `grupper`. Hver gruppe har et `navn` og en liste med `ord` (id-ene til ordene). Et ord kan stå i flere grupper. Ord i temaet som ikke står i noen gruppe, vises under «Flere ord».
+Et tema kan deles opp, slik som «Kroppen min». Under temaet i `data/begreper.json` står `"deler"`. Hver del har `navn`, `kort` og enten `ord` (en liste med id-er) eller `grupper` (hver med `navn` og `ord`). En del kan også ha `bilder` (id-er fra `"bilder"`), da vises bildene og oppgavene i den delen. Et ord kan stå i flere grupper. Ord i temaet som ikke står i noen gruppe, vises under «Flere ord».
