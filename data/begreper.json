@@ -8,6 +8,13 @@
       "bilde": "bilder/tema-kroppen.webp"
     },
     {
+      "id": "geografi",
+      "navn": "Geografi",
+      "ikon": "🌍",
+      "bilde": "bilder/tema-geografi.webp",
+      "kort": "Jorda, land og natur"
+    },
+    {
       "id": "samfunn",
       "navn": "Samfunn",
       "ikon": "🏛️",
@@ -232,6 +239,224 @@
       "se_ogsa": [
         "fastlege",
         "fravaer"
+      ]
+    },
+    {
+      "id": "kart",
+      "ord": "kart",
+      "tema": "geografi",
+      "kort": "En tegning av et sted, sett ovenfra.",
+      "forklaring": [
+        "Et kart viser land, byer, veier og natur.",
+        "Nord er nesten alltid øverst på kartet.",
+        "Du kan bruke kart på papir eller på mobilen."
+      ],
+      "eksempel": "Vi så på kartet for å finne veien.",
+      "se_ogsa": [
+        "himmelretning",
+        "land"
+      ]
+    },
+    {
+      "id": "himmelretning",
+      "ord": "himmelretning",
+      "tema": "geografi",
+      "kort": "Nord, sør, øst og vest.",
+      "forklaring": [
+        "Det er fire himmelretninger: nord, sør, øst og vest.",
+        "Sola står opp i øst og går ned i vest.",
+        "Nord-Norge ligger langt nord i landet."
+      ],
+      "eksempel": "Bergen ligger vest i Norge.",
+      "se_ogsa": [
+        "kart"
+      ]
+    },
+    {
+      "id": "kontinent",
+      "ord": "kontinent",
+      "tema": "geografi",
+      "kort": "En veldig stor del av jorda med land.",
+      "forklaring": [
+        "Det er sju kontinenter.",
+        "For eksempel Europa, Afrika og Asia.",
+        "Et annet ord for kontinent er verdensdel."
+      ],
+      "eksempel": "Norge ligger i Europa. Europa er et kontinent.",
+      "se_ogsa": [
+        "land",
+        "hav"
+      ]
+    },
+    {
+      "id": "land",
+      "ord": "land",
+      "tema": "geografi",
+      "kort": "Et område med egne grenser og eget styre.",
+      "forklaring": [
+        "Det finnes nesten 200 land i verden.",
+        "Hvert land har grenser, et flagg og en hovedstad.",
+        "Norge er et land."
+      ],
+      "eksempel": "Sverige er et land ved siden av Norge.",
+      "se_ogsa": [
+        "grense",
+        "hovedstad",
+        "kontinent"
+      ]
+    },
+    {
+      "id": "grense",
+      "ord": "grense",
+      "tema": "geografi",
+      "kort": "Linjen mellom to land eller områder.",
+      "forklaring": [
+        "En grense viser hvor et land slutter.",
+        "Norge har grense mot Sverige, Finland og Russland.",
+        "På kartet er grensen ofte en strek."
+      ],
+      "eksempel": "Vi kjørte over grensen til Sverige.",
+      "se_ogsa": [
+        "land"
+      ]
+    },
+    {
+      "id": "hovedstad",
+      "ord": "hovedstad",
+      "tema": "geografi",
+      "kort": "Den viktigste byen i et land.",
+      "forklaring": [
+        "I hovedstaden sitter ofte regjeringen.",
+        "Oslo er hovedstaden i Norge.",
+        "Hvert land har en hovedstad."
+      ],
+      "eksempel": "Stockholm er hovedstaden i Sverige.",
+      "se_ogsa": [
+        "land",
+        "stortinget"
+      ]
+    },
+    {
+      "id": "hav",
+      "ord": "hav",
+      "tema": "geografi",
+      "kort": "Et veldig stort område med saltvann.",
+      "forklaring": [
+        "Havet dekker mesteparten av jorda.",
+        "Vannet i havet er salt.",
+        "Norge ligger ved Nordsjøen og Norskehavet."
+      ],
+      "eksempel": "Båten seilte ut på havet.",
+      "se_ogsa": [
+        "fjord",
+        "oy"
+      ]
+    },
+    {
+      "id": "fjord",
+      "ord": "fjord",
+      "tema": "geografi",
+      "kort": "En lang arm av havet inn i landet.",
+      "forklaring": [
+        "En fjord er smal og lang.",
+        "Ofte er det høye fjell på begge sider.",
+        "Norge har mange kjente fjorder."
+      ],
+      "eksempel": "Sognefjorden er den lengste fjorden i Norge.",
+      "se_ogsa": [
+        "hav",
+        "fjell"
+      ]
+    },
+    {
+      "id": "fjell",
+      "ord": "fjell",
+      "tema": "geografi",
+      "kort": "Et høyt og stort berg.",
+      "forklaring": [
+        "Fjell er mye høyere enn en bakke.",
+        "På toppen kan det ligge snø hele året.",
+        "Mange i Norge går tur på fjellet."
+      ],
+      "eksempel": "Galdhøpiggen er det høyeste fjellet i Norge.",
+      "se_ogsa": [
+        "fjord"
+      ]
+    },
+    {
+      "id": "oy",
+      "ord": "øy",
+      "tema": "geografi",
+      "kort": "Land med vann rundt seg på alle sider.",
+      "forklaring": [
+        "En øy kan være liten eller veldig stor.",
+        "Du kommer dit med båt, ferje eller bro.",
+        "Norge har mange tusen øyer."
+      ],
+      "eksempel": "Vi tok ferja ut til øya.",
+      "se_ogsa": [
+        "hav"
+      ]
+    },
+    {
+      "id": "elv",
+      "ord": "elv",
+      "tema": "geografi",
+      "kort": "Vann som renner i naturen.",
+      "forklaring": [
+        "En elv renner fra fjellet og ned til havet eller en innsjø.",
+        "Vannet i en elv er ferskt, ikke salt.",
+        "Glomma er den lengste elva i Norge."
+      ],
+      "eksempel": "Vi fisket i elva.",
+      "se_ogsa": [
+        "innsjo",
+        "hav"
+      ]
+    },
+    {
+      "id": "innsjo",
+      "ord": "innsjø",
+      "tema": "geografi",
+      "kort": "Et stort område med ferskvann inne på land.",
+      "forklaring": [
+        "En innsjø har land rundt seg.",
+        "Vannet er ikke salt.",
+        "Mjøsa er den største innsjøen i Norge."
+      ],
+      "eksempel": "Om sommeren bader vi i innsjøen.",
+      "se_ogsa": [
+        "elv"
+      ]
+    },
+    {
+      "id": "klima",
+      "ord": "klima",
+      "tema": "geografi",
+      "kort": "Hvordan været pleier å være et sted.",
+      "forklaring": [
+        "Klima er været over mange år.",
+        "Norge har kalde vintre og ganske kalde somre.",
+        "Været er i dag. Klima er over lang tid."
+      ],
+      "eksempel": "Det er varmere klima i Spania enn i Norge.",
+      "se_ogsa": [
+        "vaer"
+      ]
+    },
+    {
+      "id": "vaer",
+      "ord": "vær",
+      "tema": "geografi",
+      "kort": "Hvordan det er ute akkurat nå.",
+      "forklaring": [
+        "Været kan være sol, regn, vind eller snø.",
+        "Været kan endre seg fort.",
+        "Du kan se været på yr.no."
+      ],
+      "eksempel": "I dag er det fint vær.",
+      "se_ogsa": [
+        "klima"
       ]
     },
     {
