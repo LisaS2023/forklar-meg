@@ -221,18 +221,18 @@ h2 { font-size: 1.25rem; margin: 24px 0 10px; }
 .mal.riktig .merke { pointer-events: none; font-size: 0.8rem; padding: 1px 6px; opacity: .92; }
 
 /* Hero på forsiden */
-.hero { background: #0e324a; color: #fff; }
+.hero { background: #0b334e; color: #fff; }
 .hero[hidden] { display: none; }
 .hero-tekst { padding: 22px 16px 18px; }
 .hero h1 { font-size: 2.1rem; line-height: 1.2; margin: 0 0 6px; color: #fff; }
 .hero p { margin: 0; font-size: 1.1rem; line-height: 1.45; color: #d7e6f3; }
 .hero-bilde {
   aspect-ratio: 900 / 500;
-  background: url("bilder/hero-mobil.webp") center / cover no-repeat;
+  background: url("bilder/hero2-mobil.webp") center / cover no-repeat;
 }
 @media (min-width: 1000px) {
   .hero {
-    background: #0e324a url("bilder/hero-bred.webp") right center / cover no-repeat;
+    background: #0b334e url("bilder/hero2-bred.webp") right center / cover no-repeat;
     min-height: clamp(300px, 33.4vw, 480px);
     display: flex; align-items: center;
   }
