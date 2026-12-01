@@ -11,6 +11,8 @@ function esc(tekst) {
 }
 
 function finnTema(id) { return data.temaer.find((t) => t.id === id); }
+// Et merke kan ha "id" når teksten på bildet ikke er lik ordet (f.eks. «pumper blod» → hjertet)
+function ordForPunkt(p) { return (p.id && finnBegrep(p.id)) || finnOrd(p.ord); }
 function finnOrd(ord) { return data.begreper.find((b) => b.ord.toLowerCase() === ord.toLowerCase()); }
 function finnBegrep(id) { return data.begreper.find((b) => b.id === id); }
 function sortert(liste) {
@@ -222,7 +224,7 @@ function visBilde(id) {
         <li><button type="button" data-i="${i}">
           <span class="nr">${i + 1}</span>
           <span class="ordtekst"><strong>${esc(p.ord)}</strong>${p.form ? `<small>${esc(p.form)}</small>` : ''}</span>
-        </button>${finnOrd(p.ord) ? `<a class="lesmer" href="#/ord/${esc(finnOrd(p.ord).id)}">Les mer →</a>` : ''}</li>`).join('')}
+        </button>${ordForPunkt(p) ? `<a class="lesmer" href="#/ord/${esc(ordForPunkt(p).id)}">Les mer →</a>` : ''}</li>`).join('')}
     </ol>
   `;
   const velg = (i) => {

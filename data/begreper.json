@@ -15,12 +15,37 @@
             "kroppen",
             "ansiktet"
           ],
-          "ord": [
-            "hode",
-            "arm",
-            "bein",
-            "overkropp",
-            "organ"
+          "grupper": [
+            {
+              "navn": "Kroppsdeler",
+              "ord": [
+                "hode",
+                "hals",
+                "overkropp",
+                "arm",
+                "hand",
+                "finger",
+                "bein",
+                "kne",
+                "legg",
+                "ankel",
+                "fot",
+                "organ"
+              ]
+            },
+            {
+              "navn": "Ansiktet",
+              "ord": [
+                "panne",
+                "oyenbryn",
+                "oye",
+                "ore",
+                "nese",
+                "kinn",
+                "munn",
+                "hake"
+              ]
+            }
           ]
         },
         {
@@ -72,21 +97,92 @@
           "id": "hud",
           "navn": "Hud, hår og negler",
           "kort": "Det som er ytterst på kroppen.",
-          "ord": [
-            "hud",
-            "har",
+          "bilder": [
+            "hudlag",
+            "harbak",
             "negl"
+          ],
+          "grupper": [
+            {
+              "navn": "Viktige ord",
+              "ord": [
+                "hud",
+                "har",
+                "negl"
+              ]
+            },
+            {
+              "navn": "Lagene i huden",
+              "ord": [
+                "overhuden",
+                "laerhuden",
+                "underhuden"
+              ]
+            },
+            {
+              "navn": "Håret og neglene",
+              "ord": [
+                "nakke",
+                "neglemane",
+                "fingertupp",
+                "finger"
+              ]
+            }
           ]
         },
         {
           "id": "organer",
           "navn": "Indre organer",
           "kort": "De viktige delene inne i kroppen.",
-          "ord": [
-            "hjertet",
-            "lungene",
-            "hjernen",
-            "magen"
+          "bilder": [
+            "organer",
+            "hjerte",
+            "lunger",
+            "hjerne",
+            "magesekk"
+          ],
+          "grupper": [
+            {
+              "navn": "Viktige ord",
+              "ord": [
+                "organ",
+                "hjertet",
+                "lungene",
+                "hjernen",
+                "magen"
+              ]
+            },
+            {
+              "navn": "Hjertet og blodet",
+              "ord": [
+                "blod",
+                "blodarer",
+                "pulsare",
+                "vene"
+              ]
+            },
+            {
+              "navn": "Lungene",
+              "ord": [
+                "luftror",
+                "bronkier"
+              ]
+            },
+            {
+              "navn": "Hjernen",
+              "ord": [
+                "storhjernen",
+                "lillehjernen",
+                "hjernestammen"
+              ]
+            },
+            {
+              "navn": "Magen",
+              "ord": [
+                "spiseror",
+                "tarmene"
+              ]
+            }
           ]
         },
         {
@@ -137,6 +233,9 @@
                 "ledd"
               ]
             }
+          ],
+          "bilder": [
+            "funksjoner"
           ]
         }
       ],
@@ -1358,6 +1457,478 @@
       "se_ogsa": [
         "skatt"
       ]
+    },
+    {
+      "id": "panne",
+      "ord": "panne",
+      "tema": "kroppen",
+      "kort": "Den øverste delen av ansiktet, over øynene.",
+      "forklaring": [
+        "Panna er mellom håret og øyenbrynene.",
+        "Når du tenker hardt, kan du rynke panna."
+      ],
+      "eksempel": "Hun tok hånden på panna. Den var varm.",
+      "se_ogsa": [
+        "oyenbryn",
+        "feber"
+      ]
+    },
+    {
+      "id": "oyenbryn",
+      "ord": "øyenbryn",
+      "tema": "kroppen",
+      "kort": "Hårene over øynene.",
+      "forklaring": [
+        "Du har to øyenbryn.",
+        "De stopper svette og vann fra å renne ned i øynene.",
+        "Vi bruker øyenbrynene til å vise følelser."
+      ],
+      "eksempel": "Han løftet øyenbrynene fordi han ble overrasket.",
+      "se_ogsa": [
+        "oye",
+        "panne"
+      ]
+    },
+    {
+      "id": "oye",
+      "ord": "øye",
+      "tema": "kroppen",
+      "kort": "Det du ser med.",
+      "forklaring": [
+        "Du har to øyne.",
+        "Øynene sender bilder til hjernen.",
+        "Syn er en av de fem sansene."
+      ],
+      "eksempel": "Hun lukket øynene og sovnet.",
+      "se_ogsa": [
+        "sanser",
+        "hjernen"
+      ]
+    },
+    {
+      "id": "ore",
+      "ord": "øre",
+      "tema": "kroppen",
+      "kort": "Det du hører med.",
+      "forklaring": [
+        "Du har to ører, ett på hver side av hodet.",
+        "Ørene fanger opp lyd og sender den til hjernen.",
+        "Hørsel er en av de fem sansene."
+      ],
+      "eksempel": "Musikken var så høy at det gjorde vondt i ørene.",
+      "se_ogsa": [
+        "sanser",
+        "hode"
+      ]
+    },
+    {
+      "id": "nese",
+      "ord": "nese",
+      "tema": "kroppen",
+      "kort": "Det du lukter og puster med.",
+      "forklaring": [
+        "Nesa sitter midt i ansiktet.",
+        "Luft går inn gjennom nesa til lungene.",
+        "Med nesa kjenner du lukt."
+      ],
+      "eksempel": "Jeg er tett i nesa fordi jeg er forkjølet.",
+      "se_ogsa": [
+        "puste",
+        "sanser"
+      ]
+    },
+    {
+      "id": "kinn",
+      "ord": "kinn",
+      "tema": "kroppen",
+      "kort": "Den myke delen av ansiktet ved siden av nesa.",
+      "forklaring": [
+        "Du har to kinn.",
+        "Kinnene kan bli røde når du er kald eller flau."
+      ],
+      "eksempel": "Bestemor ga meg et kyss på kinnet.",
+      "se_ogsa": [
+        "nese",
+        "munn"
+      ]
+    },
+    {
+      "id": "munn",
+      "ord": "munn",
+      "tema": "kroppen",
+      "kort": "Åpningen du spiser og snakker med.",
+      "forklaring": [
+        "I munnen har du tenner og tunge.",
+        "Maten starter fordøyelsen i munnen.",
+        "Du kan også puste gjennom munnen."
+      ],
+      "eksempel": "Ikke snakk med mat i munnen.",
+      "se_ogsa": [
+        "fordoyelse",
+        "sanser"
+      ]
+    },
+    {
+      "id": "hake",
+      "ord": "hake",
+      "tema": "kroppen",
+      "kort": "Den nederste delen av ansiktet.",
+      "forklaring": [
+        "Haka er under munnen.",
+        "Noen menn har skjegg på haka."
+      ],
+      "eksempel": "Han satt med hånden under haka og tenkte.",
+      "se_ogsa": [
+        "munn",
+        "hals"
+      ]
+    },
+    {
+      "id": "hals",
+      "ord": "hals",
+      "tema": "kroppen",
+      "kort": "Delen mellom hodet og overkroppen.",
+      "forklaring": [
+        "Halsen holder hodet.",
+        "I halsen går luftrøret og spiserøret.",
+        "Når du er syk, kan du få vondt i halsen."
+      ],
+      "eksempel": "Jeg har vondt i halsen og hoster.",
+      "se_ogsa": [
+        "luftror",
+        "spiseror",
+        "nakke"
+      ]
+    },
+    {
+      "id": "nakke",
+      "ord": "nakke",
+      "tema": "kroppen",
+      "kort": "Baksiden av halsen.",
+      "forklaring": [
+        "Nakken er bak på halsen.",
+        "Den holder hodet oppe.",
+        "Hvis du sitter lenge med mobilen, kan du få vondt i nakken."
+      ],
+      "eksempel": "Hun masserte nakken etter skolen.",
+      "se_ogsa": [
+        "hals",
+        "ryggrad"
+      ]
+    },
+    {
+      "id": "hand",
+      "ord": "hånd",
+      "tema": "kroppen",
+      "kort": "Delen ytterst på armen.",
+      "forklaring": [
+        "Hånden har fem fingre.",
+        "Du bruker hånden til å ta, holde og skrive.",
+        "Du har to hender."
+      ],
+      "eksempel": "Han vasket hendene før maten.",
+      "se_ogsa": [
+        "finger",
+        "arm"
+      ]
+    },
+    {
+      "id": "finger",
+      "ord": "finger",
+      "tema": "kroppen",
+      "kort": "En av de fem delene ytterst på hånden.",
+      "forklaring": [
+        "Du har fem fingre på hver hånd.",
+        "Tommelen er den tykkeste fingeren.",
+        "Ytterst på fingeren sitter neglen."
+      ],
+      "eksempel": "Hun pekte med fingeren på kartet.",
+      "se_ogsa": [
+        "hand",
+        "negl",
+        "fingertupp"
+      ]
+    },
+    {
+      "id": "kne",
+      "ord": "kne",
+      "tema": "kroppen",
+      "kort": "Leddet midt på beinet.",
+      "forklaring": [
+        "Kneet er mellom låret og leggen.",
+        "Det gjør at du kan bøye beinet.",
+        "Foran på kneet sitter kneskålen."
+      ],
+      "eksempel": "Han falt og slo kneet.",
+      "se_ogsa": [
+        "ledd",
+        "kneskal",
+        "bein"
+      ]
+    },
+    {
+      "id": "legg",
+      "ord": "legg",
+      "tema": "kroppen",
+      "kort": "Delen av beinet mellom kneet og foten.",
+      "forklaring": [
+        "Foran på leggen er det mest knokkel.",
+        "Bak på leggen er det en stor muskel.",
+        "Den kalles leggmuskelen."
+      ],
+      "eksempel": "Etter løpeturen hadde jeg vondt i leggene.",
+      "se_ogsa": [
+        "leggbein",
+        "kne",
+        "ankel"
+      ]
+    },
+    {
+      "id": "ankel",
+      "ord": "ankel",
+      "tema": "kroppen",
+      "kort": "Leddet mellom leggen og foten.",
+      "forklaring": [
+        "Ankelen gjør at du kan bøye foten.",
+        "Det er lett å vrikke ankelen.",
+        "Da blir den hoven og vond."
+      ],
+      "eksempel": "Hun vrikket ankelen i gymtimen.",
+      "se_ogsa": [
+        "fot",
+        "ledd",
+        "legg"
+      ]
+    },
+    {
+      "id": "fot",
+      "ord": "fot",
+      "tema": "kroppen",
+      "kort": "Delen nederst på beinet som du står på.",
+      "forklaring": [
+        "Foten har fem tær.",
+        "Den bærer hele kroppen når du står og går.",
+        "Du har to føtter."
+      ],
+      "eksempel": "Skoene er for små til føttene mine.",
+      "se_ogsa": [
+        "ankel",
+        "bein"
+      ]
+    },
+    {
+      "id": "overhuden",
+      "ord": "overhuden",
+      "tema": "kroppen",
+      "kort": "Det ytterste laget av huden.",
+      "forklaring": [
+        "Overhuden er tynn.",
+        "Den beskytter mot skitt, bakterier og vann.",
+        "Gamle hudceller faller av, og nye kommer hele tiden."
+      ],
+      "eksempel": "Et lite kutt går bare gjennom overhuden.",
+      "se_ogsa": [
+        "hud",
+        "laerhuden"
+      ]
+    },
+    {
+      "id": "laerhuden",
+      "ord": "lærhuden",
+      "tema": "kroppen",
+      "kort": "Det midterste laget av huden.",
+      "forklaring": [
+        "Lærhuden er tykkere enn overhuden.",
+        "Her er blodårer, nerver og svettekjertler.",
+        "Her vokser også hårene fra."
+      ],
+      "eksempel": "Du kjenner smerte fordi det er nerver i lærhuden.",
+      "se_ogsa": [
+        "overhuden",
+        "underhuden",
+        "nerver"
+      ]
+    },
+    {
+      "id": "underhuden",
+      "ord": "underhuden",
+      "tema": "kroppen",
+      "kort": "Det innerste laget av huden.",
+      "forklaring": [
+        "Underhuden har mye fett.",
+        "Fettet holder kroppen varm.",
+        "Det beskytter også mot støt."
+      ],
+      "eksempel": "Underhuden er som en myk pute under huden.",
+      "se_ogsa": [
+        "laerhuden",
+        "hud"
+      ]
+    },
+    {
+      "id": "neglemane",
+      "ord": "neglemåne",
+      "tema": "kroppen",
+      "kort": "Den lyse buen nederst på neglen.",
+      "forklaring": [
+        "Neglemånen er formet som en halvmåne.",
+        "Den er der neglen begynner å vokse."
+      ],
+      "eksempel": "Du ser neglemånen best på tommelen.",
+      "se_ogsa": [
+        "negl"
+      ]
+    },
+    {
+      "id": "fingertupp",
+      "ord": "fingertupp",
+      "tema": "kroppen",
+      "kort": "Det ytterste av fingeren.",
+      "forklaring": [
+        "Fingertuppene har mange nerver.",
+        "Derfor kjenner du veldig godt med dem.",
+        "Fingeravtrykket er på fingertuppen."
+      ],
+      "eksempel": "Hun tok forsiktig på vannet med fingertuppen.",
+      "se_ogsa": [
+        "finger",
+        "negl",
+        "sanser"
+      ]
+    },
+    {
+      "id": "luftror",
+      "ord": "luftrøret",
+      "tema": "kroppen",
+      "kort": "Røret som fører luft ned til lungene.",
+      "forklaring": [
+        "Luftrøret går fra halsen ned i brystet.",
+        "Der deler det seg i to, én til hver lunge.",
+        "Når du puster inn, går lufta gjennom luftrøret."
+      ],
+      "eksempel": "Han satte maten i halsen, og den kom i luftrøret.",
+      "se_ogsa": [
+        "lungene",
+        "bronkier",
+        "puste"
+      ]
+    },
+    {
+      "id": "bronkier",
+      "ord": "bronkier",
+      "tema": "kroppen",
+      "kort": "Små rør inne i lungene.",
+      "forklaring": [
+        "Bronkiene er grener av luftrøret.",
+        "De ser ut som et tre inne i lungene.",
+        "De fører lufta ut i hele lunga."
+      ],
+      "eksempel": "Astma gjør bronkiene trange.",
+      "se_ogsa": [
+        "luftror",
+        "lungene"
+      ]
+    },
+    {
+      "id": "spiseror",
+      "ord": "spiserøret",
+      "tema": "kroppen",
+      "kort": "Røret som fører maten fra munnen til magen.",
+      "forklaring": [
+        "Spiserøret går gjennom halsen og brystet.",
+        "Musklene i spiserøret skyver maten ned.",
+        "Det tar noen sekunder."
+      ],
+      "eksempel": "Maten går ned spiserøret når du svelger.",
+      "se_ogsa": [
+        "magen",
+        "munn",
+        "fordoyelse"
+      ]
+    },
+    {
+      "id": "pulsare",
+      "ord": "pulsåre",
+      "tema": "kroppen",
+      "kort": "En blodåre som fører blod fra hjertet.",
+      "forklaring": [
+        "Pulsårene fører blod med oksygen ut i kroppen.",
+        "Den største pulsåren går rett ut fra hjertet.",
+        "Du kjenner pulsen i en pulsåre."
+      ],
+      "eksempel": "Legen kjente pulsen på pulsåren i håndleddet.",
+      "se_ogsa": [
+        "blodarer",
+        "hjertet",
+        "puls"
+      ]
+    },
+    {
+      "id": "vene",
+      "ord": "vene",
+      "tema": "kroppen",
+      "kort": "En blodåre som fører blod tilbake til hjertet.",
+      "forklaring": [
+        "Venene fører blod som har brukt opp oksygenet.",
+        "På tegninger er venene ofte blå.",
+        "Du kan se noen vener under huden."
+      ],
+      "eksempel": "Når du tar blodprøve, tar de blod fra en vene.",
+      "se_ogsa": [
+        "blodarer",
+        "pulsare",
+        "hjertet"
+      ]
+    },
+    {
+      "id": "storhjernen",
+      "ord": "storhjernen",
+      "tema": "kroppen",
+      "kort": "Den største delen av hjernen.",
+      "forklaring": [
+        "Storhjernen ligger øverst i hodet.",
+        "Her tenker du, husker og lærer.",
+        "Den styrer også bevegelsene dine."
+      ],
+      "eksempel": "Når du løser en matteoppgave, jobber storhjernen.",
+      "se_ogsa": [
+        "hjernen",
+        "lillehjernen"
+      ]
+    },
+    {
+      "id": "lillehjernen",
+      "ord": "lillehjernen",
+      "tema": "kroppen",
+      "kort": "En liten del bak og under storhjernen.",
+      "forklaring": [
+        "Lillehjernen hjelper deg med balansen.",
+        "Den gjør at bevegelsene blir rolige og riktige.",
+        "For eksempel når du sykler eller danser."
+      ],
+      "eksempel": "Lillehjernen gjør at du ikke faller når du går.",
+      "se_ogsa": [
+        "hjernen",
+        "storhjernen",
+        "bevegelse"
+      ]
+    },
+    {
+      "id": "hjernestammen",
+      "ord": "hjernestammen",
+      "tema": "kroppen",
+      "kort": "Delen nederst i hjernen, som går ned i ryggen.",
+      "forklaring": [
+        "Hjernestammen kobler hjernen til ryggmargen.",
+        "Den styrer pust og hjerteslag.",
+        "Den jobber hele tiden, også når du sover."
+      ],
+      "eksempel": "Hjernestammen passer på at du puster når du sover.",
+      "se_ogsa": [
+        "hjernen",
+        "ryggrad",
+        "puste"
+      ]
     }
   ],
   "bilder": [
@@ -1653,6 +2224,327 @@
           "form": "en underarm",
           "x": 8,
           "y": 70
+        }
+      ]
+    },
+    {
+      "id": "hudlag",
+      "tittel": "Lagene i huden",
+      "tema": "kroppen",
+      "fil": "bilder/hud-lag.webp",
+      "bredde": 600,
+      "hoyde": 509,
+      "alt": "Tegning av et stykke hud sett fra siden, med tre lag.",
+      "punkter": [
+        {
+          "ord": "overhuden",
+          "form": "overhuden",
+          "x": 40,
+          "y": 38
+        },
+        {
+          "ord": "lærhuden",
+          "form": "lærhuden",
+          "x": 40,
+          "y": 62
+        },
+        {
+          "ord": "underhuden",
+          "form": "underhuden",
+          "x": 40,
+          "y": 88
+        }
+      ]
+    },
+    {
+      "id": "harbak",
+      "tittel": "Hår",
+      "tema": "kroppen",
+      "fil": "bilder/har-bak.webp",
+      "bredde": 600,
+      "hoyde": 681,
+      "alt": "Tegning av en jente sett bakfra, med hestehale.",
+      "punkter": [
+        {
+          "ord": "hår",
+          "form": "et hår",
+          "x": 36,
+          "y": 18,
+          "id": "har"
+        },
+        {
+          "ord": "hårstrikk",
+          "form": "en hårstrikk",
+          "x": 50,
+          "y": 49
+        },
+        {
+          "ord": "hestehale",
+          "form": "en hestehale",
+          "x": 50,
+          "y": 80
+        },
+        {
+          "ord": "øre",
+          "form": "et øre",
+          "x": 24,
+          "y": 40
+        },
+        {
+          "ord": "nakke",
+          "form": "en nakke",
+          "x": 34,
+          "y": 65
+        },
+        {
+          "ord": "skulder",
+          "form": "en skulder",
+          "x": 12,
+          "y": 88
+        }
+      ]
+    },
+    {
+      "id": "negl",
+      "tittel": "Neglen",
+      "tema": "kroppen",
+      "fil": "bilder/negl-stor.webp",
+      "bredde": 460,
+      "hoyde": 900,
+      "alt": "Tegning av en finger med negl, sett ovenfra.",
+      "punkter": [
+        {
+          "ord": "negl",
+          "form": "en negl",
+          "x": 50,
+          "y": 22
+        },
+        {
+          "ord": "neglemåne",
+          "form": "en neglemåne",
+          "x": 50,
+          "y": 38
+        },
+        {
+          "ord": "fingertupp",
+          "form": "en fingertupp",
+          "x": 85,
+          "y": 12
+        },
+        {
+          "ord": "finger",
+          "form": "en finger",
+          "x": 50,
+          "y": 80
+        }
+      ]
+    },
+    {
+      "id": "organer",
+      "tittel": "Organer i kroppen",
+      "tema": "kroppen",
+      "fil": "bilder/organer-jente.webp",
+      "bredde": 600,
+      "hoyde": 837,
+      "alt": "Tegning av en jente der du ser hjertet, lungene og magen inne i kroppen.",
+      "punkter": [
+        {
+          "ord": "hjernen",
+          "form": "hjernen",
+          "x": 50,
+          "y": 6
+        },
+        {
+          "ord": "spiserøret",
+          "form": "spiserøret",
+          "x": 48,
+          "y": 48,
+          "id": "spiseror"
+        },
+        {
+          "ord": "hjertet",
+          "form": "hjertet",
+          "x": 53,
+          "y": 60
+        },
+        {
+          "ord": "lungene",
+          "form": "lungene",
+          "x": 26,
+          "y": 62
+        },
+        {
+          "ord": "magen",
+          "form": "magen",
+          "x": 56,
+          "y": 83
+        }
+      ]
+    },
+    {
+      "id": "hjerte",
+      "tittel": "Hjertet",
+      "tema": "kroppen",
+      "fil": "bilder/hjerte-stor.webp",
+      "bredde": 600,
+      "hoyde": 826,
+      "alt": "Tegning av et hjerte med blodårer.",
+      "punkter": [
+        {
+          "ord": "hjertet",
+          "form": "hjertet",
+          "x": 50,
+          "y": 66
+        },
+        {
+          "ord": "pulsåre",
+          "form": "en pulsåre",
+          "x": 57,
+          "y": 16,
+          "id": "pulsare"
+        },
+        {
+          "ord": "vene",
+          "form": "en vene",
+          "x": 28,
+          "y": 12
+        }
+      ]
+    },
+    {
+      "id": "lunger",
+      "tittel": "Lungene",
+      "tema": "kroppen",
+      "fil": "bilder/lunger-stor.webp",
+      "bredde": 600,
+      "hoyde": 611,
+      "alt": "Tegning av lungene og luftrøret.",
+      "punkter": [
+        {
+          "ord": "luftrøret",
+          "form": "luftrøret",
+          "x": 50,
+          "y": 12,
+          "id": "luftror"
+        },
+        {
+          "ord": "bronkier",
+          "form": "bronkier",
+          "x": 36,
+          "y": 45
+        },
+        {
+          "ord": "lungene",
+          "form": "lungene",
+          "x": 12,
+          "y": 76
+        }
+      ]
+    },
+    {
+      "id": "hjerne",
+      "tittel": "Hjernen",
+      "tema": "kroppen",
+      "fil": "bilder/hjerne-stor.webp",
+      "bredde": 600,
+      "hoyde": 540,
+      "alt": "Tegning av en hjerne sett fra siden.",
+      "punkter": [
+        {
+          "ord": "storhjernen",
+          "form": "storhjernen",
+          "x": 40,
+          "y": 30
+        },
+        {
+          "ord": "lillehjernen",
+          "form": "lillehjernen",
+          "x": 73,
+          "y": 77
+        },
+        {
+          "ord": "hjernestammen",
+          "form": "hjernestammen",
+          "x": 57,
+          "y": 88
+        }
+      ]
+    },
+    {
+      "id": "magesekk",
+      "tittel": "Magen",
+      "tema": "kroppen",
+      "fil": "bilder/magesekk-stor.webp",
+      "bredde": 600,
+      "hoyde": 642,
+      "alt": "Tegning av magesekken.",
+      "punkter": [
+        {
+          "ord": "spiserøret",
+          "form": "spiserøret",
+          "x": 45,
+          "y": 8,
+          "id": "spiseror"
+        },
+        {
+          "ord": "magesekken",
+          "form": "magesekken",
+          "x": 70,
+          "y": 50,
+          "id": "magen"
+        },
+        {
+          "ord": "tarmen",
+          "form": "tarmen",
+          "x": 6,
+          "y": 88,
+          "id": "tarmene"
+        }
+      ]
+    },
+    {
+      "id": "funksjoner",
+      "tittel": "Hva gjør organene?",
+      "tema": "kroppen",
+      "fil": "bilder/organer-jente.webp",
+      "bredde": 600,
+      "hoyde": 837,
+      "alt": "Tegning av en jente der du ser hjertet, lungene og magen inne i kroppen.",
+      "punkter": [
+        {
+          "ord": "tenker og styrer",
+          "form": "hjernen",
+          "x": 50,
+          "y": 6,
+          "id": "hjernen"
+        },
+        {
+          "ord": "pumper blod",
+          "form": "hjertet",
+          "x": 53,
+          "y": 60,
+          "id": "hjertet"
+        },
+        {
+          "ord": "tar opp oksygen",
+          "form": "lungene",
+          "x": 26,
+          "y": 62,
+          "id": "lungene"
+        },
+        {
+          "ord": "bryter ned maten",
+          "form": "magen",
+          "x": 56,
+          "y": 83,
+          "id": "fordoyelse"
+        },
+        {
+          "ord": "beveger armen",
+          "form": "musklene",
+          "x": 13,
+          "y": 68,
+          "id": "muskler"
         }
       ]
     }

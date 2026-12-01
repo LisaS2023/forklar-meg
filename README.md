@@ -70,6 +70,7 @@ Bildene ligger i mappen `bilder/`. I `data/begreper.json`, under `"bilder"`, st�
 Hvert merke har:
 - `ord`: ordet, for eksempel `nese`
 - `form`: ordet med en/et, for eksempel `en nese`
+- `id` (kan sløyfes): id-en til ordet som «Les mer» skal gå til, hvis teksten på merket ikke er det samme som ordet. Eksempel: merket `pumper blod` har `"id": "hjertet"`.
 - `x` og `y`: hvor på bildet merket står, i prosent. `x: 0` er helt til venstre, `x: 100` helt til høyre. `y: 0` er øverst, `y: 100` nederst.
 
 Tips: Prøv deg fram med `x` og `y`, og se på siden etterpå.
