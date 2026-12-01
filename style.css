@@ -112,3 +112,55 @@ h2 { font-size: 1.25rem; margin: 24px 0 10px; }
 }
 
 .bunn { text-align: center; color: var(--dempet); font-size: 0.9rem; padding: 24px 16px 40px; }
+
+/* Bilder med merker */
+.bildeliste { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.bildeliste a {
+  display: block; text-decoration: none; color: var(--tekst);
+  background: var(--kort); border: 1px solid var(--kant); border-radius: var(--radius);
+  padding: 10px; text-align: center;
+}
+.bildeliste img { width: 100%; height: 140px; object-fit: contain; display: block; }
+.bildeliste span { display: block; font-weight: 700; margin-top: 6px; }
+.bildeliste small { display: block; font-weight: 400; color: var(--dempet); font-size: 0.9rem; }
+
+.hjelp { color: var(--dempet); margin: -8px 0 12px; font-size: 1rem; }
+.bildeboks {
+  position: relative; width: 100%; max-width: 480px; margin: 0 auto;
+  background: #fff; border-radius: var(--radius); border: 1px solid var(--kant);
+}
+.bildeboks img { width: 100%; height: 100%; display: block; }
+.punkt {
+  position: absolute; transform: translate(-50%, -50%);
+  width: 32px; height: 32px; border-radius: 50%;
+  border: 2px solid #fff; background: var(--aksent); color: #fff;
+  font: 700 0.95rem/1 system-ui, sans-serif; padding: 0; cursor: pointer;
+  box-shadow: 0 1px 4px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark) { .punkt { background: #1f5f8b; } }
+.punkt.aktiv { background: #d9480f; transform: translate(-50%, -50%) scale(1.2); z-index: 2; }
+.punkt .merke {
+  display: none; position: absolute; left: 50%; bottom: calc(100% + 6px); transform: translateX(-50%);
+  background: #1a1d21; color: #fff; padding: 4px 10px; border-radius: 8px;
+  font-size: 1rem; font-weight: 600; white-space: nowrap;
+}
+.punkt.aktiv .merke { display: block; }
+
+.ovebryter { display: flex; align-items: center; gap: 8px; margin: 16px 0 8px; font-size: 1.05rem; }
+.ovebryter input { width: 22px; height: 22px; }
+.merkeliste { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.merkeliste button {
+  width: 100%; display: flex; align-items: center; gap: 10px; text-align: left;
+  background: var(--kort); color: var(--tekst); border: 1px solid var(--kant); border-radius: 12px;
+  padding: 10px; font: inherit; cursor: pointer;
+}
+.merkeliste .nr {
+  flex: none; width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center;
+  background: var(--aksent); color: #fff; font-size: 0.9rem; font-weight: 700;
+}
+@media (prefers-color-scheme: dark) { .merkeliste .nr { background: #1f5f8b; } }
+.merkeliste strong { display: block; font-size: 1.1rem; line-height: 1.2; }
+.merkeliste small { display: block; color: var(--dempet); font-size: 0.85rem; }
+.merkeliste button.aktiv { border-color: #d9480f; box-shadow: 0 0 0 2px #d9480f inset; }
+.merkeliste button.aktiv .nr { background: #d9480f; }
+.ovemodus button:not(.vist) .ordtekst { visibility: hidden; }

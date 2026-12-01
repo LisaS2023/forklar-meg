@@ -480,5 +480,161 @@
         "skatt"
       ]
     }
+  ],
+  "bilder": [
+    {
+      "id": "kroppen",
+      "tittel": "Kroppen",
+      "tema": "kroppen",
+      "fil": "bilder/kropp.webp",
+      "bredde": 800,
+      "hoyde": 1603,
+      "alt": "Tegning av en ung jente som står med armene litt ut.",
+      "punkter": [
+        {
+          "ord": "hode",
+          "form": "et hode",
+          "x": 50.0,
+          "y": 3.7
+        },
+        {
+          "ord": "hals",
+          "form": "en hals",
+          "x": 50.0,
+          "y": 16.3
+        },
+        {
+          "ord": "skulder",
+          "form": "en skulder",
+          "x": 27.1,
+          "y": 19.8
+        },
+        {
+          "ord": "arm",
+          "form": "en arm",
+          "x": 21.0,
+          "y": 32.4
+        },
+        {
+          "ord": "albue",
+          "form": "en albue",
+          "x": 81.9,
+          "y": 36.8
+        },
+        {
+          "ord": "hånd",
+          "form": "en hånd",
+          "x": 7.9,
+          "y": 50.2
+        },
+        {
+          "ord": "finger",
+          "form": "en finger",
+          "x": 95.6,
+          "y": 51.5
+        },
+        {
+          "ord": "mage",
+          "form": "en mage",
+          "x": 50.0,
+          "y": 37.9
+        },
+        {
+          "ord": "kne",
+          "form": "et kne",
+          "x": 34.0,
+          "y": 72.7
+        },
+        {
+          "ord": "legg",
+          "form": "en legg",
+          "x": 63.7,
+          "y": 85.7
+        },
+        {
+          "ord": "ankel",
+          "form": "en ankel",
+          "x": 67.5,
+          "y": 93.9
+        },
+        {
+          "ord": "fot",
+          "form": "en fot",
+          "x": 27.1,
+          "y": 98.0
+        }
+      ]
+    },
+    {
+      "id": "ansiktet",
+      "tittel": "Ansiktet",
+      "tema": "kroppen",
+      "fil": "bilder/ansikt.webp",
+      "bredde": 800,
+      "hoyde": 847,
+      "alt": "Tegning av ansiktet til en ung jente.",
+      "punkter": [
+        {
+          "ord": "hår",
+          "form": "et hår",
+          "x": 50.5,
+          "y": 6.7
+        },
+        {
+          "ord": "panne",
+          "form": "en panne",
+          "x": 50.1,
+          "y": 20.5
+        },
+        {
+          "ord": "øyenbryn",
+          "form": "et øyenbryn",
+          "x": 40.2,
+          "y": 27.4
+        },
+        {
+          "ord": "øye",
+          "form": "et øye",
+          "x": 59.5,
+          "y": 33.3
+        },
+        {
+          "ord": "øre",
+          "form": "et øre",
+          "x": 27.4,
+          "y": 39.1
+        },
+        {
+          "ord": "nese",
+          "form": "en nese",
+          "x": 50.1,
+          "y": 42.3
+        },
+        {
+          "ord": "kinn",
+          "form": "et kinn",
+          "x": 37.7,
+          "y": 45.6
+        },
+        {
+          "ord": "munn",
+          "form": "en munn",
+          "x": 50.1,
+          "y": 51.4
+        },
+        {
+          "ord": "hake",
+          "form": "en hake",
+          "x": 50.1,
+          "y": 61.0
+        },
+        {
+          "ord": "hals",
+          "form": "en hals",
+          "x": 50.5,
+          "y": 70.7
+        }
+      ]
+    }
   ]
 }

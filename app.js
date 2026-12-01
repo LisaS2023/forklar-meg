@@ -46,9 +46,15 @@ function visTema(id) {
   if (!tema) return visIkkeFunnet();
   document.title = `${tema.navn} – Forklar meg`;
   const liste = sortert(data.begreper.filter((b) => b.tema === id));
+  const bilder = (data.bilder || []).filter((b) => b.tema === id);
   innhold.innerHTML = `
     <a class="tilbake" href="#/">← Tilbake</a>
     <h1>${esc(tema.ikon)} ${esc(tema.navn)}</h1>
+    ${bilder.length ? `<h2>Bilder</h2><ul class="bildeliste">${bilder.map((b) => `
+      <li><a href="#/bilde/${esc(b.id)}">
+        <img src="${esc(b.fil)}" alt="" loading="lazy">
+        <span>${esc(b.tittel)}<small>${b.punkter.length} ord</small></span>
+      </a></li>`).join('')}</ul><h2>Ord</h2>` : ''}
     ${ordliste(liste)}
   `;
 }
@@ -73,6 +79,55 @@ function visBegrep(id) {
   `;
   const knapp = innhold.querySelector('.lytt');
   if (knapp) knapp.addEventListener('click', () => les(b));
+}
+
+function visBilde(id) {
+  const b = (data.bilder || []).find((x) => x.id === id);
+  if (!b) return visIkkeFunnet();
+  const tema = finnTema(b.tema);
+  document.title = `${b.tittel} – Forklar meg`;
+  innhold.innerHTML = `
+    <a class="tilbake" href="#/tema/${esc(b.tema)}">← ${tema ? esc(tema.navn) : 'Tilbake'}</a>
+    <h1>${esc(b.tittel)}</h1>
+    <p class="hjelp">Trykk på et tall eller et ord.</p>
+    <div class="bildeboks" style="aspect-ratio: ${b.bredde} / ${b.hoyde}">
+      <img src="${esc(b.fil)}" alt="${esc(b.alt || b.tittel)}" width="${b.bredde}" height="${b.hoyde}">
+      ${b.punkter.map((p, i) => `
+        <button type="button" class="punkt" data-i="${i}" style="left:${p.x}%;top:${p.y}%"
+          aria-label="${i + 1}: ${esc(p.ord)}">${i + 1}<span class="merke">${esc(p.ord)}</span></button>`).join('')}
+    </div>
+    <label class="ovebryter"><input type="checkbox" id="ove"> Øv: skjul ordene</label>
+    <ol class="merkeliste">
+      ${b.punkter.map((p, i) => `
+        <li><button type="button" data-i="${i}">
+          <span class="nr">${i + 1}</span>
+          <span class="ordtekst"><strong>${esc(p.ord)}</strong>${p.form ? `<small>${esc(p.form)}</small>` : ''}</span>
+        </button></li>`).join('')}
+    </ol>
+  `;
+  const velg = (i) => {
+    innhold.querySelectorAll('[data-i]').forEach((el) =>
+      el.classList.toggle('aktiv', el.dataset.i === String(i)));
+    innhold.querySelector(`.merkeliste [data-i="${i}"]`).classList.add('vist');
+    si(b.punkter[i].ord);
+  };
+  innhold.querySelectorAll('[data-i]').forEach((el) =>
+    el.addEventListener('click', () => velg(el.dataset.i)));
+  innhold.querySelector('#ove').addEventListener('change', (e) => {
+    innhold.querySelector('.merkeliste').classList.toggle('ovemodus', e.target.checked);
+    innhold.querySelectorAll('.vist').forEach((el) => el.classList.remove('vist'));
+  });
+}
+
+function si(tekst) {
+  if (!('speechSynthesis' in window)) return;
+  speechSynthesis.cancel();
+  const ytring = new SpeechSynthesisUtterance(tekst);
+  ytring.lang = 'nb-NO';
+  ytring.rate = 0.85;
+  const stemme = speechSynthesis.getVoices().find((v) => /^(nb|no|nn)/i.test(v.lang));
+  if (stemme) ytring.voice = stemme;
+  speechSynthesis.speak(ytring);
 }
 
 function les(b) {
@@ -109,6 +164,7 @@ function ruter() {
   const deler = location.hash.replace(/^#\/?/, '').split('/').map(decodeURIComponent);
   if (deler[0] === 'tema' && deler[1]) visTema(deler[1]);
   else if (deler[0] === 'ord' && deler[1]) visBegrep(deler[1]);
+  else if (deler[0] === 'bilde' && deler[1]) visBilde(deler[1]);
   else if (deler[0] === 'sok') visSok(deler.slice(1).join('/'));
   else visForside();
   window.scrollTo(0, 0);

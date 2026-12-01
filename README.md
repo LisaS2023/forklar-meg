@@ -60,3 +60,14 @@ Legg til et tema øverst i `data/begreper.json`, under `"temaer"`:
 ## Teknisk
 
 Ren HTML, CSS og JavaScript. Ingen byggesteg. Publiseres med GitHub Pages fra `main`.
+
+## Bilder med merker
+
+Bildene ligger i mappen `bilder/`. I `data/begreper.json`, under `"bilder"`, står hvor merkene skal være.
+
+Hvert merke har:
+- `ord`: ordet, for eksempel `nese`
+- `form`: ordet med en/et, for eksempel `en nese`
+- `x` og `y`: hvor på bildet merket står, i prosent. `x: 0` er helt til venstre, `x: 100` helt til høyre. `y: 0` er øverst, `y: 100` nederst.
+
+Tips: Prøv deg fram med `x` og `y`, og se på siden etterpå.
