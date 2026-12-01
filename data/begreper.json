@@ -4,7 +4,8 @@
       "id": "kroppen",
       "navn": "Kroppen min",
       "ikon": "🧍",
-      "kort": "Hvordan kroppen virker"
+      "kort": "Hvordan kroppen virker",
+      "bilde": "bilder/tema-kroppen.webp"
     },
     {
       "id": "samfunn",

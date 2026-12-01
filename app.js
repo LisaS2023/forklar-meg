@@ -31,7 +31,9 @@ function visForside(q = '') {
     <ul class="temaer">
       ${data.temaer.map((t) => `
         <li><a class="tema" href="#/tema/${esc(t.id)}">
-          <span class="ikon" aria-hidden="true">${esc(t.ikon)}</span>
+          ${t.bilde
+            ? `<img class="temabilde" src="${esc(t.bilde)}" alt="" loading="lazy">`
+            : `<span class="ikon" aria-hidden="true">${esc(t.ikon)}</span>`}
           <strong>${esc(t.navn)}</strong>
           <span class="liten">${esc(t.kort)}</span>
         </a></li>`).join('')}

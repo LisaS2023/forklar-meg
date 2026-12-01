@@ -73,3 +73,7 @@ Hvert merke har:
 - `x` og `y`: hvor på bildet merket står, i prosent. `x: 0` er helt til venstre, `x: 100` helt til høyre. `y: 0` er øverst, `y: 100` nederst.
 
 Tips: Prøv deg fram med `x` og `y`, og se på siden etterpå.
+
+## Bilde på temaboksen
+
+Et tema kan ha et bilde i stedet for ikon. Legg bildet i `bilder/` og skriv for eksempel `"bilde": "bilder/tema-kroppen.webp"` på temaet i `data/begreper.json`.
