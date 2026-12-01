@@ -26,9 +26,23 @@ function ordliste(liste) {
   ).join('') + '</ul>';
 }
 
+// Hero øverst: forsiden (tema = null) eller et tema med "hero" i dataene
+function visHero(tema) {
+  const hero = document.getElementById('hero');
+  const h = tema && tema.hero;
+  hero.querySelector('h1').textContent = h ? tema.navn : 'Forklar meg';
+  hero.querySelector('p').textContent = h ? h.tekst : 'Lær ord og begreper til ulike tema';
+  hero.querySelector('.hero-bilde').setAttribute('aria-label', h ? h.alt : 'To elever ser i et atlas sammen.');
+  hero.classList.toggle('temahero', !!h);
+  hero.style.setProperty('--hero-mobil', h ? `url("${h.mobil}")` : '');
+  hero.style.setProperty('--hero-bred', h ? `url("${h.bred}")` : '');
+  if (!h) { hero.style.removeProperty('--hero-mobil'); hero.style.removeProperty('--hero-bred'); }
+  hero.hidden = false;
+}
+
 function visForside(q = '') {
   document.title = 'Forklar meg';
-  document.getElementById('hero').hidden = false;
+  visHero(null);
   document.body.classList.add('forside');
   innhold.innerHTML = `
     <h2 class="forside-tittel">Hva vil du lære?</h2>
@@ -85,9 +99,10 @@ function visTema(id) {
   const iDel = new Set(deler.flatMap((d) => d.bilder || []));
   const liste = sortert(data.begreper.filter((b) => b.tema === id && !iGruppe.has(b.id)));
   const bilder = (data.bilder || []).filter((b) => b.tema === id && !iDel.has(b.id));
+  if (tema.hero) visHero(tema);
   innhold.innerHTML = `
     <a class="tilbake" href="#/">← Tilbake</a>
-    <h1>${esc(tema.ikon)} ${esc(tema.navn)}</h1>
+    ${tema.hero ? '' : `<h1>${esc(tema.ikon)} ${esc(tema.navn)}</h1>`}
     ${deler.length ? `<ul class="deler">${deler.map((d, i) => `
       <li><a class="del" href="#/tema/${esc(id)}/${esc(d.id)}">
         <span class="delnr">${i + 1}</span>

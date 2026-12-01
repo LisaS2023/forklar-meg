@@ -139,7 +139,13 @@
             }
           ]
         }
-      ]
+      ],
+      "hero": {
+        "bred": "bilder/hero-kroppen-bred.webp",
+        "mobil": "bilder/hero-kroppen-mobil.webp",
+        "tekst": "Lær ord om kroppen og hvordan den fungerer",
+        "alt": "To elever ser på en skjerm med en kropp, et bein, et hjerte og lunger."
+      }
     },
     {
       "id": "geografi",
