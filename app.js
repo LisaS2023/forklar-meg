@@ -108,7 +108,8 @@ function visTema(id) {
     ${deler.length ? `<ul class="deler">${deler.map((d, i) => `
       <li><a class="del" href="#/tema/${esc(id)}/${esc(d.id)}">
         <span class="delnr">${i + 1}</span>
-        <span><strong>${esc(d.navn)}</strong><small>${esc(d.kort)}</small></span>
+        <span class="deltekst"><strong>${esc(d.navn)}</strong><small>${esc(d.kort)}</small></span>
+        ${d.bilde ? `<img class="delbilde" src="${esc(d.bilde)}" alt="" loading="lazy">` : ''}
       </a></li>`).join('')}</ul>` : ''}
     ${bildeSeksjon(bilder)}
     ${liste.length ? `${deler.length || bilder.length ? `<h2>${deler.length ? 'Flere ord' : 'Ord'}</h2>` : ''}${ordliste(liste)}` : ''}

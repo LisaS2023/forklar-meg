@@ -46,7 +46,8 @@
                 "hake"
               ]
             }
-          ]
+          ],
+          "bilde": "bilder/del-oppbygning.webp"
         },
         {
           "id": "skjelett",
@@ -91,7 +92,8 @@
                 "underarm"
               ]
             }
-          ]
+          ],
+          "bilde": "bilder/del-skjelett.webp"
         },
         {
           "id": "hud",
@@ -128,7 +130,8 @@
                 "finger"
               ]
             }
-          ]
+          ],
+          "bilde": "bilder/del-hud.webp"
         },
         {
           "id": "organer",
@@ -183,7 +186,8 @@
                 "tarmene"
               ]
             }
-          ]
+          ],
+          "bilde": "bilder/del-organer.webp"
         },
         {
           "id": "funksjoner",
@@ -236,7 +240,8 @@
           ],
           "bilder": [
             "funksjoner"
-          ]
+          ],
+          "bilde": "bilder/del-funksjoner.webp"
         }
       ],
       "hero": {

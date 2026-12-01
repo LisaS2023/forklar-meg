@@ -270,6 +270,8 @@ main .sok input { border: 2px solid var(--aksent); }
 @media (prefers-color-scheme: dark) { .delnr { background: #1f5f8b; } }
 .del strong { display: block; font-size: 1.2rem; }
 .del small { display: block; color: var(--dempet); font-size: 1rem; }
+.deltekst { flex: 1; min-width: 0; }
+.delbilde { flex: none; width: 88px; height: 88px; object-fit: contain; margin: -6px -4px -6px 0; }
 .ingress { font-size: 1.15rem; color: var(--dempet); margin: -8px 0 8px; }
 .gruppe h2 { font-size: 1.15rem; margin-top: 22px; }
 
