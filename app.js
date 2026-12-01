@@ -19,7 +19,9 @@ function sortert(liste) {
 function ordliste(liste) {
   if (!liste.length) return '<p class="tom">Ingen ord funnet.</p>';
   return '<ul class="ordliste">' + liste.map((b) =>
-    `<li><a href="#/ord/${esc(b.id)}"><strong>${esc(b.ord)}</strong><span>${esc(b.kort)}</span></a></li>`
+    `<li><a href="#/ord/${esc(b.id)}"${b.bilde ? ' class="med-bilde"' : ''}>
+      ${b.bilde ? `<img class="miniatyr" src="${esc(b.bilde)}" alt="" loading="lazy">` : ''}
+      <span class="tekst"><strong>${esc(b.ord)}</strong><span>${esc(b.kort)}</span></span></a></li>`
   ).join('') + '</ul>';
 }
 
@@ -145,6 +147,7 @@ function visBegrep(id) {
     ${tilbakeLenke(b, tema)}
     <article class="begrep">
       <h1>${esc(b.ord)}</h1>
+      ${b.bilde ? `<div class="ordbilde"><img src="${esc(b.bilde)}" alt="Bilde: ${esc(b.ord)}"></div>` : ''}
       <p class="kortsvar">${esc(b.kort)}</p>
       <ul class="forklaring">${(b.forklaring || []).map((s) => `<li>${esc(s)}</li>`).join('')}</ul>
       ${b.eksempel ? `<p class="eksempel"><span class="etikett">Eksempel</span>${esc(b.eksempel)}</p>` : ''}

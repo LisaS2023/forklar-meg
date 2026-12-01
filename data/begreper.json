@@ -165,7 +165,8 @@
       "se_ogsa": [
         "blod",
         "puls"
-      ]
+      ],
+      "bilde": "bilder/ord/hjertet.webp"
     },
     {
       "id": "blod",
@@ -242,7 +243,8 @@
       "eksempel": "Jeg har vondt i magen etter middagen.",
       "se_ogsa": [
         "naering"
-      ]
+      ],
+      "bilde": "bilder/ord/magen.webp"
     },
     {
       "id": "naering",
@@ -350,7 +352,8 @@
       "se_ogsa": [
         "hjernen",
         "overkropp"
-      ]
+      ],
+      "bilde": "bilder/ord/hode.webp"
     },
     {
       "id": "arm",
@@ -366,7 +369,8 @@
       "se_ogsa": [
         "muskler",
         "ledd"
-      ]
+      ],
+      "bilde": "bilder/ord/arm.webp"
     },
     {
       "id": "bein",
@@ -382,7 +386,8 @@
       "se_ogsa": [
         "muskler",
         "ledd"
-      ]
+      ],
+      "bilde": "bilder/ord/bein.webp"
     },
     {
       "id": "overkropp",
@@ -398,7 +403,8 @@
       "se_ogsa": [
         "organ",
         "hode"
-      ]
+      ],
+      "bilde": "bilder/ord/overkropp.webp"
     },
     {
       "id": "organ",
@@ -415,7 +421,8 @@
         "hjertet",
         "lungene",
         "hjernen"
-      ]
+      ],
+      "bilde": "bilder/ord/organ.webp"
     },
     {
       "id": "knokkel",
@@ -447,7 +454,8 @@
       "se_ogsa": [
         "knokkel",
         "muskler"
-      ]
+      ],
+      "bilde": "bilder/ord/ledd.webp"
     },
     {
       "id": "hud",
@@ -479,7 +487,8 @@
       "eksempel": "Hun klipte håret kort.",
       "se_ogsa": [
         "hud"
-      ]
+      ],
+      "bilde": "bilder/ord/har.webp"
     },
     {
       "id": "negl",
@@ -526,7 +535,8 @@
       "se_ogsa": [
         "lungene",
         "oksygen"
-      ]
+      ],
+      "bilde": "bilder/ord/puste.webp"
     },
     {
       "id": "sanser",
@@ -543,7 +553,8 @@
         "hjernen",
         "nerver",
         "hud"
-      ]
+      ],
+      "bilde": "bilder/ord/sanser.webp"
     },
     {
       "id": "fordoyelse",
