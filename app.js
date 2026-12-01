@@ -77,11 +77,18 @@ function visTema(id) {
   const tema = finnTema(id);
   if (!tema) return visIkkeFunnet();
   document.title = `${tema.navn} – Forklar meg`;
-  const liste = sortert(data.begreper.filter((b) => b.tema === id));
+  const deler = tema.deler || [];
+  const iGruppe = new Set(deler.flatMap((d) => d.grupper.flatMap((g) => g.ord)));
+  const liste = sortert(data.begreper.filter((b) => b.tema === id && !iGruppe.has(b.id)));
   const bilder = (data.bilder || []).filter((b) => b.tema === id);
   innhold.innerHTML = `
     <a class="tilbake" href="#/">← Tilbake</a>
     <h1>${esc(tema.ikon)} ${esc(tema.navn)}</h1>
+    ${deler.length ? `<ul class="deler">${deler.map((d, i) => `
+      <li><a class="del" href="#/tema/${esc(id)}/${esc(d.id)}">
+        <span class="delnr">${i + 1}</span>
+        <span><strong>${esc(d.navn)}</strong><small>${esc(d.kort)}</small></span>
+      </a></li>`).join('')}</ul>` : ''}
     ${bilder.length ? `<h2>Bilder</h2><ul class="bildeliste">${bilder.map((b) => `
       <li><a href="#/bilde/${esc(b.id)}">
         <img src="${esc(b.fil)}" alt="" loading="lazy">
@@ -90,10 +97,42 @@ function visTema(id) {
       <h2>Oppgaver</h2>
       <ul class="ordliste">${bilder.map((b) => `
         <li><a href="#/oppgave/${esc(b.id)}"><strong>✋ Dra ordene: ${esc(b.tittel)}</strong>
-          <span>Dra hvert ord til riktig sted på bildet.</span></a></li>`).join('')}</ul>
-      <h2>Ord</h2>` : ''}
-    ${ordliste(liste)}
+          <span>Dra hvert ord til riktig sted på bildet.</span></a></li>`).join('')}</ul>` : ''}
+    ${liste.length ? `${deler.length || bilder.length ? `<h2>${deler.length ? 'Flere ord' : 'Ord'}</h2>` : ''}${ordliste(liste)}` : ''}
   `;
+}
+
+function visDel(temaId, delId) {
+  const tema = finnTema(temaId);
+  const del = tema && (tema.deler || []).find((d) => d.id === delId);
+  if (!del) return visIkkeFunnet();
+  const nr = tema.deler.indexOf(del) + 1;
+  document.title = `${del.navn} – Forklar meg`;
+  innhold.innerHTML = `
+    <a class="tilbake" href="#/tema/${esc(temaId)}">← ${esc(tema.navn)}</a>
+    <h1>${nr}. ${esc(del.navn)}</h1>
+    <p class="ingress">${esc(del.kort)}</p>
+    ${del.grupper.map((g) => `
+      <section class="gruppe">
+        <h2>${esc(g.navn)}</h2>
+        ${ordliste(g.ord.map(finnBegrep).filter(Boolean))}
+      </section>`).join('')}
+  `;
+}
+
+let forrigeHash = '';
+
+// Tilbake til der eleven kom fra (forsiden, et tema, en del eller et søk)
+function tilbakeLenke(b, tema) {
+  const m = forrigeHash.match(/^#\/tema\/([^/]+)\/([^/]+)$/);
+  if (m) {
+    const del = (finnTema(m[1])?.deler || []).find((d) => d.id === m[2]);
+    if (del) return `<a class="tilbake" href="${esc(forrigeHash)}">← ${esc(del.navn)}</a>`;
+  }
+  if (forrigeHash === '#/' || forrigeHash === '' || forrigeHash.startsWith('#/sok/')) {
+    if (forrigeHash) return `<a class="tilbake" href="${esc(forrigeHash)}">← Forsiden</a>`;
+  }
+  return `<a class="tilbake" href="#/tema/${esc(b.tema)}">← ${tema ? esc(tema.navn) : 'Tilbake'}</a>`;
 }
 
 function visBegrep(id) {
@@ -103,7 +142,7 @@ function visBegrep(id) {
   document.title = `${b.ord} – Forklar meg`;
   const relaterte = (b.se_ogsa || []).map(finnBegrep).filter(Boolean);
   innhold.innerHTML = `
-    <a class="tilbake" href="#/tema/${esc(b.tema)}">← ${tema ? esc(tema.navn) : 'Tilbake'}</a>
+    ${tilbakeLenke(b, tema)}
     <article class="begrep">
       <h1>${esc(b.ord)}</h1>
       <p class="kortsvar">${esc(b.kort)}</p>
@@ -329,7 +368,8 @@ function ruter() {
   document.body.classList.remove('forside');
   if ('speechSynthesis' in window) speechSynthesis.cancel();
   const deler = location.hash.replace(/^#\/?/, '').split('/').map(decodeURIComponent);
-  if (deler[0] === 'tema' && deler[1]) visTema(deler[1]);
+  if (deler[0] === 'tema' && deler[1] && deler[2]) visDel(deler[1], deler[2]);
+  else if (deler[0] === 'tema' && deler[1]) visTema(deler[1]);
   else if (deler[0] === 'ord' && deler[1]) visBegrep(deler[1]);
   else if (deler[0] === 'bilde' && deler[1]) visBilde(deler[1]);
   else if (deler[0] === 'oppgave' && deler[1]) visOppgave(deler[1]);
@@ -341,7 +381,12 @@ function ruter() {
   window.scrollTo(0, 0);
 }
 
-window.addEventListener('hashchange', ruter);
+window.addEventListener('hashchange', (e) => {
+  const gammel = new URL(e.oldURL).hash;
+  // Husk siste liste-side, ikke et annet ord
+  if (!gammel.startsWith('#/ord/')) forrigeHash = gammel || '#/';
+  ruter();
+});
 
 fetch('data/begreper.json', { cache: 'no-cache' })
   .then((r) => r.json())

@@ -77,3 +77,7 @@ Tips: Prøv deg fram med `x` og `y`, og se på siden etterpå.
 ## Bilde på temaboksen
 
 Et tema kan ha et bilde i stedet for ikon. Legg bildet i `bilder/` og skriv for eksempel `"bilde": "bilder/tema-kroppen.webp"` på temaet i `data/begreper.json`.
+
+## Deler og grupper i et tema
+
+Et tema kan deles opp, slik som «Kroppen min». Under temaet i `data/begreper.json` står `"deler"`. Hver del har `navn`, `kort` og `grupper`. Hver gruppe har et `navn` og en liste med `ord` (id-ene til ordene). Et ord kan stå i flere grupper. Ord i temaet som ikke står i noen gruppe, vises under «Flere ord».

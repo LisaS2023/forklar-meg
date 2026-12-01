@@ -5,7 +5,102 @@
       "navn": "Kroppen min",
       "ikon": "🧍",
       "kort": "Hvordan kroppen virker",
-      "bilde": "bilder/tema-kroppen.webp"
+      "bilde": "bilder/tema-kroppen.webp",
+      "deler": [
+        {
+          "id": "oppbygning",
+          "navn": "Kroppens oppbygning",
+          "kort": "Hva kroppen består av.",
+          "grupper": [
+            {
+              "navn": "Kroppsdeler",
+              "ord": [
+                "hode",
+                "arm",
+                "bein",
+                "overkropp",
+                "organ"
+              ]
+            },
+            {
+              "navn": "Skjelett og muskler",
+              "ord": [
+                "skjelettet",
+                "knokkel",
+                "ledd",
+                "muskler"
+              ]
+            },
+            {
+              "navn": "Hud, hår og negler",
+              "ord": [
+                "hud",
+                "har",
+                "negl"
+              ]
+            },
+            {
+              "navn": "Indre organer",
+              "ord": [
+                "hjertet",
+                "lungene",
+                "hjernen",
+                "magen"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "funksjoner",
+          "navn": "Kroppens funksjoner",
+          "kort": "Hva kroppen gjør for å holde deg i live.",
+          "grupper": [
+            {
+              "navn": "Hjertet pumper blod rundt i kroppen",
+              "ord": [
+                "hjertet",
+                "blod",
+                "blodarer",
+                "puls"
+              ]
+            },
+            {
+              "navn": "Lungene tar opp oksygen",
+              "ord": [
+                "lungene",
+                "puste",
+                "oksygen"
+              ]
+            },
+            {
+              "navn": "Hjernen styrer tanker, bevegelser og sanser",
+              "ord": [
+                "hjernen",
+                "nerver",
+                "sanser",
+                "sovn"
+              ]
+            },
+            {
+              "navn": "Fordøyelsen bryter ned maten",
+              "ord": [
+                "fordoyelse",
+                "magen",
+                "tarmene",
+                "naering"
+              ]
+            },
+            {
+              "navn": "Musklene gjør at du kan bevege deg",
+              "ord": [
+                "muskler",
+                "bevegelse",
+                "ledd"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "geografi",
@@ -239,6 +334,264 @@
       "se_ogsa": [
         "fastlege",
         "fravaer"
+      ]
+    },
+    {
+      "id": "hode",
+      "ord": "hode",
+      "tema": "kroppen",
+      "kort": "Den øverste delen av kroppen.",
+      "forklaring": [
+        "I hodet sitter hjernen.",
+        "På hodet har du ansiktet, med øyne, nese og munn.",
+        "Hodet sitter på halsen."
+      ],
+      "eksempel": "Jeg har vondt i hodet.",
+      "se_ogsa": [
+        "hjernen",
+        "overkropp"
+      ]
+    },
+    {
+      "id": "arm",
+      "ord": "arm",
+      "tema": "kroppen",
+      "kort": "Kroppsdelen mellom skulderen og hånden.",
+      "forklaring": [
+        "Du har to armer.",
+        "Armen kan bøyes i albuen.",
+        "Med armene kan du løfte og bære."
+      ],
+      "eksempel": "Hun løftet armen for å si noe i timen.",
+      "se_ogsa": [
+        "muskler",
+        "ledd"
+      ]
+    },
+    {
+      "id": "bein",
+      "ord": "bein",
+      "tema": "kroppen",
+      "kort": "Kroppsdelen du står og går på.",
+      "forklaring": [
+        "Du har to bein.",
+        "Beinet går fra hofta ned til foten.",
+        "Beinet kan bøyes i kneet."
+      ],
+      "eksempel": "Etter turen var jeg sliten i beina.",
+      "se_ogsa": [
+        "muskler",
+        "ledd"
+      ]
+    },
+    {
+      "id": "overkropp",
+      "ord": "overkropp",
+      "tema": "kroppen",
+      "kort": "Kroppen fra halsen ned til magen.",
+      "forklaring": [
+        "Overkroppen er midten av kroppen.",
+        "Der ligger brystet, magen og ryggen.",
+        "Inne i overkroppen ligger mange organer."
+      ],
+      "eksempel": "Han trente overkroppen på treningssenteret.",
+      "se_ogsa": [
+        "organ",
+        "hode"
+      ]
+    },
+    {
+      "id": "organ",
+      "ord": "organ",
+      "tema": "kroppen",
+      "kort": "En del inne i kroppen som har en viktig jobb.",
+      "forklaring": [
+        "Hjertet, lungene og hjernen er organer.",
+        "Hvert organ har sin egen jobb.",
+        "Huden er også et organ. Det er det største organet."
+      ],
+      "eksempel": "Lungene er et organ som hjelper oss å puste.",
+      "se_ogsa": [
+        "hjertet",
+        "lungene",
+        "hjernen"
+      ]
+    },
+    {
+      "id": "knokkel",
+      "ord": "knokkel",
+      "tema": "kroppen",
+      "kort": "En hard del av skjelettet.",
+      "forklaring": [
+        "Knokler er harde og sterke.",
+        "Alle knoklene sammen er skjelettet.",
+        "Hvis du faller, kan en knokkel brekke."
+      ],
+      "eksempel": "Lårbeinet er den lengste knokkelen i kroppen.",
+      "se_ogsa": [
+        "skjelettet",
+        "ledd"
+      ]
+    },
+    {
+      "id": "ledd",
+      "ord": "ledd",
+      "tema": "kroppen",
+      "kort": "Stedet der to knokler møtes.",
+      "forklaring": [
+        "Et ledd gjør at kroppen kan bøye seg.",
+        "Kneet, albuen og skulderen er ledd.",
+        "Uten ledd kunne vi ikke bevege oss."
+      ],
+      "eksempel": "Jeg har vondt i et ledd i fingeren.",
+      "se_ogsa": [
+        "knokkel",
+        "muskler"
+      ]
+    },
+    {
+      "id": "hud",
+      "ord": "hud",
+      "tema": "kroppen",
+      "kort": "Det ytterste laget på kroppen.",
+      "forklaring": [
+        "Huden dekker hele kroppen.",
+        "Den beskytter mot skitt, sol og kulde.",
+        "Med huden kjenner du om noe er varmt eller kaldt."
+      ],
+      "eksempel": "Huden blir rød hvis du er lenge i sola.",
+      "se_ogsa": [
+        "har",
+        "negl",
+        "sanser"
+      ]
+    },
+    {
+      "id": "har",
+      "ord": "hår",
+      "tema": "kroppen",
+      "kort": "Tynne tråder som vokser på kroppen.",
+      "forklaring": [
+        "Hår vokser mest på hodet.",
+        "Det vokser også hår på armer og bein.",
+        "Håret beskytter og holder på varmen."
+      ],
+      "eksempel": "Hun klipte håret kort.",
+      "se_ogsa": [
+        "hud"
+      ]
+    },
+    {
+      "id": "negl",
+      "ord": "negl",
+      "tema": "kroppen",
+      "kort": "Det harde laget ytterst på fingre og tær.",
+      "forklaring": [
+        "Neglene beskytter tuppen av fingrene og tærne.",
+        "Negler vokser hele tiden.",
+        "Derfor må vi klippe dem."
+      ],
+      "eksempel": "Han klipper neglene hver uke.",
+      "se_ogsa": [
+        "hud"
+      ]
+    },
+    {
+      "id": "blodarer",
+      "ord": "blodårer",
+      "tema": "kroppen",
+      "kort": "Rør som blodet går i.",
+      "forklaring": [
+        "Blodårer går gjennom hele kroppen.",
+        "De frakter blod fra hjertet og tilbake igjen.",
+        "Noen blodårer kan du se under huden."
+      ],
+      "eksempel": "Du kan se blodårene på håndleddet.",
+      "se_ogsa": [
+        "blod",
+        "hjertet"
+      ]
+    },
+    {
+      "id": "puste",
+      "ord": "å puste",
+      "tema": "kroppen",
+      "kort": "Å ta luft inn og ut av kroppen.",
+      "forklaring": [
+        "Når du puster inn, får lungene luft.",
+        "Kroppen tar oksygen fra lufta.",
+        "Når du puster ut, går brukt luft ut."
+      ],
+      "eksempel": "Pust rolig inn og ut.",
+      "se_ogsa": [
+        "lungene",
+        "oksygen"
+      ]
+    },
+    {
+      "id": "sanser",
+      "ord": "sanser",
+      "tema": "kroppen",
+      "kort": "Det kroppen bruker for å merke verden rundt.",
+      "forklaring": [
+        "Vi har fem sanser: syn, hørsel, lukt, smak og følelse.",
+        "Øynene ser. Ørene hører. Nesa lukter.",
+        "Tunga smaker. Huden kjenner."
+      ],
+      "eksempel": "Med sansene merker vi hva som skjer rundt oss.",
+      "se_ogsa": [
+        "hjernen",
+        "nerver",
+        "hud"
+      ]
+    },
+    {
+      "id": "fordoyelse",
+      "ord": "fordøyelse",
+      "tema": "kroppen",
+      "kort": "Når kroppen bryter ned maten.",
+      "forklaring": [
+        "Maten går fra munnen til magen og tarmene.",
+        "Underveis blir maten delt i små deler.",
+        "Kroppen tar næring fra maten. Resten går ut som avføring."
+      ],
+      "eksempel": "Fiber i maten er bra for fordøyelsen.",
+      "se_ogsa": [
+        "magen",
+        "tarmene",
+        "naering"
+      ]
+    },
+    {
+      "id": "tarmene",
+      "ord": "tarmene",
+      "tema": "kroppen",
+      "kort": "Lange rør i magen der maten går videre.",
+      "forklaring": [
+        "Tarmene kommer etter magesekken.",
+        "Her tar kroppen opp næring fra maten.",
+        "Tarmene er mange meter lange."
+      ],
+      "eksempel": "Tarmene jobber med maten i mange timer.",
+      "se_ogsa": [
+        "fordoyelse",
+        "magen"
+      ]
+    },
+    {
+      "id": "bevegelse",
+      "ord": "bevegelse",
+      "tema": "kroppen",
+      "kort": "Når kroppen flytter seg.",
+      "forklaring": [
+        "Musklene trekker i knoklene. Da beveger du deg.",
+        "Å gå, løpe og hoppe er bevegelse.",
+        "Bevegelse hver dag er bra for kroppen."
+      ],
+      "eksempel": "Gym er et fag med mye bevegelse.",
+      "se_ogsa": [
+        "muskler",
+        "ledd"
       ]
     },
     {
