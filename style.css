@@ -333,6 +333,12 @@ main .sok input { border: 2px solid var(--aksent); }
 .spill-melding p { margin: 4px 0; }
 .spill-melding .stor { font-size: 2rem; font-weight: 800; }
 .pc-hjelp { margin-top: 12px; }
+.spill-topp { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.lydknapp {
+  font: inherit; font-size: .95rem; font-weight: 600; padding: 6px 12px; border-radius: 999px; cursor: pointer;
+  background: var(--kort); color: var(--tekst); border: 2px solid var(--kant);
+}
+.spill-melding .poengsum { font-size: 1.4rem; font-weight: 700; color: #b06d00; }
 .spill-knapper { display: flex; gap: 10px; margin-top: 12px; user-select: none; -webkit-user-select: none; }
 .sk {
   flex: 1; font: inherit; font-size: 1.6rem; font-weight: 700; padding: 18px 0; border-radius: 16px;
