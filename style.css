@@ -165,3 +165,57 @@ h2 { font-size: 1.25rem; margin: 24px 0 10px; }
 .merkeliste button.aktiv { border-color: #d9480f; box-shadow: 0 0 0 2px #d9480f inset; }
 .merkeliste button.aktiv .nr { background: #d9480f; }
 .ovemodus button:not(.vist) .ordtekst { visibility: hidden; }
+
+/* Dra-og-slipp-oppgave */
+.knapp {
+  display: inline-block; padding: 10px 16px; border-radius: 999px;
+  background: var(--aksent); color: #fff; text-decoration: none; font: inherit; font-size: 1.05rem;
+  border: 0; cursor: pointer;
+}
+@media (prefers-color-scheme: dark) { .knapp { background: #1f5f8b; } }
+.bildeboks.oppgave { width: min(100%, calc((100vh - 240px) * var(--forhold))); }
+@supports (height: 100dvh) {
+  .bildeboks.oppgave { width: min(100%, calc((100dvh - 240px) * var(--forhold))); }
+}
+.oppgavemodus .topp { position: static; }
+.oppgavemodus h1 { font-size: 1.4rem; margin-bottom: 8px; }
+.mal {
+  position: absolute; transform: translate(-50%, -50%);
+  width: 30px; height: 30px; border-radius: 50%; padding: 0; cursor: pointer;
+  border: 3px dashed var(--aksent); background: rgba(255,255,255,.85);
+  transition: transform .15s;
+}
+.mal.over, .venter .mal:not(.riktig) { border-style: solid; }
+.mal.over { transform: translate(-50%, -50%) scale(1.35); background: #fff3bf; }
+.mal.riktig { border: 3px solid #2b8a3e; background: #2b8a3e; cursor: default; }
+.mal.riktig .merke {
+  display: block; position: absolute; left: 50%; bottom: calc(100% + 4px); transform: translateX(-50%);
+  background: #2b8a3e; color: #fff; padding: 2px 8px; border-radius: 8px;
+  font-size: 0.9rem; font-weight: 600; white-space: nowrap;
+}
+.mal.feil, .brikke.feil { animation: rist .4s; border-color: #d9480f; }
+@keyframes rist {
+  0%, 100% { translate: 0 0; } 25% { translate: -5px 0; } 75% { translate: 5px 0; }
+}
+.brett {
+  position: sticky; bottom: 0; z-index: 5;
+  background: var(--bg); border-top: 1px solid var(--kant);
+  margin: 12px -16px 0; padding: 10px 16px calc(12px + env(safe-area-inset-bottom));
+}
+.status { margin: 0 0 6px; font-weight: 600; display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.brikker { display: flex; flex-wrap: wrap; gap: 6px; }
+.brikke {
+  touch-action: none; user-select: none; -webkit-user-select: none;
+  font: inherit; font-size: 1rem; font-weight: 600;
+  padding: 6px 11px; border-radius: 10px; cursor: grab;
+  background: var(--kort); color: var(--tekst); border: 2px solid var(--aksent);
+}
+.brikke.valgt { background: var(--aksent); color: #fff; }
+.brikke.borte { opacity: .3; }
+.brikke.drar {
+  position: fixed; z-index: 100; pointer-events: none; transform: translate(-50%, -120%);
+  box-shadow: 0 6px 16px rgba(0,0,0,.3); background: #fff; color: #1a1d21;
+}
+.mal:not(.riktig) { z-index: 3; }
+.mal.riktig { z-index: 1; width: 18px; height: 18px; }
+.mal.riktig .merke { pointer-events: none; font-size: 0.8rem; padding: 1px 6px; opacity: .92; }

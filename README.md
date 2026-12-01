@@ -61,6 +61,8 @@ Legg til et tema øverst i `data/begreper.json`, under `"temaer"`:
 
 Ren HTML, CSS og JavaScript. Ingen byggesteg. Publiseres med GitHub Pages fra `main`.
 
+Når du endrer `app.js` eller `style.css`: øk tallet i `?v=` i `index.html`, så får alle den nye versjonen.
+
 ## Bilder med merker
 
 Bildene ligger i mappen `bilder/`. I `data/begreper.json`, under `"bilder"`, står hvor merkene skal være.

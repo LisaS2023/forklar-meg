@@ -54,7 +54,12 @@ function visTema(id) {
       <li><a href="#/bilde/${esc(b.id)}">
         <img src="${esc(b.fil)}" alt="" loading="lazy">
         <span>${esc(b.tittel)}<small>${b.punkter.length} ord</small></span>
-      </a></li>`).join('')}</ul><h2>Ord</h2>` : ''}
+      </a></li>`).join('')}</ul>
+      <h2>Oppgaver</h2>
+      <ul class="ordliste">${bilder.map((b) => `
+        <li><a href="#/oppgave/${esc(b.id)}"><strong>✋ Dra ordene: ${esc(b.tittel)}</strong>
+          <span>Dra hvert ord til riktig sted på bildet.</span></a></li>`).join('')}</ul>
+      <h2>Ord</h2>` : ''}
     ${ordliste(liste)}
   `;
 }
@@ -97,6 +102,7 @@ function visBilde(id) {
           aria-label="${i + 1}: ${esc(p.ord)}">${i + 1}<span class="merke">${esc(p.ord)}</span></button>`).join('')}
     </div>
     <label class="ovebryter"><input type="checkbox" id="ove"> Øv: skjul ordene</label>
+    <p><a class="knapp" href="#/oppgave/${esc(b.id)}">✋ Oppgave: dra ordene til bildet</a></p>
     <ol class="merkeliste">
       ${b.punkter.map((p, i) => `
         <li><button type="button" data-i="${i}">
@@ -116,6 +122,144 @@ function visBilde(id) {
   innhold.querySelector('#ove').addEventListener('change', (e) => {
     innhold.querySelector('.merkeliste').classList.toggle('ovemodus', e.target.checked);
     innhold.querySelectorAll('.vist').forEach((el) => el.classList.remove('vist'));
+  });
+}
+
+function stokk(liste) {
+  const a = [...liste];
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+function visOppgave(id) {
+  const b = (data.bilder || []).find((x) => x.id === id);
+  if (!b) return visIkkeFunnet();
+  document.title = `Oppgave: ${b.tittel} – Forklar meg`;
+  const rekkefolge = stokk(b.punkter.map((_, i) => i));
+  innhold.innerHTML = `
+    <a class="tilbake" href="#/bilde/${esc(b.id)}">← ${esc(b.tittel)}</a>
+    <h1>Dra ordene: ${esc(b.tittel)}</h1>
+    <p class="hjelp">Dra et ord til riktig ring. Du kan også trykke på et ord og så på en ring.</p>
+    <div class="bildeboks oppgave" style="aspect-ratio: ${b.bredde} / ${b.hoyde}; --forhold: ${b.bredde / b.hoyde}">
+      <img src="${esc(b.fil)}" alt="${esc(b.alt || b.tittel)}" width="${b.bredde}" height="${b.hoyde}">
+      ${b.punkter.map((p, i) => `
+        <button type="button" class="mal" data-mal="${i}" style="left:${p.x}%;top:${p.y}%"
+          aria-label="Tom ring ${i + 1}"><span class="merke"></span></button>`).join('')}
+    </div>
+    <div class="brett">
+      <p class="status" aria-live="polite">0 av ${b.punkter.length} riktig</p>
+      <div class="brikker">
+        ${rekkefolge.map((i) => `<button type="button" class="brikke" data-ord="${i}">${esc(b.punkter[i].ord)}</button>`).join('')}
+      </div>
+    </div>
+  `;
+  document.body.classList.add('oppgavemodus');
+  const boks = innhold.querySelector('.bildeboks');
+  requestAnimationFrame(() => {
+    if (window.innerHeight < 900) window.scrollTo(0, boks.getBoundingClientRect().top + window.scrollY - 8);
+  });
+  const status = innhold.querySelector('.status');
+  const brikker = innhold.querySelector('.brikker');
+  let riktige = 0;
+  let valgt = null;
+
+  const oppdaterStatus = () => {
+    if (riktige === b.punkter.length) {
+      status.innerHTML = `🎉 Alle ${riktige} riktig! <button type="button" class="knapp" id="igjen">Prøv igjen</button>`;
+      status.querySelector('#igjen').addEventListener('click', () => visOppgave(id));
+    } else {
+      status.textContent = `${riktige} av ${b.punkter.length} riktig`;
+    }
+  };
+
+  const finnMal = (x, y) => {
+    let best = null; let bestAvstand = 40;
+    boks.querySelectorAll('.mal:not(.riktig)').forEach((m) => {
+      const r = m.getBoundingClientRect();
+      const d = Math.hypot(r.left + r.width / 2 - x, r.top + r.height / 2 - y);
+      if (d < bestAvstand) { best = m; bestAvstand = d; }
+    });
+    return best;
+  };
+
+  const provSlipp = (brikke, mal) => {
+    if (!mal) return false;
+    if (mal.dataset.mal === brikke.dataset.ord) {
+      mal.classList.add('riktig');
+      mal.querySelector('.merke').textContent = brikke.textContent;
+      mal.setAttribute('aria-label', brikke.textContent);
+      brikke.remove();
+      riktige++;
+      si(brikke.textContent);
+      oppdaterStatus();
+      return true;
+    }
+    mal.classList.add('feil');
+    brikke.classList.add('feil');
+    setTimeout(() => { mal.classList.remove('feil'); brikke.classList.remove('feil'); }, 500);
+    return false;
+  };
+
+  const velgBrikke = (brikke) => {
+    if (valgt) valgt.classList.remove('valgt');
+    valgt = valgt === brikke ? null : brikke;
+    if (valgt) valgt.classList.add('valgt');
+    boks.classList.toggle('venter', !!valgt);
+  };
+
+  boks.querySelectorAll('.mal').forEach((mal) => mal.addEventListener('click', () => {
+    if (!valgt || mal.classList.contains('riktig')) return;
+    const b2 = valgt; velgBrikke(valgt);
+    provSlipp(b2, mal);
+  }));
+
+  brikker.querySelectorAll('.brikke').forEach((brikke) => {
+    let start = null; let kopi = null;
+    brikke.addEventListener('pointerdown', (e) => {
+      if (e.button > 0) return;
+      start = { x: e.clientX, y: e.clientY };
+      brikke.setPointerCapture(e.pointerId);
+    });
+    brikke.addEventListener('pointermove', (e) => {
+      if (!start) return;
+      if (!kopi && Math.hypot(e.clientX - start.x, e.clientY - start.y) > 6) {
+        kopi = brikke.cloneNode(true);
+        kopi.classList.add('drar');
+        document.body.appendChild(kopi);
+        brikke.classList.add('borte');
+      }
+      if (kopi) {
+        // Rull siden hvis fingeren er nær toppen eller bunnen av bildet
+        const tray = innhold.querySelector('.brett').getBoundingClientRect().top;
+        if (e.clientY < 60) window.scrollBy(0, -12);
+        else if (e.clientY > tray - 30 && e.clientY < tray) window.scrollBy(0, 12);
+        kopi.style.left = e.clientX + 'px';
+        kopi.style.top = e.clientY + 'px';
+        boks.querySelectorAll('.mal').forEach((m) => m.classList.remove('over'));
+        const m = finnMal(e.clientX, e.clientY);
+        if (m) m.classList.add('over');
+      }
+    });
+    const slutt = (e, avbrutt) => {
+      if (!start) return;
+      if (kopi) {
+        kopi.remove(); kopi = null;
+        brikke.classList.remove('borte');
+        boks.querySelectorAll('.mal').forEach((m) => m.classList.remove('over'));
+        if (!avbrutt) {
+          if (valgt) velgBrikke(valgt);
+          provSlipp(brikke, finnMal(e.clientX, e.clientY));
+        }
+      } else if (!avbrutt) {
+        velgBrikke(brikke);
+      }
+      start = null;
+    };
+    brikke.addEventListener('pointerup', (e) => slutt(e, false));
+    brikke.addEventListener('pointercancel', (e) => slutt(e, true));
   });
 }
 
@@ -160,11 +304,13 @@ function visIkkeFunnet() {
 }
 
 function ruter() {
+  document.body.classList.remove('oppgavemodus');
   if ('speechSynthesis' in window) speechSynthesis.cancel();
   const deler = location.hash.replace(/^#\/?/, '').split('/').map(decodeURIComponent);
   if (deler[0] === 'tema' && deler[1]) visTema(deler[1]);
   else if (deler[0] === 'ord' && deler[1]) visBegrep(deler[1]);
   else if (deler[0] === 'bilde' && deler[1]) visBilde(deler[1]);
+  else if (deler[0] === 'oppgave' && deler[1]) visOppgave(deler[1]);
   else if (deler[0] === 'sok') visSok(deler.slice(1).join('/'));
   else visForside();
   window.scrollTo(0, 0);
