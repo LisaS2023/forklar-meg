@@ -1,0 +1,62 @@
+# Forklar meg
+
+Enkle forklaringer på lett norsk, for elever som er nye i Norge.
+Siden er laget for mobil.
+
+## Slik legger du til et nytt ord
+
+Alle ord ligger i én fil: [`data/begreper.json`](data/begreper.json).
+
+1. Åpne filen på GitHub og trykk på blyanten (✏️ «Edit this file»).
+2. Kopier et ord som finnes fra før, fra `{` til `},` og lim det inn under.
+3. Endre teksten. Hvert felt betyr:
+
+| Felt | Hva du skriver |
+|---|---|
+| `id` | Kort navn uten mellomrom og uten æøå. Eksempel: `vitnemal` |
+| `ord` | Ordet slik elevene ser det. Eksempel: `vitnemål` |
+| `tema` | Et av temaene: `samfunn`, `skole`, `hverdag`, `arbeid` |
+| `kort` | Én kort setning. Det viktigste. |
+| `forklaring` | 2–4 korte setninger, hver i egne `" "` |
+| `eksempel` | Én setning der ordet brukes |
+| `se_ogsa` | `id` til andre ord som hører sammen (kan være tom: `[]`) |
+
+4. Trykk **Commit changes**. Siden oppdateres etter et par minutter.
+
+**Pass på:** Det må være komma mellom ordene, men ikke etter det siste ordet.
+Hvis siden ikke virker etterpå, mangler det ofte et komma eller et `"`.
+
+### Mal
+
+```json
+{
+  "id": "eksempelord",
+  "ord": "eksempelord",
+  "tema": "hverdag",
+  "kort": "Én kort forklaring.",
+  "forklaring": [
+    "Første korte setning.",
+    "Andre korte setning."
+  ],
+  "eksempel": "En setning med ordet.",
+  "se_ogsa": []
+},
+```
+
+## Nytt tema
+
+Legg til et tema øverst i `data/begreper.json`, under `"temaer"`:
+
+```json
+{ "id": "helse", "navn": "Helse", "ikon": "❤️", "kort": "Kropp og helse" },
+```
+
+## Skriveregler
+
+- Korte setninger. Én ting per setning.
+- Vanlige ord. Forklar vanskelige ord med et eget begrep.
+- Skriv «du» til eleven.
+
+## Teknisk
+
+Ren HTML, CSS og JavaScript. Ingen byggesteg. Publiseres med GitHub Pages fra `main`.

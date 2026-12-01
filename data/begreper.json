@@ -1,0 +1,218 @@
+{
+  "temaer": [
+    { "id": "samfunn", "navn": "Samfunn", "ikon": "🏛️", "kort": "Hvordan Norge styres" },
+    { "id": "skole", "navn": "Skole", "ikon": "🎒", "kort": "Ord du trenger på skolen" },
+    { "id": "hverdag", "navn": "Hverdag", "ikon": "🏠", "kort": "Lege, bank og papirer" },
+    { "id": "arbeid", "navn": "Arbeid og penger", "ikon": "💼", "kort": "Jobb, lønn og skatt" }
+  ],
+  "begreper": [
+    {
+      "id": "demokrati",
+      "ord": "demokrati",
+      "tema": "samfunn",
+      "kort": "Folket bestemmer.",
+      "forklaring": [
+        "I et demokrati er det folket som bestemmer.",
+        "Folket velger hvem som skal styre landet.",
+        "Alle kan si hva de mener."
+      ],
+      "eksempel": "Norge er et demokrati. Vi har valg hvert fjerde år.",
+      "se_ogsa": ["valg", "stortinget"]
+    },
+    {
+      "id": "valg",
+      "ord": "valg",
+      "tema": "samfunn",
+      "kort": "Du stemmer på et parti.",
+      "forklaring": [
+        "Ved et valg stemmer folk på et parti.",
+        "Partiet med flest stemmer får mest makt.",
+        "Du kan stemme når du er 18 år."
+      ],
+      "eksempel": "Det er stortingsvalg i Norge hvert fjerde år.",
+      "se_ogsa": ["demokrati", "parti", "stortinget"]
+    },
+    {
+      "id": "parti",
+      "ord": "parti",
+      "tema": "samfunn",
+      "kort": "En gruppe med like meninger.",
+      "forklaring": [
+        "Et parti er en gruppe mennesker.",
+        "De har like meninger om hvordan landet skal styres.",
+        "Partiene vil få stemmer ved valg."
+      ],
+      "eksempel": "Det er mange partier i Norge.",
+      "se_ogsa": ["valg"]
+    },
+    {
+      "id": "stortinget",
+      "ord": "Stortinget",
+      "tema": "samfunn",
+      "kort": "Norges nasjonalforsamling. Her lages lover.",
+      "forklaring": [
+        "Stortinget ligger i Oslo.",
+        "Her sitter 169 politikere.",
+        "De lager lover og bestemmer hvordan pengene skal brukes."
+      ],
+      "eksempel": "Stortinget bestemte en ny lov om skolen.",
+      "se_ogsa": ["lov", "regjeringen", "valg"]
+    },
+    {
+      "id": "regjeringen",
+      "ord": "regjeringen",
+      "tema": "samfunn",
+      "kort": "De som styrer landet hver dag.",
+      "forklaring": [
+        "Regjeringen styrer Norge.",
+        "Statsministeren er sjefen i regjeringen.",
+        "Regjeringen må følge det Stortinget bestemmer."
+      ],
+      "eksempel": "Regjeringen vil bruke mer penger på helse.",
+      "se_ogsa": ["stortinget"]
+    },
+    {
+      "id": "lov",
+      "ord": "lov",
+      "tema": "samfunn",
+      "kort": "En regel alle må følge.",
+      "forklaring": [
+        "En lov er en regel for hele landet.",
+        "Alle må følge loven.",
+        "Hvis du bryter loven, kan du få straff."
+      ],
+      "eksempel": "Det er mot loven å kjøre bil uten førerkort.",
+      "se_ogsa": ["stortinget"]
+    },
+    {
+      "id": "kommune",
+      "ord": "kommune",
+      "tema": "samfunn",
+      "kort": "Byen eller stedet du bor, som styrer seg selv.",
+      "forklaring": [
+        "Norge er delt i mange kommuner.",
+        "Kommunen har ansvar for skoler, barnehager og helse.",
+        "Du bor alltid i en kommune."
+      ],
+      "eksempel": "Oslo er en kommune.",
+      "se_ogsa": ["fastlege"]
+    },
+    {
+      "id": "fravaer",
+      "ord": "fravær",
+      "tema": "skole",
+      "kort": "Når du ikke er på skolen.",
+      "forklaring": [
+        "Fravær betyr at du ikke er i timen.",
+        "På videregående kan du ha maks 10 prosent fravær i et fag.",
+        "Har du mer, kan du miste karakteren i faget."
+      ],
+      "eksempel": "Jeg var syk i to dager. Det er fravær.",
+      "se_ogsa": ["karakter"]
+    },
+    {
+      "id": "karakter",
+      "ord": "karakter",
+      "tema": "skole",
+      "kort": "Et tall som viser hvor godt du kan et fag.",
+      "forklaring": [
+        "Karakterene går fra 1 til 6.",
+        "6 er best. 1 betyr ikke bestått.",
+        "Du får karakter i hvert fag."
+      ],
+      "eksempel": "Jeg fikk 4 i matte.",
+      "se_ogsa": ["vitnemal", "fravaer"]
+    },
+    {
+      "id": "vitnemal",
+      "ord": "vitnemål",
+      "tema": "skole",
+      "kort": "Papir som viser at du er ferdig med skolen.",
+      "forklaring": [
+        "Du får vitnemål når du er ferdig med videregående.",
+        "Der står alle karakterene dine.",
+        "Du trenger det for å søke jobb eller studier."
+      ],
+      "eksempel": "Hun sendte vitnemålet sitt til universitetet.",
+      "se_ogsa": ["karakter"]
+    },
+    {
+      "id": "fastlege",
+      "ord": "fastlege",
+      "tema": "hverdag",
+      "kort": "Din egen lege.",
+      "forklaring": [
+        "Alle i Norge kan ha en fastlege.",
+        "Du går til fastlegen når du er syk.",
+        "Du må bestille time først."
+      ],
+      "eksempel": "Jeg har vondt i halsen. Jeg ringer fastlegen.",
+      "se_ogsa": ["legevakt"]
+    },
+    {
+      "id": "legevakt",
+      "ord": "legevakt",
+      "tema": "hverdag",
+      "kort": "Lege når det haster og fastlegen er stengt.",
+      "forklaring": [
+        "Legevakten er åpen om kvelden og natten.",
+        "Ring 116 117 for legevakt.",
+        "Ved fare for liv: ring 113."
+      ],
+      "eksempel": "Han skadet foten på lørdag og dro til legevakten.",
+      "se_ogsa": ["fastlege"]
+    },
+    {
+      "id": "bankid",
+      "ord": "BankID",
+      "tema": "hverdag",
+      "kort": "Ditt ID-kort på nettet.",
+      "forklaring": [
+        "Med BankID viser du hvem du er på nettet.",
+        "Du bruker det i banken, hos NAV og på helsenorge.no.",
+        "Ikke gi koden din til noen."
+      ],
+      "eksempel": "Jeg logger inn med BankID.",
+      "se_ogsa": ["nav"]
+    },
+    {
+      "id": "nav",
+      "ord": "NAV",
+      "tema": "arbeid",
+      "kort": "Kontor som hjelper med jobb og penger.",
+      "forklaring": [
+        "NAV hjelper folk som trenger jobb.",
+        "NAV gir penger hvis du er syk eller uten jobb.",
+        "Nettsiden er nav.no."
+      ],
+      "eksempel": "Hun mistet jobben og kontaktet NAV.",
+      "se_ogsa": ["bankid", "lonn"]
+    },
+    {
+      "id": "skatt",
+      "ord": "skatt",
+      "tema": "arbeid",
+      "kort": "Penger du betaler til staten.",
+      "forklaring": [
+        "Når du tjener penger, betaler du skatt.",
+        "Skatten betaler for skoler, sykehus og veier.",
+        "Du trenger et skattekort når du jobber."
+      ],
+      "eksempel": "En del av lønnen min går til skatt.",
+      "se_ogsa": ["lonn"]
+    },
+    {
+      "id": "lonn",
+      "ord": "lønn",
+      "tema": "arbeid",
+      "kort": "Penger du får for å jobbe.",
+      "forklaring": [
+        "Lønn er penger fra arbeidsgiveren.",
+        "Du får ofte lønn en gang i måneden.",
+        "Du betaler skatt av lønnen."
+      ],
+      "eksempel": "Jeg får lønn den 20. hver måned.",
+      "se_ogsa": ["skatt"]
+    }
+  ]
+}
