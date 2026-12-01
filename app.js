@@ -121,7 +121,9 @@ function visTema(id) {
         <span class="delnr">${i + 1}</span>
         <span class="deltekst"><strong>${esc(d.navn)}</strong><small>${esc(d.kort)}</small></span>
         ${d.bilde ? `<img class="delbilde" src="${esc(d.bilde)}" alt="" loading="lazy">` : ''}
-      </a></li>`).join('')}</ul>` : ''}
+      </a></li>`).join('')}</ul>
+      <h2>Oppgave</h2>
+      <ul class="ordliste">${oppgaveLenke(`#/sorter/${esc(id)}`, '🗂️ Sorter ordene', 'Dra ordene til riktig kategori.')}</ul>` : ''}
     ${bildeSeksjon(bilder)}
     ${liste.length ? `${deler.length || bilder.length ? `<h2>${deler.length ? 'Flere ord' : 'Ord'}</h2>` : ''}${ordliste(liste)}` : ''}
   `;
@@ -137,7 +139,8 @@ function visDel(temaId, delId) {
     <a class="tilbake" href="#/tema/${esc(temaId)}">← ${esc(tema.navn)}</a>
     <h1>${nr}. ${esc(del.navn)}</h1>
     <p class="ingress">${esc(del.kort)}</p>
-    ${bildeSeksjon((del.bilder || []).map((b) => (data.bilder || []).find((x) => x.id === b)).filter(Boolean))}
+    ${bildeSeksjon((del.bilder || []).map((b) => (data.bilder || []).find((x) => x.id === b)).filter(Boolean),
+      delOrd(del).length >= 3 ? oppgaveLenke(`#/koble/${esc(temaId)}/${esc(delId)}`, '🔗 Koble ord til forklaring', 'Finn riktig forklaring til hvert ord.') : '')}
     ${del.ord ? `${del.bilder ? '<h2>Ord</h2>' : ''}${ordliste(del.ord.map(finnBegrep).filter(Boolean))}` : ''}
     ${(del.grupper || []).map((g) => `
       <section class="gruppe">
@@ -158,8 +161,12 @@ function delForBilde(b) {
   return del ? { href: `#/tema/${b.tema}/${del.id}`, navn: del.navn } : { href: `#/tema/${b.tema}`, navn: tema ? tema.navn : 'Tilbake' };
 }
 
-function bildeSeksjon(bilder) {
-  if (!bilder.length) return '';
+function oppgaveLenke(href, tittel, tekst) {
+  return `<li><a href="${href}"><span class="tekst"><strong>${tittel}</strong><span>${esc(tekst)}</span></span></a></li>`;
+}
+
+function bildeSeksjon(bilder, ekstra = '') {
+  if (!bilder.length) return ekstra ? `<h2>Oppgaver</h2><ul class="ordliste">${ekstra}</ul>` : '';
   return `<h2>Bilder</h2><ul class="bildeliste">${bilder.map((b) => `
       <li><a href="#/bilde/${esc(b.id)}">
         <img src="${esc(b.fil)}" alt="" loading="lazy">
@@ -168,7 +175,7 @@ function bildeSeksjon(bilder) {
     <h2>Oppgaver</h2>
     <ul class="ordliste">${bilder.map((b) => `
       <li><a href="#/oppgave/${esc(b.id)}"><span class="tekst"><strong>✋ Dra ordene: ${esc(b.tittel)}</strong>
-        <span>Dra hvert ord til riktig sted på bildet.</span></span></a></li>`).join('')}</ul>`;
+        <span>Dra hvert ord til riktig sted på bildet.</span></span></a></li>`).join('')}${ekstra}</ul>`;
 }
 
 let forrigeHash = '';
@@ -289,37 +296,48 @@ function visOppgave(id) {
   requestAnimationFrame(() => {
     if (window.innerHeight < 900) window.scrollTo(0, boks.getBoundingClientRect().top + window.scrollY - 8);
   });
+  dragOgSlipp(boks, {
+    total: b.punkter.length,
+    igjen: () => visOppgave(id),
+    finnMal: (x, y) => {
+      let best = null; let bestAvstand = 40;
+      boks.querySelectorAll('.mal:not(.riktig)').forEach((m) => {
+        const r = m.getBoundingClientRect();
+        const d = Math.hypot(r.left + r.width / 2 - x, r.top + r.height / 2 - y);
+        if (d < bestAvstand) { best = m; bestAvstand = d; }
+      });
+      return best;
+    },
+    vedRiktig: (brikke, mal) => {
+      mal.classList.add('riktig');
+      mal.querySelector('.merke').textContent = brikke.textContent;
+      mal.setAttribute('aria-label', brikke.textContent);
+      brikke.remove();
+    },
+  });
+}
+
+// Felles motor for dra-og-slipp (og trykk-og-trykk) i alle oppgaver.
+// boks: området med målene (.mal). Brikkene ligger i .brikker i .brett.
+function dragOgSlipp(boks, { total, igjen, finnMal, vedRiktig }) {
   const status = innhold.querySelector('.status');
   const brikker = innhold.querySelector('.brikker');
   let riktige = 0;
   let valgt = null;
 
   const oppdaterStatus = () => {
-    if (riktige === b.punkter.length) {
+    if (riktige === total) {
       status.innerHTML = `🎉 Alle ${riktige} riktig! <button type="button" class="knapp" id="igjen">Prøv igjen</button>`;
-      status.querySelector('#igjen').addEventListener('click', () => visOppgave(id));
+      status.querySelector('#igjen').addEventListener('click', igjen);
     } else {
-      status.textContent = `${riktige} av ${b.punkter.length} riktig`;
+      status.textContent = `${riktige} av ${total} riktig`;
     }
-  };
-
-  const finnMal = (x, y) => {
-    let best = null; let bestAvstand = 40;
-    boks.querySelectorAll('.mal:not(.riktig)').forEach((m) => {
-      const r = m.getBoundingClientRect();
-      const d = Math.hypot(r.left + r.width / 2 - x, r.top + r.height / 2 - y);
-      if (d < bestAvstand) { best = m; bestAvstand = d; }
-    });
-    return best;
   };
 
   const provSlipp = (brikke, mal) => {
     if (!mal) return false;
     if (mal.dataset.mal === brikke.dataset.ord) {
-      mal.classList.add('riktig');
-      mal.querySelector('.merke').textContent = brikke.textContent;
-      mal.setAttribute('aria-label', brikke.textContent);
-      brikke.remove();
+      vedRiktig(brikke, mal);
       riktige++;
       si(brikke.textContent);
       oppdaterStatus();
@@ -391,6 +409,94 @@ function visOppgave(id) {
   });
 }
 
+// Finn målet (et kort/en boks) som fingeren er over
+function malUnder(boks, x, y) {
+  return [...boks.querySelectorAll('.mal:not(.riktig)')].find((m) => {
+    const r = m.getBoundingClientRect();
+    return x >= r.left - 8 && x <= r.right + 8 && y >= r.top - 8 && y <= r.bottom + 8;
+  }) || null;
+}
+
+function oppgaveTopp(tilbake, tittel, hjelp) {
+  return `${tilbake}<h1>${esc(tittel)}</h1><p class="hjelp">${esc(hjelp)}</p>`;
+}
+
+function brett(antall, ord) {
+  return `<div class="brett">
+      <p class="status" aria-live="polite">0 av ${antall} riktig</p>
+      <div class="brikker">${ord.map((o) => `<button type="button" class="brikke" data-ord="${esc(o.nokkel)}">${esc(o.tekst)}</button>`).join('')}</div>
+    </div>`;
+}
+
+// Oppgave: koble ord til forklaring (i en del av et tema)
+function visKoble(temaId, delId) {
+  const tema = finnTema(temaId);
+  const del = tema && (tema.deler || []).find((d) => d.id === delId);
+  if (!del) return visIkkeFunnet();
+  document.title = `Koble ord: ${del.navn} – Forklar meg`;
+  const ord = stokk([...new Set(delOrd(del))].map(finnBegrep).filter(Boolean)).slice(0, 6);
+  const kort = stokk([...ord]);
+  innhold.innerHTML = `
+    ${oppgaveTopp(`<a class="tilbake" href="#/tema/${esc(temaId)}/${esc(delId)}">← ${esc(del.navn)}</a>`,
+      'Koble ord til forklaring', 'Dra hvert ord til riktig forklaring. Du kan også trykke på et ord og så på en forklaring.')}
+    <ul class="koble">${kort.map((b) => `
+      <li><button type="button" class="mal koblekort" data-mal="${esc(b.id)}">
+        <span class="luke">?</span><span class="forkl">${esc(b.kort)}</span>
+      </button></li>`).join('')}</ul>
+    ${brett(ord.length, ord.map((b) => ({ nokkel: b.id, tekst: b.ord })))}
+  `;
+  document.body.classList.add('oppgavemodus');
+  const boks = innhold.querySelector('.koble');
+  dragOgSlipp(boks, {
+    total: ord.length,
+    igjen: () => visKoble(temaId, delId),
+    finnMal: (x, y) => malUnder(boks, x, y),
+    vedRiktig: (brikke, mal) => {
+      mal.classList.add('riktig');
+      mal.querySelector('.luke').textContent = brikke.textContent;
+      brikke.remove();
+    },
+  });
+}
+
+// Oppgave: sorter ordene i riktig del av temaet
+function visSorter(temaId) {
+  const tema = finnTema(temaId);
+  if (!tema || !tema.deler) return visIkkeFunnet();
+  document.title = `Sorter ordene: ${tema.navn} – Forklar meg`;
+  const teller = {};
+  tema.deler.forEach((d) => new Set(delOrd(d)).forEach((o) => { teller[o] = (teller[o] || 0) + 1; }));
+  // Bare ord som hører til én del, to fra hver del
+  const ord = stokk(tema.deler.flatMap((d) =>
+    stokk([...new Set(delOrd(d))].filter((o) => teller[o] === 1).map(finnBegrep).filter(Boolean))
+      .slice(0, 2).map((b) => ({ nokkel: d.id, tekst: b.ord }))));
+  innhold.innerHTML = `
+    ${oppgaveTopp(`<a class="tilbake" href="#/tema/${esc(temaId)}">← ${esc(tema.navn)}</a>`,
+      'Sorter ordene', 'Dra hvert ord til riktig kategori. Du kan også trykke på et ord og så på en kategori.')}
+    <ul class="sorter">${tema.deler.map((d, i) => `
+      <li><button type="button" class="mal sortboks" data-mal="${esc(d.id)}">
+        ${d.bilde ? `<img src="${esc(d.bilde)}" alt="">` : ''}
+        <strong>${i + 1}. ${esc(d.navn)}</strong>
+        <span class="lagt"></span>
+      </button></li>`).join('')}</ul>
+    ${brett(ord.length, ord)}
+  `;
+  document.body.classList.add('oppgavemodus');
+  const boks = innhold.querySelector('.sorter');
+  dragOgSlipp(boks, {
+    total: ord.length,
+    igjen: () => visSorter(temaId),
+    finnMal: (x, y) => malUnder(boks, x, y),
+    vedRiktig: (brikke, mal) => {
+      const lapp = document.createElement('span');
+      lapp.className = 'lapp';
+      lapp.textContent = brikke.textContent;
+      mal.querySelector('.lagt').appendChild(lapp);
+      brikke.remove();
+    },
+  });
+}
+
 function si(tekst) {
   if (!('speechSynthesis' in window)) return;
   speechSynthesis.cancel();
@@ -425,7 +531,9 @@ function ruter() {
   document.body.classList.remove('forside');
   if ('speechSynthesis' in window) speechSynthesis.cancel();
   const deler = location.hash.replace(/^#\/?/, '').split('/').map(decodeURIComponent);
-  if (deler[0] === 'tema' && deler[1] && deler[2]) visDel(deler[1], deler[2]);
+  if (deler[0] === 'koble' && deler[1] && deler[2]) visKoble(deler[1], deler[2]);
+  else if (deler[0] === 'sorter' && deler[1]) visSorter(deler[1]);
+  else if (deler[0] === 'tema' && deler[1] && deler[2]) visDel(deler[1], deler[2]);
   else if (deler[0] === 'tema' && deler[1]) visTema(deler[1]);
   else if (deler[0] === 'ord' && deler[1]) visBegrep(deler[1]);
   else if (deler[0] === 'bilde' && deler[1]) visBilde(deler[1]);

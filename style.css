@@ -303,3 +303,29 @@ main .sok input { border: 2px solid var(--aksent); }
 .ordbilde img { max-width: 100%; max-height: 240px; width: auto; height: auto; display: inline-block; }
 .lesmer { display: inline-block; font-size: 0.9rem; margin: 4px 0 0 6px; }
 .ovemodus .lesmer { visibility: hidden; }
+
+/* Oppgave: koble ord til forklaring */
+.koble, .sorter { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+.koble .mal, .sorter .mal {
+  position: static; transform: none; width: 100%; height: auto; border-radius: var(--radius);
+  font: inherit; color: var(--tekst); text-align: left; background: var(--kort);
+  border: 2px dashed var(--aksent); padding: 12px;
+}
+.koble .mal.over, .sorter .mal.over { transform: none; background: #fff3bf; color: #1a1d21; }
+.koblekort { display: flex; align-items: center; gap: 12px; }
+.luke {
+  flex: none; min-width: 92px; padding: 6px 10px; border-radius: 10px; text-align: center;
+  background: var(--bg); border: 2px dashed var(--kant); font-weight: 700; color: var(--dempet);
+}
+.forkl { font-size: 1.05rem; line-height: 1.35; }
+.koble .mal.riktig { border: 2px solid #2b8a3e; background: var(--kort); width: 100%; height: auto; }
+.koble .mal.riktig .luke { background: #2b8a3e; border-color: #2b8a3e; color: #fff; }
+
+/* Oppgave: sorter ordene */
+.sorter { grid-template-columns: 1fr 1fr; }
+.sortboks { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; min-height: 120px; }
+.sortboks img { height: 48px; width: auto; max-width: 100%; object-fit: contain; }
+.sortboks strong { font-size: 1rem; line-height: 1.25; }
+.lagt { display: flex; flex-wrap: wrap; gap: 4px; }
+.lapp { background: #2b8a3e; color: #fff; border-radius: 8px; padding: 2px 8px; font-size: .9rem; font-weight: 600; }
+@media (min-width: 700px) { .sorter { grid-template-columns: repeat(3, 1fr); } }
