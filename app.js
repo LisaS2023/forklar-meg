@@ -209,12 +209,14 @@ function visBegrep(id) {
   innhold.innerHTML = `
     ${tilbakeLenke(b, tema)}
     <article class="begrep">
-      <h1>${esc(b.ord)}</h1>
-      ${b.bilde ? `<div class="ordbilde"><img src="${esc(b.bilde)}" alt="Bilde: ${esc(b.ord)}"></div>` : ''}
+      <div class="ordtopp">
+        <h1>${esc(b.ord)}</h1>
+        ${'speechSynthesis' in window ? '<button class="lytt" type="button">🔊 Lytt</button>' : ''}
+      </div>
       <p class="kortsvar">${esc(b.kort)}</p>
+      ${b.bilde ? `<div class="ordbilde"><img src="${esc(b.bilde)}" alt="Bilde: ${esc(b.ord)}"></div>` : ''}
       <ul class="forklaring">${(b.forklaring || []).map((s) => `<li>${esc(s)}</li>`).join('')}</ul>
       ${b.eksempel ? `<p class="eksempel"><span class="etikett">Eksempel</span>${esc(b.eksempel)}</p>` : ''}
-      ${'speechSynthesis' in window ? '<button class="lytt" type="button">🔊 Lytt</button>' : ''}
     </article>
     ${relaterte.length ? `<h2>Se også</h2><ul class="knapper">${relaterte.map((r) =>
       `<li><a href="#/ord/${esc(r.id)}">${esc(r.ord)}</a></li>`).join('')}</ul>` : ''}

@@ -304,7 +304,9 @@
       "eksempel": "Når du lærer noe nytt, jobber hjernen.",
       "se_ogsa": [
         "nerver",
-        "sovn"
+        "sovn",
+        "sanser",
+        "storhjernen"
       ],
       "bilde": "bilder/ord/hjernen.webp?v=3"
     },
@@ -321,7 +323,9 @@
       "eksempel": "Når du løper, slår hjertet fortere.",
       "se_ogsa": [
         "blod",
-        "puls"
+        "puls",
+        "blodarer",
+        "lungene"
       ],
       "bilde": "bilder/ord/hjertet.webp?v=3"
     },
@@ -332,13 +336,15 @@
       "kort": "Rød væske som går rundt i kroppen.",
       "forklaring": [
         "Blodet går i årer.",
-        "Blodet frakter oksygen og mat til hele kroppen.",
+        "Blodet tar med seg oksygen og næring til hele kroppen.",
         "Et voksent menneske har ca. 5 liter blod."
       ],
       "eksempel": "Han skar seg i fingeren og begynte å blø.",
       "se_ogsa": [
         "hjertet",
-        "lungene"
+        "lungene",
+        "blodarer",
+        "oksygen"
       ],
       "bilde": "bilder/ord/blod.webp"
     },
@@ -371,7 +377,10 @@
       "eksempel": "Pust dypt inn, så fylles lungene med luft.",
       "se_ogsa": [
         "oksygen",
-        "blod"
+        "blod",
+        "luftror",
+        "puste",
+        "hjertet"
       ],
       "bilde": "bilder/ord/lungene.webp?v=3"
     },
@@ -387,7 +396,9 @@
       ],
       "eksempel": "Det er mindre oksygen høyt oppe på fjellet.",
       "se_ogsa": [
-        "lungene"
+        "lungene",
+        "blod",
+        "puste"
       ],
       "bilde": "bilder/ord/oksygen.webp"
     },
@@ -403,7 +414,10 @@
       ],
       "eksempel": "Jeg har vondt i magen etter middagen.",
       "se_ogsa": [
-        "naering"
+        "naering",
+        "spiseror",
+        "tarmene",
+        "fordoyelse"
       ],
       "bilde": "bilder/ord/magen.webp?v=3"
     },
@@ -413,13 +427,15 @@
       "tema": "kroppen",
       "kort": "Det kroppen trenger fra maten.",
       "forklaring": [
-        "Mat gir kroppen energi og byggesteiner.",
-        "Eksempler: protein, karbohydrater, fett, vitaminer.",
-        "Variert mat gir mest næring."
+        "Mat gir kroppen energi og hjelper den å vokse.",
+        "Fisk, kjøtt, brød, frukt og grønnsaker gir næring.",
+        "Spis mange typer mat. Da får kroppen alt den trenger."
       ],
       "eksempel": "Grønnsaker har mye næring.",
       "se_ogsa": [
-        "magen"
+        "magen",
+        "fordoyelse",
+        "blod"
       ],
       "bilde": "bilder/ord/naering.webp"
     },
@@ -452,7 +468,9 @@
       "eksempel": "Etter trening har jeg vondt i musklene.",
       "se_ogsa": [
         "skjelettet",
-        "hjertet"
+        "hjertet",
+        "sene",
+        "bevegelse"
       ],
       "bilde": "bilder/ord/muskler.webp"
     },
@@ -468,7 +486,9 @@
       ],
       "eksempel": "Nervene sier fra når vannet er for varmt.",
       "se_ogsa": [
-        "hjernen"
+        "hjernen",
+        "sanser",
+        "vondt"
       ],
       "bilde": "bilder/ord/nerver.webp"
     },
@@ -706,7 +726,9 @@
       "eksempel": "Pust rolig inn og ut.",
       "se_ogsa": [
         "lungene",
-        "oksygen"
+        "oksygen",
+        "luftror",
+        "nese"
       ],
       "bilde": "bilder/ord/puste.webp"
     },
@@ -736,7 +758,7 @@
       "forklaring": [
         "Maten går fra munnen til magen og tarmene.",
         "Underveis blir maten delt i små deler.",
-        "Kroppen tar næring fra maten. Resten går ut som avføring."
+        "Kroppen tar næring fra maten. Det kroppen ikke trenger, går ut når du går på do."
       ],
       "eksempel": "Fiber i maten er bra for fordøyelsen.",
       "se_ogsa": [
@@ -857,7 +879,7 @@
       "kort": "Knoklene midt i ryggen.",
       "forklaring": [
         "Ryggraden går fra hodet ned til bekkenet.",
-        "Den er laget av mange små knokler som kalles virvler.",
+        "Den er laget av mange små knokler.",
         "Ryggraden holder kroppen oppe og beskytter nervene."
       ],
       "eksempel": "Sitt rett, så har ryggraden det bra.",
@@ -947,7 +969,7 @@
       "kort": "Et glatt og mykt lag mellom knoklene.",
       "forklaring": [
         "Brusk sitter der knokler møtes i et ledd.",
-        "Den gjør at knoklene ikke gnisser mot hverandre.",
+        "Den gjør at knoklene ikke skraper mot hverandre.",
         "Nesa og ørene har også brusk."
       ],
       "eksempel": "Brusken i kneet gjør at det er lett å bøye beinet.",
@@ -1740,7 +1762,7 @@
       "forklaring": [
         "Ankelen gjør at du kan bøye foten.",
         "Det er lett å vrikke ankelen.",
-        "Da blir den hoven og vond."
+        "Da blir den tykk og vond."
       ],
       "eksempel": "Hun vrikket ankelen i gymtimen.",
       "se_ogsa": [
@@ -1775,7 +1797,7 @@
       "forklaring": [
         "Overhuden er tynn.",
         "Den beskytter mot skitt, bakterier og vann.",
-        "Gamle hudceller faller av, og nye kommer hele tiden."
+        "Huden lager nye lag hele tiden."
       ],
       "eksempel": "Et lite kutt går bare gjennom overhuden.",
       "se_ogsa": [
@@ -1791,7 +1813,7 @@
       "kort": "Det midterste laget av huden.",
       "forklaring": [
         "Lærhuden er tykkere enn overhuden.",
-        "Her er blodårer, nerver og svettekjertler.",
+        "Her er blodårer og nerver. Her lages også svette.",
         "Her vokser også hårene fra."
       ],
       "eksempel": "Du kjenner smerte fordi det er nerver i lærhuden.",
@@ -1841,8 +1863,7 @@
       "kort": "Det ytterste av fingeren.",
       "forklaring": [
         "Fingertuppene har mange nerver.",
-        "Derfor kjenner du veldig godt med dem.",
-        "Fingeravtrykket er på fingertuppen."
+        "Derfor kjenner du veldig godt med dem."
       ],
       "eksempel": "Hun tok forsiktig på vannet med fingertuppen.",
       "se_ogsa": [
@@ -1982,7 +2003,7 @@
       "tema": "kroppen",
       "kort": "Delen nederst i hjernen, som går ned i ryggen.",
       "forklaring": [
-        "Hjernestammen kobler hjernen til ryggmargen.",
+        "Hjernestammen kobler hjernen til nervene i ryggen.",
         "Den styrer pust og hjerteslag.",
         "Den jobber hele tiden, også når du sover."
       ],
@@ -2032,7 +2053,7 @@
       "id": "vondt",
       "ord": "vondt",
       "tema": "kroppen",
-      "kort": "Når noe i kroppen gjør vondt, kjenner du smerte.",
+      "kort": "Når noe i kroppen ikke føles bra. Du kjenner smerte.",
       "forklaring": [
         "Vi sier «Jeg har vondt i …».",
         "For eksempel vondt i hodet, magen eller halsen.",
@@ -2140,7 +2161,7 @@
       "kort": "Når kroppen reagerer på noe som ikke er farlig.",
       "forklaring": [
         "Noen er allergiske mot nøtter, pollen eller dyr.",
-        "Du kan få kløe, utslett eller tett nese.",
+        "Du kan klø, få røde prikker på huden eller bli tett i nesa.",
         "Noen allergier kan være farlige. Si fra til læreren."
       ],
       "eksempel": "Jeg har allergi mot katter.",
@@ -2157,7 +2178,7 @@
       "tema": "kroppen",
       "kort": "Noe du tar for å bli frisk eller få mindre vondt.",
       "forklaring": [
-        "Medisin kan være tabletter, mikstur eller salve.",
+        "Medisin kan være tabletter, flytende medisin eller krem.",
         "Noen medisiner må du få fra legen.",
         "Les alltid hvor mye du skal ta."
       ],
@@ -2177,7 +2198,7 @@
       "forklaring": [
         "Vaksinen lærer kroppen å kjempe mot en sykdom.",
         "Da blir du ikke så syk, eller ikke syk i det hele tatt.",
-        "I Norge får barn vaksiner på helsestasjonen og skolen."
+        "I Norge får barn og unge vaksiner på skolen."
       ],
       "eksempel": "Alle i klassen fikk vaksine i dag.",
       "se_ogsa": [

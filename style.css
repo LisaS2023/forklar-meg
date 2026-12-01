@@ -107,8 +107,10 @@ h2 { font-size: 1.25rem; margin: 24px 0 10px; }
   font-style: italic;
 }
 .etikett { display: block; font-size: 0.85rem; font-style: normal; color: var(--dempet); text-transform: uppercase; letter-spacing: 0.05em; }
+.ordtopp { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 12px; }
+.ordtopp h1 { margin: 0; }
 .lytt {
-  margin-top: 16px; font-size: 1.05rem;
+  margin: 0; font-size: 1.05rem;
   padding: 10px 16px; border-radius: 999px; border: 1px solid var(--aksent);
   background: transparent; color: var(--aksent); cursor: pointer;
 }
