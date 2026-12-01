@@ -27,16 +27,45 @@
           "id": "skjelett",
           "navn": "Skjelett og muskler",
           "kort": "Det som holder kroppen oppe og får den til å bevege seg.",
-          "ord": [
-            "skjelettet",
-            "knokkel",
-            "ledd",
-            "muskler"
-          ],
           "bilder": [
             "skjelett",
             "kneledd",
             "overarm"
+          ],
+          "grupper": [
+            {
+              "navn": "Viktige ord",
+              "ord": [
+                "skjelettet",
+                "knokkel",
+                "ledd",
+                "muskler"
+              ]
+            },
+            {
+              "navn": "Knokler i skjelettet",
+              "ord": [
+                "hodeskalle",
+                "kragebein",
+                "ribbein",
+                "overarmsbein",
+                "ryggrad",
+                "bekken",
+                "larbein",
+                "kneskal",
+                "leggbein"
+              ]
+            },
+            {
+              "navn": "I kneet og armen",
+              "ord": [
+                "brusk",
+                "sene",
+                "skulder",
+                "albue",
+                "underarm"
+              ]
+            }
           ]
         },
         {
@@ -620,6 +649,243 @@
       "se_ogsa": [
         "muskler",
         "ledd"
+      ]
+    },
+    {
+      "id": "hodeskalle",
+      "ord": "hodeskalle",
+      "tema": "kroppen",
+      "kort": "Knoklene i hodet.",
+      "forklaring": [
+        "Hodeskallen er hard som en hjelm.",
+        "Den beskytter hjernen.",
+        "Hodeskallen er laget av flere knokler som sitter sammen."
+      ],
+      "eksempel": "Hodeskallen beskytter hjernen når du faller.",
+      "se_ogsa": [
+        "hjernen",
+        "skjelettet"
+      ]
+    },
+    {
+      "id": "kragebein",
+      "ord": "kragebein",
+      "tema": "kroppen",
+      "kort": "En knokkel mellom halsen og skulderen.",
+      "forklaring": [
+        "Du har to kragebein, ett på hver side.",
+        "Du kan kjenne dem rett under halsen.",
+        "Kragebeinet holder skulderen på plass."
+      ],
+      "eksempel": "Han brakk kragebeinet da han falt av sykkelen.",
+      "se_ogsa": [
+        "skulder",
+        "skjelettet"
+      ]
+    },
+    {
+      "id": "ribbein",
+      "ord": "ribbein",
+      "tema": "kroppen",
+      "kort": "Buede knokler rundt brystet.",
+      "forklaring": [
+        "Du har 12 ribbein på hver side.",
+        "Ribbeina ligger som et bur rundt hjertet og lungene.",
+        "De beskytter organene inne i brystet."
+      ],
+      "eksempel": "Hun fikk vondt i et ribbein da hun hostet mye.",
+      "se_ogsa": [
+        "hjertet",
+        "lungene",
+        "skjelettet"
+      ]
+    },
+    {
+      "id": "overarmsbein",
+      "ord": "overarmsbein",
+      "tema": "kroppen",
+      "kort": "Knokkelen i overarmen.",
+      "forklaring": [
+        "Overarmsbeinet går fra skulderen til albuen.",
+        "Det er den største knokkelen i armen.",
+        "Musklene i armen sitter fast på den."
+      ],
+      "eksempel": "Overarmsbeinet er lengre enn underarmen.",
+      "se_ogsa": [
+        "arm",
+        "skulder",
+        "albue"
+      ]
+    },
+    {
+      "id": "ryggrad",
+      "ord": "ryggrad",
+      "tema": "kroppen",
+      "kort": "Knoklene midt i ryggen.",
+      "forklaring": [
+        "Ryggraden går fra hodet ned til bekkenet.",
+        "Den er laget av mange små knokler som kalles virvler.",
+        "Ryggraden holder kroppen oppe og beskytter nervene."
+      ],
+      "eksempel": "Sitt rett, så har ryggraden det bra.",
+      "se_ogsa": [
+        "nerver",
+        "bekken",
+        "skjelettet"
+      ]
+    },
+    {
+      "id": "bekken",
+      "ord": "bekken",
+      "tema": "kroppen",
+      "kort": "Knoklene nederst i magen, mellom ryggen og beina.",
+      "forklaring": [
+        "Bekkenet er formet som en skål.",
+        "Beina sitter fast i bekkenet.",
+        "Bekkenet bærer vekten av overkroppen."
+      ],
+      "eksempel": "Bekkenet kobler ryggraden og beina sammen.",
+      "se_ogsa": [
+        "ryggrad",
+        "larbein",
+        "skjelettet"
+      ]
+    },
+    {
+      "id": "larbein",
+      "ord": "lårbein",
+      "tema": "kroppen",
+      "kort": "Den lengste knokkelen i kroppen.",
+      "forklaring": [
+        "Lårbeinet går fra hofta ned til kneet.",
+        "Det er veldig sterkt.",
+        "Du har ett lårbein i hvert bein."
+      ],
+      "eksempel": "Lårbeinet bærer kroppen når du går.",
+      "se_ogsa": [
+        "bein",
+        "kneskal",
+        "knokkel"
+      ],
+      "bilde": "bilder/ord/knokkel.webp"
+    },
+    {
+      "id": "kneskal",
+      "ord": "kneskål",
+      "tema": "kroppen",
+      "kort": "En liten, rund knokkel foran på kneet.",
+      "forklaring": [
+        "Kneskålen beskytter kneleddet.",
+        "Du kan kjenne den hvis du tar på kneet.",
+        "Den flytter seg litt når du bøyer kneet."
+      ],
+      "eksempel": "Hun slo kneskålen i bordet.",
+      "se_ogsa": [
+        "ledd",
+        "larbein",
+        "leggbein"
+      ]
+    },
+    {
+      "id": "leggbein",
+      "ord": "leggbein",
+      "tema": "kroppen",
+      "kort": "Knoklene i leggen, mellom kneet og foten.",
+      "forklaring": [
+        "Det er to knokler i leggen.",
+        "Den største ligger foran. Du kan kjenne den på skinnleggen.",
+        "Leggbeina bærer kroppen sammen med lårbeinet."
+      ],
+      "eksempel": "Han brakk leggbeinet da han gikk på ski.",
+      "se_ogsa": [
+        "bein",
+        "kneskal",
+        "larbein"
+      ]
+    },
+    {
+      "id": "brusk",
+      "ord": "brusk",
+      "tema": "kroppen",
+      "kort": "Et glatt og mykt lag mellom knoklene.",
+      "forklaring": [
+        "Brusk sitter der knokler møtes i et ledd.",
+        "Den gjør at knoklene ikke gnisser mot hverandre.",
+        "Nesa og ørene har også brusk."
+      ],
+      "eksempel": "Brusken i kneet gjør at det er lett å bøye beinet.",
+      "se_ogsa": [
+        "ledd",
+        "kneskal"
+      ],
+      "bilde": "bilder/ord/ledd.webp?v=2"
+    },
+    {
+      "id": "sene",
+      "ord": "sene",
+      "tema": "kroppen",
+      "kort": "Et sterkt bånd som fester muskelen til knokkelen.",
+      "forklaring": [
+        "Senene sitter i enden av musklene.",
+        "Når muskelen trekker seg sammen, drar senen i knokkelen.",
+        "Da beveger kroppen seg."
+      ],
+      "eksempel": "Han strakk en sene i foten da han løp.",
+      "se_ogsa": [
+        "muskler",
+        "knokkel"
+      ],
+      "bilde": "bilder/ord/muskler.webp"
+    },
+    {
+      "id": "skulder",
+      "ord": "skulder",
+      "tema": "kroppen",
+      "kort": "Der armen sitter fast i kroppen.",
+      "forklaring": [
+        "Du har to skuldre.",
+        "Skulderen er et ledd. Den kan bevege armen i mange retninger.",
+        "Du kan trekke på skuldrene når du ikke vet noe."
+      ],
+      "eksempel": "Hun bar sekken på skulderen.",
+      "se_ogsa": [
+        "arm",
+        "ledd",
+        "kragebein"
+      ]
+    },
+    {
+      "id": "albue",
+      "ord": "albue",
+      "tema": "kroppen",
+      "kort": "Leddet midt på armen.",
+      "forklaring": [
+        "Albuen er mellom overarmen og underarmen.",
+        "Den gjør at du kan bøye armen.",
+        "Hvis du slår albuen, kan det kile rart."
+      ],
+      "eksempel": "Han slo albuen i døra.",
+      "se_ogsa": [
+        "arm",
+        "ledd",
+        "underarm"
+      ]
+    },
+    {
+      "id": "underarm",
+      "ord": "underarm",
+      "tema": "kroppen",
+      "kort": "Delen av armen mellom albuen og hånden.",
+      "forklaring": [
+        "I underarmen er det to knokler.",
+        "Musklene i underarmen beveger hånden og fingrene.",
+        "Klokka har du ofte på underarmen."
+      ],
+      "eksempel": "Hun fikk gips på underarmen.",
+      "se_ogsa": [
+        "arm",
+        "albue",
+        "overarmsbein"
       ]
     },
     {

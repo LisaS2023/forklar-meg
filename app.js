@@ -11,6 +11,7 @@ function esc(tekst) {
 }
 
 function finnTema(id) { return data.temaer.find((t) => t.id === id); }
+function finnOrd(ord) { return data.begreper.find((b) => b.ord.toLowerCase() === ord.toLowerCase()); }
 function finnBegrep(id) { return data.begreper.find((b) => b.id === id); }
 function sortert(liste) {
   return [...liste].sort((a, b) => a.ord.localeCompare(b.ord, 'nb'));
@@ -145,6 +146,11 @@ let forrigeHash = '';
 
 // Tilbake til der eleven kom fra (forsiden, et tema, en del eller et søk)
 function tilbakeLenke(b, tema) {
+  const bm = forrigeHash.match(/^#\/bilde\/([^/]+)$/);
+  if (bm) {
+    const bilde = (data.bilder || []).find((x) => x.id === bm[1]);
+    if (bilde) return `<a class="tilbake" href="${esc(forrigeHash)}">← ${esc(bilde.tittel)}</a>`;
+  }
   const m = forrigeHash.match(/^#\/tema\/([^/]+)\/([^/]+)$/);
   if (m) {
     const del = (finnTema(m[1])?.deler || []).find((d) => d.id === m[2]);
@@ -201,7 +207,7 @@ function visBilde(id) {
         <li><button type="button" data-i="${i}">
           <span class="nr">${i + 1}</span>
           <span class="ordtekst"><strong>${esc(p.ord)}</strong>${p.form ? `<small>${esc(p.form)}</small>` : ''}</span>
-        </button></li>`).join('')}
+        </button>${finnOrd(p.ord) ? `<a class="lesmer" href="#/ord/${esc(finnOrd(p.ord).id)}">Les mer →</a>` : ''}</li>`).join('')}
     </ol>
   `;
   const velg = (i) => {
