@@ -12,7 +12,7 @@ function visSpill(temaId) {
   if (!tema) return visIkkeFunnet();
   document.title = `Ordhopp: ${tema.navn} – Forklar meg`;
   const alleOrd = data.begreper.filter((b) => b.tema === temaId);
-  const ANTALL = Math.min(10, alleOrd.length);
+  const ANTALL = Math.min(5, alleOrd.length);
 
   innhold.innerHTML = `
     <a class="tilbake" href="#/tema/${esc(temaId)}">← ${esc(tema.navn)}</a>
@@ -94,7 +94,7 @@ function visSpill(temaId) {
     for (let j = 0; j < 5; j++) {
       samle.push({ x: midt - 120 + j * 60, y: BAKKE - 150 - Math.sin((j / 4) * Math.PI) * 70, tatt: false });
     }
-    const antallB = i === 0 ? 1 : (i < 4 ? 1 : 2);
+    const antallB = i < 2 ? 1 : 2;
     for (let j = 0; j < antallB; j++) {
       const venstre = j === 0 ? fra + 20 : kasse.x + kasse.w + 10;
       const hoyre = j === 0 ? (antallB === 1 ? til - 20 : kasse.x - 10) : til - 20;

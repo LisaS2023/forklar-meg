@@ -350,3 +350,44 @@ main .sok input { border: 2px solid var(--aksent); }
 .sk.trykket { transform: scale(.96); filter: brightness(.9); }
 @media (hover: hover) and (pointer: fine) { .spill-knapper { display: none; } }
 @media not ((hover: hover) and (pointer: fine)) { .pc-hjelp { display: none; } }
+
+/* Slik henger det sammen */
+.sammenhenger { list-style: none; padding: 0; margin: 0 0 8px; display: grid; gap: 12px; }
+@media (min-width: 700px) { .sammenhenger { grid-template-columns: repeat(3, 1fr); } }
+.sammenhenger a {
+  display: block; height: 100%; text-decoration: none; color: var(--tekst);
+  background: var(--kort); border: 1px solid var(--kant); border-radius: var(--radius); padding: 14px 16px;
+}
+.sammenhenger strong { display: block; font-size: 1.15rem; margin-top: 8px; color: var(--aksent); }
+.sammenhenger small { display: block; color: var(--dempet); font-size: 1rem; }
+.sh-bilder { display: flex; align-items: center; gap: 6px; color: var(--dempet); font-weight: 700; }
+.sh-bilder img { height: 52px; width: 52px; object-fit: contain; background: #fff; border-radius: 10px; padding: 3px; }
+.steg-prikker { display: flex; gap: 6px; align-items: center; margin: -4px 0 12px; }
+.steg-prikker span { width: 14px; height: 14px; border-radius: 50%; background: var(--kant); }
+.steg-prikker span.ferdig { background: #2b8a3e; }
+.steg-prikker span.naa { background: var(--aksent); transform: scale(1.25); }
+.steg-prikker span.mal-prikk { width: auto; height: auto; background: none; color: var(--dempet); font-size: .9rem; }
+.stegkort { background: var(--kort); border: 1px solid var(--kant); border-radius: var(--radius); padding: 16px; }
+.stegnr { margin: 0 0 8px; color: var(--dempet); font-weight: 600; }
+.stegtekst { font-size: 1.35rem; line-height: 1.4; font-weight: 600; margin: 0 0 12px; }
+.stegord { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 0; }
+.stegord a { padding: 4px 12px; border-radius: 999px; background: var(--aksent-lys); text-decoration: none; font-weight: 600; }
+.stegknapper { display: flex; justify-content: space-between; gap: 12px; margin-top: 16px; }
+.stegknapper .knapp { font-size: 1.15rem; padding: 12px 20px; }
+.knapp.sekundar { background: transparent; color: var(--aksent); border: 2px solid var(--aksent); }
+.rekke-svar { list-style: none; padding: 0; margin: 0 0 16px; display: grid; gap: 8px; }
+.rekke-svar li {
+  display: flex; align-items: center; gap: 12px; min-height: 64px; padding: 6px 10px;
+  border: 2px dashed var(--kant); border-radius: 12px; background: var(--kort);
+}
+.rekke-svar li > span { font-weight: 800; color: var(--dempet); font-size: 1.2rem; width: 24px; text-align: center; }
+.rekke-svar li.riktig { border: 2px solid #2b8a3e; }
+.rekke-svar img { height: 52px; width: 52px; object-fit: contain; background: #fff; border-radius: 8px; flex: none; }
+.rekke-svar small { font-size: 1rem; line-height: 1.3; }
+.rekke-valg { list-style: none; padding: 0; margin: 0 0 12px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.rekke-valg button {
+  width: 100%; font: inherit; font-weight: 600; display: flex; flex-direction: column; align-items: center; gap: 4px;
+  padding: 8px 4px; border-radius: 12px; border: 2px solid var(--aksent); background: var(--kort); color: var(--tekst); cursor: pointer;
+}
+.rekke-valg img { height: 64px; width: 100%; object-fit: contain; background: #fff; border-radius: 8px; }
+.rekke-valg button.feil { animation: rist .4s; border-color: #d9480f; }

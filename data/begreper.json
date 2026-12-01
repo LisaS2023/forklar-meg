@@ -251,7 +251,140 @@
         "tekst": "Lær ord om kroppen og hvordan den fungerer",
         "alt": "To elever ser på en skjerm med en kropp, et bein, et hjerte og lunger."
       },
-      "flere_navn": "Når kroppen er syk"
+      "flere_navn": "Når kroppen er syk",
+      "sammenhenger": [
+        {
+          "id": "pusten",
+          "tittel": "Lufta du puster inn",
+          "kort": "Fra nesa til hele kroppen.",
+          "steg": [
+            {
+              "ord": [
+                "nese",
+                "puste"
+              ],
+              "tekst": "Du puster inn luft gjennom nesa eller munnen."
+            },
+            {
+              "ord": [
+                "luftror"
+              ],
+              "tekst": "Lufta går ned i luftrøret."
+            },
+            {
+              "ord": [
+                "lungene",
+                "oksygen"
+              ],
+              "tekst": "I lungene tar kroppen oksygen fra lufta."
+            },
+            {
+              "ord": [
+                "blod"
+              ],
+              "tekst": "Oksygenet går over i blodet."
+            },
+            {
+              "ord": [
+                "hjertet",
+                "blodarer"
+              ],
+              "tekst": "Hjertet pumper blodet ut i hele kroppen."
+            },
+            {
+              "ord": [
+                "bevegelse",
+                "muskler"
+              ],
+              "tekst": "Musklene og hjernen bruker oksygenet. Da har du energi."
+            }
+          ]
+        },
+        {
+          "id": "maten",
+          "tittel": "Maten du spiser",
+          "kort": "Fra munnen til energi i kroppen.",
+          "steg": [
+            {
+              "ord": [
+                "munn"
+              ],
+              "tekst": "Du tygger maten i munnen."
+            },
+            {
+              "ord": [
+                "spiseror"
+              ],
+              "tekst": "Du svelger. Maten går ned spiserøret."
+            },
+            {
+              "ord": [
+                "magen"
+              ],
+              "tekst": "I magen blir maten blandet og delt opp."
+            },
+            {
+              "ord": [
+                "tarmene",
+                "naering"
+              ],
+              "tekst": "I tarmene tar kroppen næringen ut av maten."
+            },
+            {
+              "ord": [
+                "blod"
+              ],
+              "tekst": "Næringen går over i blodet."
+            },
+            {
+              "ord": [
+                "bevegelse",
+                "naering"
+              ],
+              "tekst": "Blodet tar næringen ut i kroppen. Du får energi til å vokse og bevege deg."
+            }
+          ]
+        },
+        {
+          "id": "nervene",
+          "tittel": "Når du tar på noe varmt",
+          "kort": "Nervene, hjernen og musklene jobber sammen.",
+          "steg": [
+            {
+              "ord": [
+                "fingertupp",
+                "sanser"
+              ],
+              "tekst": "Fingeren kjenner at koppen er varm."
+            },
+            {
+              "ord": [
+                "nerver"
+              ],
+              "tekst": "Nervene sender en beskjed til hjernen."
+            },
+            {
+              "ord": [
+                "hjernen"
+              ],
+              "tekst": "Hjernen forstår: Det er varmt! Det gjør vondt!"
+            },
+            {
+              "ord": [
+                "muskler"
+              ],
+              "tekst": "Hjernen sender en beskjed til musklene."
+            },
+            {
+              "ord": [
+                "arm",
+                "bevegelse"
+              ],
+              "tekst": "Musklene trekker armen bort. Alt går på et sekund."
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "geografi",
