@@ -129,7 +129,7 @@ window.addEventListener('hashchange', () => {
   ruter();
 });
 
-fetch('data/begreper.json')
+fetch('data/begreper.json', { cache: 'no-cache' })
   .then((r) => r.json())
   .then((json) => {
     data = json;
