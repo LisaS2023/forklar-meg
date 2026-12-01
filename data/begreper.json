@@ -257,31 +257,36 @@
       "navn": "Geografi",
       "ikon": "🌍",
       "bilde": "bilder/tema-geografi.webp",
-      "kort": "Jorda, land og natur"
+      "kort": "Jorda, land og natur",
+      "kommer_snart": true
     },
     {
       "id": "samfunn",
       "navn": "Samfunn",
       "ikon": "🏛️",
-      "kort": "Hvordan Norge styres"
+      "kort": "Hvordan Norge styres",
+      "kommer_snart": true
     },
     {
       "id": "skole",
       "navn": "Skole",
       "ikon": "🎒",
-      "kort": "Ord du trenger på skolen"
+      "kort": "Ord du trenger på skolen",
+      "kommer_snart": true
     },
     {
       "id": "hverdag",
       "navn": "Hverdag",
       "ikon": "🏠",
-      "kort": "Lege, bank og papirer"
+      "kort": "Lege, bank og papirer",
+      "kommer_snart": true
     },
     {
       "id": "arbeid",
       "navn": "Arbeid og penger",
       "ikon": "💼",
-      "kort": "Jobb, lønn og skatt"
+      "kort": "Jobb, lønn og skatt",
+      "kommer_snart": true
     }
   ],
   "begreper": [

@@ -50,13 +50,13 @@ function visForside(q = '') {
     <h2 class="forside-tittel">Hva vil du lære?</h2>
     <ul class="temaer">
       ${data.temaer.map((t) => `
-        <li><a class="tema" href="#/tema/${esc(t.id)}">
+        <li>${t.kommer_snart ? `<div class="tema snart" aria-disabled="true">` : `<a class="tema" href="#/tema/${esc(t.id)}">`}
           ${t.bilde
             ? `<img class="temabilde" src="${esc(t.bilde)}" alt="" loading="lazy">`
             : `<span class="ikon" aria-hidden="true">${esc(t.ikon)}</span>`}
           <strong>${esc(t.navn)}</strong>
           <span class="liten">${esc(t.kort)}</span>
-        </a></li>`).join('')}
+          ${t.kommer_snart ? '<span class="snartmerke">Kommer snart</span></div>' : '</a>'}</li>`).join('')}
     </ul>
     <h2 id="ordtittel">Finn et ord</h2>
     <label class="sok">
@@ -76,14 +76,21 @@ function visForside(q = '') {
   felt.addEventListener('keydown', (e) => { if (e.key === 'Enter') felt.blur(); });
 }
 
+// Ord fra temaer som ikke er klare ennå («kommer snart»), vises ikke i søket
+function synligeOrd() {
+  const skjult = new Set(data.temaer.filter((t) => t.kommer_snart).map((t) => t.id));
+  return data.begreper.filter((b) => !skjult.has(b.tema));
+}
+
 function visTreff(q) {
   const boks = document.getElementById('treff');
+  const ord = synligeOrd();
   if (!q) {
-    boks.innerHTML = `<p class="antall">Alle ord (${data.begreper.length})</p>${ordliste(sortert(data.begreper))}`;
+    boks.innerHTML = `<p class="antall">Alle ord (${ord.length})</p>${ordliste(sortert(ord))}`;
     return;
   }
   const n = normaliser(q);
-  const treff = data.begreper.filter((b) =>
+  const treff = ord.filter((b) =>
     normaliser(b.ord).includes(n) || normaliser(b.kort).includes(n));
   // Ord som starter med søket kommer først
   treff.sort((a, b) =>
@@ -96,6 +103,10 @@ function visTema(id) {
   const tema = finnTema(id);
   if (!tema) return visIkkeFunnet();
   document.title = `${tema.navn} – Forklar meg`;
+  if (tema.kommer_snart) {
+    innhold.innerHTML = `<a class="tilbake" href="#/">← Tilbake</a><h1>${esc(tema.navn)}</h1><p>Dette temaet kommer snart.</p>`;
+    return;
+  }
   const deler = tema.deler || [];
   const iGruppe = new Set(deler.flatMap(delOrd));
   const iDel = new Set(deler.flatMap((d) => d.bilder || []));
