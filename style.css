@@ -254,3 +254,4 @@ main .sok { display: block; margin-bottom: 12px; }
 main .sok input { border: 2px solid var(--aksent); }
 .antall { color: var(--dempet); margin: 4px 0 10px; font-size: 1rem; }
 .tema .temabilde { display: block; height: 96px; width: auto; max-width: 100%; object-fit: contain; }
+.forside .topp { display: none; }

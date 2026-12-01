@@ -26,6 +26,7 @@ function ordliste(liste) {
 function visForside(q = '') {
   document.title = 'Forklar meg';
   document.getElementById('hero').hidden = false;
+  document.body.classList.add('forside');
   innhold.innerHTML = `
     <h2 class="forside-tittel">Hva vil du lære?</h2>
     <ul class="temaer">
@@ -325,6 +326,7 @@ function visIkkeFunnet() {
 function ruter() {
   document.body.classList.remove('oppgavemodus');
   document.getElementById('hero').hidden = true;
+  document.body.classList.remove('forside');
   if ('speechSynthesis' in window) speechSynthesis.cancel();
   const deler = location.hash.replace(/^#\/?/, '').split('/').map(decodeURIComponent);
   if (deler[0] === 'tema' && deler[1]) visTema(deler[1]);
