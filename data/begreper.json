@@ -274,7 +274,8 @@
       "eksempel": "Hun brakk en knokkel i armen.",
       "se_ogsa": [
         "muskler"
-      ]
+      ],
+      "bilde": "bilder/ord/skjelettet.webp"
     },
     {
       "id": "muskler",
@@ -290,7 +291,8 @@
       "se_ogsa": [
         "skjelettet",
         "hjertet"
-      ]
+      ],
+      "bilde": "bilder/ord/muskler.webp"
     },
     {
       "id": "nerver",
@@ -438,7 +440,8 @@
       "se_ogsa": [
         "skjelettet",
         "ledd"
-      ]
+      ],
+      "bilde": "bilder/ord/knokkel.webp"
     },
     {
       "id": "ledd",
@@ -455,7 +458,7 @@
         "knokkel",
         "muskler"
       ],
-      "bilde": "bilder/ord/ledd.webp"
+      "bilde": "bilder/ord/ledd.webp?v=2"
     },
     {
       "id": "hud",
