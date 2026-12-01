@@ -139,14 +139,14 @@ function visDel(temaId, delId) {
     <a class="tilbake" href="#/tema/${esc(temaId)}">← ${esc(tema.navn)}</a>
     <h1>${nr}. ${esc(del.navn)}</h1>
     <p class="ingress">${esc(del.kort)}</p>
-    ${bildeSeksjon((del.bilder || []).map((b) => (data.bilder || []).find((x) => x.id === b)).filter(Boolean),
-      delOrd(del).length >= 3 ? oppgaveLenke(`#/koble/${esc(temaId)}/${esc(delId)}`, '🔗 Koble ord til forklaring', 'Finn riktig forklaring til hvert ord.') : '')}
-    ${del.ord ? `${del.bilder ? '<h2>Ord</h2>' : ''}${ordliste(del.ord.map(finnBegrep).filter(Boolean))}` : ''}
+    ${del.ord ? `<h2>Ord</h2>${ordliste(del.ord.map(finnBegrep).filter(Boolean))}` : ''}
     ${(del.grupper || []).map((g) => `
       <section class="gruppe">
         <h2>${esc(g.navn)}</h2>
         ${ordliste(g.ord.map(finnBegrep).filter(Boolean))}
       </section>`).join('')}
+    ${bildeSeksjon((del.bilder || []).map((b) => (data.bilder || []).find((x) => x.id === b)).filter(Boolean),
+      delOrd(del).length >= 3 ? oppgaveLenke(`#/koble/${esc(temaId)}/${esc(delId)}`, '🔗 Koble ord til forklaring', 'Finn riktig forklaring til hvert ord.') : '')}
   `;
 }
 
