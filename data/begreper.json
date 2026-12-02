@@ -391,8 +391,501 @@
       "navn": "Geografi",
       "ikon": "🌍",
       "bilde": "bilder/tema-geografi.webp",
-      "kort": "Jorda, land og natur",
-      "kommer_snart": true
+      "kort": "Retninger, kart, land og verden",
+      "deler": [
+        {
+          "id": "norge",
+          "navn": "Norge",
+          "kort": "Kart, retninger og landet vi bor i.",
+          "bilde": "bilder/geo/kart-norge.webp",
+          "bilder": [
+            "kompasset",
+            "kart-norge",
+            "kart-landsdeler",
+            "naturen"
+          ],
+          "grupper": [
+            {
+              "navn": "Kart og retninger",
+              "ord": [
+                "kart",
+                "kompass",
+                "himmelretning",
+                "nord",
+                "sor",
+                "ost",
+                "vest"
+              ]
+            },
+            {
+              "navn": "Landet Norge",
+              "ord": [
+                "norge",
+                "land",
+                "hovedstad",
+                "oslo",
+                "by",
+                "grense",
+                "landsdel"
+              ]
+            },
+            {
+              "navn": "Naturen",
+              "ord": [
+                "fjell",
+                "elv",
+                "innsjo",
+                "fjord",
+                "kyst",
+                "oy",
+                "skog",
+                "regn"
+              ]
+            }
+          ],
+          "retninger": [
+            {
+              "tekst": "Sverige ligger ___ for Norge.",
+              "svar": "ost",
+              "bilde": "kart-norge"
+            },
+            {
+              "tekst": "Danmark ligger ___ for Norge.",
+              "svar": "sor",
+              "bilde": "kart-norden"
+            },
+            {
+              "tekst": "Norskehavet ligger ___ for Norge.",
+              "svar": "vest",
+              "bilde": "kart-norge"
+            },
+            {
+              "tekst": "Tromsø ligger ___ for Oslo.",
+              "svar": "nord",
+              "bilde": "kart-norge"
+            },
+            {
+              "tekst": "Bergen ligger ___ for Oslo.",
+              "svar": "vest",
+              "bilde": "kart-norge"
+            },
+            {
+              "tekst": "Oslo ligger ___ for Bergen.",
+              "svar": "ost",
+              "bilde": "kart-norge"
+            },
+            {
+              "tekst": "Oslo ligger ___ for Tromsø.",
+              "svar": "sor",
+              "bilde": "kart-norge"
+            },
+            {
+              "tekst": "Finland ligger ___ for Norge.",
+              "svar": "ost",
+              "bilde": "kart-norge"
+            },
+            {
+              "tekst": "Nord-Norge ligger ___ for Trøndelag.",
+              "svar": "nord",
+              "bilde": "kart-landsdeler"
+            },
+            {
+              "tekst": "Vestlandet ligger ___ for Østlandet.",
+              "svar": "vest",
+              "bilde": "kart-landsdeler"
+            },
+            {
+              "tekst": "Østlandet ligger ___ for Vestlandet.",
+              "svar": "ost",
+              "bilde": "kart-landsdeler"
+            },
+            {
+              "tekst": "Sørlandet ligger helt ___ i Norge.",
+              "svar": "sor",
+              "bilde": "kart-landsdeler"
+            }
+          ]
+        },
+        {
+          "id": "europa",
+          "navn": "Europa",
+          "kort": "Fra Skandinavia til hele Europa.",
+          "bilde": "bilder/geo/kart-europa.webp",
+          "bilder": [
+            "kart-norden",
+            "kart-europa"
+          ],
+          "grupper": [
+            {
+              "navn": "Skandinavia og Norden",
+              "ord": [
+                "skandinavia",
+                "norden",
+                "sverige",
+                "danmark",
+                "finland",
+                "island"
+              ]
+            },
+            {
+              "navn": "Land i Europa",
+              "ord": [
+                "europa",
+                "eu",
+                "tyskland",
+                "storbritannia",
+                "frankrike",
+                "spania",
+                "italia",
+                "polen",
+                "ukraina",
+                "russland"
+              ]
+            },
+            {
+              "navn": "Hav i Europa",
+              "ord": [
+                "nordsjoen",
+                "ostersjoen",
+                "middelhavet"
+              ]
+            }
+          ],
+          "retninger": [
+            {
+              "tekst": "Finland ligger ___ for Sverige.",
+              "svar": "ost",
+              "bilde": "kart-norden"
+            },
+            {
+              "tekst": "Island ligger ___ for Norge.",
+              "svar": "vest",
+              "bilde": "kart-norden"
+            },
+            {
+              "tekst": "Danmark ligger ___ for Sverige.",
+              "svar": "sor",
+              "bilde": "kart-norden"
+            },
+            {
+              "tekst": "Tyskland ligger ___ for Danmark.",
+              "svar": "sor",
+              "bilde": "kart-europa"
+            },
+            {
+              "tekst": "Polen ligger ___ for Tyskland.",
+              "svar": "ost",
+              "bilde": "kart-europa"
+            },
+            {
+              "tekst": "Frankrike ligger ___ for Tyskland.",
+              "svar": "vest",
+              "bilde": "kart-europa"
+            },
+            {
+              "tekst": "Spania ligger ___ for Frankrike.",
+              "svar": "sor",
+              "bilde": "kart-europa"
+            },
+            {
+              "tekst": "Italia ligger ___ for Tyskland.",
+              "svar": "sor",
+              "bilde": "kart-europa"
+            },
+            {
+              "tekst": "Ukraina ligger ___ for Polen.",
+              "svar": "ost",
+              "bilde": "kart-europa"
+            },
+            {
+              "tekst": "Storbritannia ligger ___ for Tyskland.",
+              "svar": "vest",
+              "bilde": "kart-europa"
+            },
+            {
+              "tekst": "Norge ligger ___ for Tyskland.",
+              "svar": "nord",
+              "bilde": "kart-europa"
+            },
+            {
+              "tekst": "Middelhavet ligger ___ for Europa.",
+              "svar": "sor",
+              "bilde": "kart-europa"
+            }
+          ]
+        },
+        {
+          "id": "verden",
+          "navn": "Verden",
+          "kort": "Jorda, verdensdelene og havene.",
+          "bilde": "bilder/geo/ord-jorda.webp",
+          "bilder": [
+            "jordkloden",
+            "kart-verden"
+          ],
+          "grupper": [
+            {
+              "navn": "Jorda",
+              "ord": [
+                "jorda",
+                "globus",
+                "kontinent",
+                "ekvator",
+                "nordpolen",
+                "sorpolen"
+              ]
+            },
+            {
+              "navn": "De sju verdensdelene",
+              "ord": [
+                "europa",
+                "asia",
+                "afrika",
+                "nord-amerika",
+                "sor-amerika",
+                "oseania",
+                "antarktis"
+              ]
+            },
+            {
+              "navn": "Hav, vær og klima",
+              "ord": [
+                "hav",
+                "atlanterhavet",
+                "stillehavet",
+                "indiahavet",
+                "vaer",
+                "klima"
+              ]
+            }
+          ],
+          "retninger": [
+            {
+              "tekst": "Afrika ligger ___ for Europa.",
+              "svar": "sor",
+              "bilde": "kart-verden"
+            },
+            {
+              "tekst": "Asia ligger ___ for Europa.",
+              "svar": "ost",
+              "bilde": "kart-verden"
+            },
+            {
+              "tekst": "Nord-Amerika ligger ___ for Europa.",
+              "svar": "vest",
+              "bilde": "kart-verden"
+            },
+            {
+              "tekst": "Sør-Amerika ligger ___ for Nord-Amerika.",
+              "svar": "sor",
+              "bilde": "kart-verden"
+            },
+            {
+              "tekst": "Antarktis ligger ___ for Afrika.",
+              "svar": "sor",
+              "bilde": "kart-verden"
+            },
+            {
+              "tekst": "Atlanterhavet ligger ___ for Europa.",
+              "svar": "vest",
+              "bilde": "kart-verden"
+            },
+            {
+              "tekst": "Stillehavet ligger ___ for Asia.",
+              "svar": "ost",
+              "bilde": "kart-verden"
+            },
+            {
+              "tekst": "Indiahavet ligger ___ for Asia.",
+              "svar": "sor",
+              "bilde": "kart-verden"
+            },
+            {
+              "tekst": "Nordpolen ligger helt i ___.",
+              "svar": "nord",
+              "bilde": "jordkloden"
+            },
+            {
+              "tekst": "Europa ligger ___ for ekvator.",
+              "svar": "nord",
+              "bilde": "jordkloden"
+            }
+          ]
+        }
+      ],
+      "sammenhenger": [
+        {
+          "id": "retninger",
+          "tittel": "De fire retningene",
+          "kort": "Nord, øst, sør og vest.",
+          "steg": [
+            {
+              "ord": [
+                "kompass"
+              ],
+              "tekst": "Et kompass viser retningene. Den røde nålen peker mot nord."
+            },
+            {
+              "ord": [
+                "nord",
+                "kart"
+              ],
+              "tekst": "Nord er opp på kartet."
+            },
+            {
+              "ord": [
+                "ost"
+              ],
+              "tekst": "Øst er til høyre. Sola står opp i øst."
+            },
+            {
+              "ord": [
+                "sor"
+              ],
+              "tekst": "Sør er ned på kartet."
+            },
+            {
+              "ord": [
+                "vest"
+              ],
+              "tekst": "Vest er til venstre. Sola går ned i vest."
+            }
+          ]
+        },
+        {
+          "id": "hvor",
+          "tittel": "Hvor bor du?",
+          "kort": "Fra byen din til hele jorda.",
+          "steg": [
+            {
+              "ord": [
+                "oslo",
+                "by"
+              ],
+              "tekst": "Du bor i en by. Oslo er en by i Norge."
+            },
+            {
+              "ord": [
+                "norge",
+                "land"
+              ],
+              "tekst": "Byen ligger i et land. Landet heter Norge."
+            },
+            {
+              "ord": [
+                "skandinavia",
+                "sverige",
+                "danmark"
+              ],
+              "tekst": "Norge, Sverige og Danmark er Skandinavia."
+            },
+            {
+              "ord": [
+                "europa"
+              ],
+              "tekst": "Skandinavia er en del av Europa."
+            },
+            {
+              "ord": [
+                "kontinent",
+                "asia",
+                "afrika"
+              ],
+              "tekst": "Europa er en verdensdel. Det er sju verdensdeler."
+            },
+            {
+              "ord": [
+                "jorda",
+                "hav"
+              ],
+              "tekst": "Alle verdensdelene og havene er på jorda."
+            }
+          ]
+        },
+        {
+          "id": "vannet",
+          "tittel": "Vannet i naturen",
+          "kort": "Fra regn til hav, og tilbake igjen.",
+          "steg": [
+            {
+              "ord": [
+                "regn",
+                "vaer"
+              ],
+              "tekst": "Det regner og snør på fjellet."
+            },
+            {
+              "ord": [
+                "fjell"
+              ],
+              "tekst": "Snøen smelter. Vannet renner ned fra fjellet."
+            },
+            {
+              "ord": [
+                "elv"
+              ],
+              "tekst": "Vannet blir til en elv."
+            },
+            {
+              "ord": [
+                "innsjo"
+              ],
+              "tekst": "Elva renner inn i en innsjø."
+            },
+            {
+              "ord": [
+                "fjord"
+              ],
+              "tekst": "Fra innsjøen renner vannet videre ut i fjorden."
+            },
+            {
+              "ord": [
+                "hav"
+              ],
+              "tekst": "Fjorden går ut i havet. Sola varmer havet, og vannet blir til nye skyer."
+            }
+          ]
+        },
+        {
+          "id": "varmt",
+          "tittel": "Varmt og kaldt på jorda",
+          "kort": "Hvorfor er det kaldere i nord?",
+          "steg": [
+            {
+              "ord": [
+                "ekvator",
+                "klima"
+              ],
+              "tekst": "Ved ekvator er sola sterk. Der er det varmt hele året."
+            },
+            {
+              "ord": [
+                "afrika"
+              ],
+              "tekst": "Mange land i Afrika ligger nær ekvator. Der er det varmt."
+            },
+            {
+              "ord": [
+                "europa",
+                "nord"
+              ],
+              "tekst": "Europa ligger lenger nord. Det er varmt om sommeren og kaldt om vinteren."
+            },
+            {
+              "ord": [
+                "norge"
+              ],
+              "tekst": "Norge ligger langt nord i Europa. Vinteren er lang og kald."
+            },
+            {
+              "ord": [
+                "nordpolen"
+              ],
+              "tekst": "Helt i nord er Nordpolen. Der er det is og veldig kaldt."
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "samfunn",
@@ -1182,224 +1675,6 @@
         "overarmsbein"
       ],
       "bilde": "bilder/ord/underarm.webp"
-    },
-    {
-      "id": "kart",
-      "ord": "kart",
-      "tema": "geografi",
-      "kort": "En tegning av et sted, sett ovenfra.",
-      "forklaring": [
-        "Et kart viser land, byer, veier og natur.",
-        "Nord er nesten alltid øverst på kartet.",
-        "Du kan bruke kart på papir eller på mobilen."
-      ],
-      "eksempel": "Vi så på kartet for å finne veien.",
-      "se_ogsa": [
-        "himmelretning",
-        "land"
-      ]
-    },
-    {
-      "id": "himmelretning",
-      "ord": "himmelretning",
-      "tema": "geografi",
-      "kort": "Nord, sør, øst og vest.",
-      "forklaring": [
-        "Det er fire himmelretninger: nord, sør, øst og vest.",
-        "Sola står opp i øst og går ned i vest.",
-        "Nord-Norge ligger langt nord i landet."
-      ],
-      "eksempel": "Bergen ligger vest i Norge.",
-      "se_ogsa": [
-        "kart"
-      ]
-    },
-    {
-      "id": "kontinent",
-      "ord": "kontinent",
-      "tema": "geografi",
-      "kort": "En veldig stor del av jorda med land.",
-      "forklaring": [
-        "Det er sju kontinenter.",
-        "For eksempel Europa, Afrika og Asia.",
-        "Et annet ord for kontinent er verdensdel."
-      ],
-      "eksempel": "Norge ligger i Europa. Europa er et kontinent.",
-      "se_ogsa": [
-        "land",
-        "hav"
-      ]
-    },
-    {
-      "id": "land",
-      "ord": "land",
-      "tema": "geografi",
-      "kort": "Et område med egne grenser og eget styre.",
-      "forklaring": [
-        "Det finnes nesten 200 land i verden.",
-        "Hvert land har grenser, et flagg og en hovedstad.",
-        "Norge er et land."
-      ],
-      "eksempel": "Sverige er et land ved siden av Norge.",
-      "se_ogsa": [
-        "grense",
-        "hovedstad",
-        "kontinent"
-      ]
-    },
-    {
-      "id": "grense",
-      "ord": "grense",
-      "tema": "geografi",
-      "kort": "Linjen mellom to land eller områder.",
-      "forklaring": [
-        "En grense viser hvor et land slutter.",
-        "Norge har grense mot Sverige, Finland og Russland.",
-        "På kartet er grensen ofte en strek."
-      ],
-      "eksempel": "Vi kjørte over grensen til Sverige.",
-      "se_ogsa": [
-        "land"
-      ]
-    },
-    {
-      "id": "hovedstad",
-      "ord": "hovedstad",
-      "tema": "geografi",
-      "kort": "Den viktigste byen i et land.",
-      "forklaring": [
-        "I hovedstaden sitter ofte regjeringen.",
-        "Oslo er hovedstaden i Norge.",
-        "Hvert land har en hovedstad."
-      ],
-      "eksempel": "Stockholm er hovedstaden i Sverige.",
-      "se_ogsa": [
-        "land",
-        "stortinget"
-      ]
-    },
-    {
-      "id": "hav",
-      "ord": "hav",
-      "tema": "geografi",
-      "kort": "Et veldig stort område med saltvann.",
-      "forklaring": [
-        "Havet dekker mesteparten av jorda.",
-        "Vannet i havet er salt.",
-        "Norge ligger ved Nordsjøen og Norskehavet."
-      ],
-      "eksempel": "Båten seilte ut på havet.",
-      "se_ogsa": [
-        "fjord",
-        "oy"
-      ]
-    },
-    {
-      "id": "fjord",
-      "ord": "fjord",
-      "tema": "geografi",
-      "kort": "En lang arm av havet inn i landet.",
-      "forklaring": [
-        "En fjord er smal og lang.",
-        "Ofte er det høye fjell på begge sider.",
-        "Norge har mange kjente fjorder."
-      ],
-      "eksempel": "Sognefjorden er den lengste fjorden i Norge.",
-      "se_ogsa": [
-        "hav",
-        "fjell"
-      ]
-    },
-    {
-      "id": "fjell",
-      "ord": "fjell",
-      "tema": "geografi",
-      "kort": "Et høyt og stort berg.",
-      "forklaring": [
-        "Fjell er mye høyere enn en bakke.",
-        "På toppen kan det ligge snø hele året.",
-        "Mange i Norge går tur på fjellet."
-      ],
-      "eksempel": "Galdhøpiggen er det høyeste fjellet i Norge.",
-      "se_ogsa": [
-        "fjord"
-      ]
-    },
-    {
-      "id": "oy",
-      "ord": "øy",
-      "tema": "geografi",
-      "kort": "Land med vann rundt seg på alle sider.",
-      "forklaring": [
-        "En øy kan være liten eller veldig stor.",
-        "Du kommer dit med båt, ferje eller bro.",
-        "Norge har mange tusen øyer."
-      ],
-      "eksempel": "Vi tok ferja ut til øya.",
-      "se_ogsa": [
-        "hav"
-      ]
-    },
-    {
-      "id": "elv",
-      "ord": "elv",
-      "tema": "geografi",
-      "kort": "Vann som renner i naturen.",
-      "forklaring": [
-        "En elv renner fra fjellet og ned til havet eller en innsjø.",
-        "Vannet i en elv er ferskt, ikke salt.",
-        "Glomma er den lengste elva i Norge."
-      ],
-      "eksempel": "Vi fisket i elva.",
-      "se_ogsa": [
-        "innsjo",
-        "hav"
-      ]
-    },
-    {
-      "id": "innsjo",
-      "ord": "innsjø",
-      "tema": "geografi",
-      "kort": "Et stort område med ferskvann inne på land.",
-      "forklaring": [
-        "En innsjø har land rundt seg.",
-        "Vannet er ikke salt.",
-        "Mjøsa er den største innsjøen i Norge."
-      ],
-      "eksempel": "Om sommeren bader vi i innsjøen.",
-      "se_ogsa": [
-        "elv"
-      ]
-    },
-    {
-      "id": "klima",
-      "ord": "klima",
-      "tema": "geografi",
-      "kort": "Hvordan været pleier å være et sted.",
-      "forklaring": [
-        "Klima er været over mange år.",
-        "Norge har kalde vintre og ganske kalde somre.",
-        "Været er i dag. Klima er over lang tid."
-      ],
-      "eksempel": "Det er varmere klima i Spania enn i Norge.",
-      "se_ogsa": [
-        "vaer"
-      ]
-    },
-    {
-      "id": "vaer",
-      "ord": "vær",
-      "tema": "geografi",
-      "kort": "Hvordan det er ute akkurat nå.",
-      "forklaring": [
-        "Været kan være sol, regn, vind eller snø.",
-        "Været kan endre seg fort.",
-        "Du kan se været på yr.no."
-      ],
-      "eksempel": "I dag er det fint vær.",
-      "se_ogsa": [
-        "klima"
-      ]
     },
     {
       "id": "demokrati",
@@ -2372,6 +2647,1062 @@
         "medisin"
       ],
       "bilde": "bilder/ord/lege.webp"
+    },
+    {
+      "id": "kart",
+      "ord": "kart",
+      "tema": "geografi",
+      "kort": "En tegning av et sted, sett ovenfra.",
+      "forklaring": [
+        "Et kart viser land, byer, veier og natur.",
+        "Nord er nesten alltid øverst på kartet.",
+        "Du kan bruke kart på papir eller på mobilen."
+      ],
+      "eksempel": "Vi så på kartet for å finne veien.",
+      "se_ogsa": [
+        "kompass",
+        "himmelretning",
+        "nord"
+      ],
+      "bilde": "bilder/geo/kart-norge.webp"
+    },
+    {
+      "id": "kompass",
+      "ord": "kompass",
+      "tema": "geografi",
+      "kort": "En ting som viser hvor nord er.",
+      "forklaring": [
+        "Nålen i kompasset peker alltid mot nord.",
+        "Når du vet hvor nord er, finner du også sør, øst og vest.",
+        "Mobilen har også et kompass."
+      ],
+      "eksempel": "På tur bruker vi kart og kompass.",
+      "se_ogsa": [
+        "himmelretning",
+        "nord",
+        "kart"
+      ],
+      "bilde": "bilder/geo/ord-kompass.webp"
+    },
+    {
+      "id": "himmelretning",
+      "ord": "himmelretning",
+      "tema": "geografi",
+      "kort": "Nord, sør, øst eller vest.",
+      "forklaring": [
+        "Det er fire himmelretninger: nord, øst, sør og vest.",
+        "Vi bruker dem for å si hvor noe ligger.",
+        "Et annet ord er retning."
+      ],
+      "eksempel": "Bergen ligger vest i Norge.",
+      "se_ogsa": [
+        "nord",
+        "sor",
+        "ost",
+        "vest"
+      ],
+      "bilde": "bilder/geo/ord-himmelretning.webp"
+    },
+    {
+      "id": "nord",
+      "ord": "nord",
+      "tema": "geografi",
+      "kort": "Retningen opp på kartet.",
+      "forklaring": [
+        "På kartet er nord oppe.",
+        "Det er kaldere jo lenger nord du kommer.",
+        "Helt i nord ligger nordpolen."
+      ],
+      "eksempel": "Tromsø ligger nord i Norge.",
+      "se_ogsa": [
+        "sor",
+        "kompass",
+        "nordpolen"
+      ],
+      "bilde": "bilder/geo/ord-nord.webp"
+    },
+    {
+      "id": "sor",
+      "ord": "sør",
+      "tema": "geografi",
+      "kort": "Retningen ned på kartet.",
+      "forklaring": [
+        "På kartet er sør nede.",
+        "Sør er motsatt av nord.",
+        "Det er ofte varmere i sør."
+      ],
+      "eksempel": "Danmark ligger sør for Norge.",
+      "se_ogsa": [
+        "nord",
+        "kompass",
+        "sorpolen"
+      ],
+      "bilde": "bilder/geo/ord-sor.webp"
+    },
+    {
+      "id": "ost",
+      "ord": "øst",
+      "tema": "geografi",
+      "kort": "Retningen til høyre på kartet.",
+      "forklaring": [
+        "På kartet er øst til høyre.",
+        "Sola står opp i øst.",
+        "Øst er motsatt av vest."
+      ],
+      "eksempel": "Sverige ligger øst for Norge.",
+      "se_ogsa": [
+        "vest",
+        "kompass",
+        "sverige"
+      ],
+      "bilde": "bilder/geo/ord-ost.webp"
+    },
+    {
+      "id": "vest",
+      "ord": "vest",
+      "tema": "geografi",
+      "kort": "Retningen til venstre på kartet.",
+      "forklaring": [
+        "På kartet er vest til venstre.",
+        "Sola går ned i vest.",
+        "Vest er motsatt av øst."
+      ],
+      "eksempel": "Bergen ligger vest i Norge.",
+      "se_ogsa": [
+        "ost",
+        "kompass",
+        "hav"
+      ],
+      "bilde": "bilder/geo/ord-vest.webp"
+    },
+    {
+      "id": "norge",
+      "ord": "Norge",
+      "tema": "geografi",
+      "kort": "Landet vi bor i. Det ligger nord i Europa.",
+      "forklaring": [
+        "Norge er et langt og smalt land.",
+        "Norge har mye fjell, fjorder og kyst.",
+        "Norge er en del av Skandinavia."
+      ],
+      "eksempel": "Det bor omtrent 5,5 millioner mennesker i Norge.",
+      "se_ogsa": [
+        "oslo",
+        "skandinavia",
+        "europa"
+      ],
+      "bilde": "bilder/geo/ord-norge.webp"
+    },
+    {
+      "id": "land",
+      "ord": "land",
+      "tema": "geografi",
+      "kort": "Et område med egne grenser og eget styre.",
+      "forklaring": [
+        "Det finnes nesten 200 land i verden.",
+        "Hvert land har grenser, et flagg og en hovedstad.",
+        "Norge er et land."
+      ],
+      "eksempel": "Sverige er et land ved siden av Norge.",
+      "se_ogsa": [
+        "grense",
+        "hovedstad",
+        "kontinent"
+      ],
+      "bilde": "bilder/geo/ord-norge.webp"
+    },
+    {
+      "id": "hovedstad",
+      "ord": "hovedstad",
+      "tema": "geografi",
+      "kort": "Den viktigste byen i et land.",
+      "forklaring": [
+        "I hovedstaden sitter ofte regjeringen.",
+        "Oslo er hovedstaden i Norge.",
+        "Hvert land har en hovedstad."
+      ],
+      "eksempel": "Stockholm er hovedstaden i Sverige.",
+      "se_ogsa": [
+        "oslo",
+        "by",
+        "land"
+      ],
+      "bilde": "bilder/geo/ord-hovedstad.webp"
+    },
+    {
+      "id": "oslo",
+      "ord": "Oslo",
+      "tema": "geografi",
+      "kort": "Hovedstaden i Norge. Den største byen.",
+      "forklaring": [
+        "Oslo ligger sør-øst i Norge.",
+        "Stortinget og regjeringen er i Oslo.",
+        "Oslo ligger innerst i Oslofjorden."
+      ],
+      "eksempel": "Vi tok toget til Oslo.",
+      "se_ogsa": [
+        "hovedstad",
+        "by",
+        "norge"
+      ],
+      "bilde": "bilder/geo/ord-oslo.webp"
+    },
+    {
+      "id": "by",
+      "ord": "by",
+      "tema": "geografi",
+      "kort": "Et sted der mange mennesker bor tett.",
+      "forklaring": [
+        "I en by er det mange hus, butikker og veier.",
+        "Oslo, Bergen og Trondheim er store byer i Norge.",
+        "Mange byer ligger ved sjøen."
+      ],
+      "eksempel": "Jeg bor i en by, men besteforeldrene mine bor på landet.",
+      "se_ogsa": [
+        "oslo",
+        "hovedstad",
+        "fjord"
+      ],
+      "bilde": "bilder/geo/ord-by.webp"
+    },
+    {
+      "id": "grense",
+      "ord": "grense",
+      "tema": "geografi",
+      "kort": "Linjen mellom to land.",
+      "forklaring": [
+        "En grense viser hvor et land slutter.",
+        "Norge har grense mot Sverige, Finland og Russland.",
+        "På kartet er grensen en strek."
+      ],
+      "eksempel": "Vi kjørte over grensen til Sverige.",
+      "se_ogsa": [
+        "land",
+        "sverige",
+        "kart"
+      ],
+      "bilde": "bilder/geo/ord-grense.webp"
+    },
+    {
+      "id": "landsdel",
+      "ord": "landsdel",
+      "tema": "geografi",
+      "kort": "En stor del av et land.",
+      "forklaring": [
+        "Norge har fem landsdeler.",
+        "De heter Nord-Norge, Trøndelag, Vestlandet, Østlandet og Sørlandet.",
+        "Navnet sier ofte hvor landsdelen ligger."
+      ],
+      "eksempel": "Vestlandet ligger vest i Norge.",
+      "se_ogsa": [
+        "norge",
+        "nord",
+        "vest"
+      ],
+      "bilde": "bilder/geo/ord-landsdel.webp"
+    },
+    {
+      "id": "fjell",
+      "ord": "fjell",
+      "tema": "geografi",
+      "kort": "Et høyt og stort berg.",
+      "forklaring": [
+        "Fjell er mye høyere enn en bakke.",
+        "På toppen kan det ligge snø hele året.",
+        "Mange i Norge går tur på fjellet."
+      ],
+      "eksempel": "Galdhøpiggen er det høyeste fjellet i Norge.",
+      "se_ogsa": [
+        "elv",
+        "regn",
+        "fjord"
+      ],
+      "bilde": "bilder/geo/ord-fjell.webp"
+    },
+    {
+      "id": "elv",
+      "ord": "elv",
+      "tema": "geografi",
+      "kort": "Vann som renner i naturen.",
+      "forklaring": [
+        "En elv renner fra fjellet og ned mot havet.",
+        "Vannet i en elv er ferskt, ikke salt.",
+        "Glomma er den lengste elva i Norge."
+      ],
+      "eksempel": "Vi fisket i elva.",
+      "se_ogsa": [
+        "fjell",
+        "innsjo",
+        "fjord"
+      ],
+      "bilde": "bilder/geo/ord-elv.webp"
+    },
+    {
+      "id": "innsjo",
+      "ord": "innsjø",
+      "tema": "geografi",
+      "kort": "Et stort vann med land rundt.",
+      "forklaring": [
+        "En innsjø ligger inne på land.",
+        "Vannet er ikke salt.",
+        "Mjøsa er den største innsjøen i Norge."
+      ],
+      "eksempel": "Om sommeren bader vi i innsjøen.",
+      "se_ogsa": [
+        "elv",
+        "hav"
+      ],
+      "bilde": "bilder/geo/ord-innsjo.webp"
+    },
+    {
+      "id": "fjord",
+      "ord": "fjord",
+      "tema": "geografi",
+      "kort": "En lang arm av havet inn i landet.",
+      "forklaring": [
+        "En fjord er lang og smal.",
+        "Ofte er det høye fjell på begge sider.",
+        "Vannet i fjorden er salt, som i havet."
+      ],
+      "eksempel": "Sognefjorden er den lengste fjorden i Norge.",
+      "se_ogsa": [
+        "hav",
+        "fjell",
+        "kyst"
+      ],
+      "bilde": "bilder/geo/ord-fjord.webp"
+    },
+    {
+      "id": "kyst",
+      "ord": "kyst",
+      "tema": "geografi",
+      "kort": "Der landet møter havet.",
+      "forklaring": [
+        "Norge har en veldig lang kyst.",
+        "Langs kysten ligger mange byer.",
+        "Ved kysten kan du se båter og strender."
+      ],
+      "eksempel": "Bergen ligger ved kysten.",
+      "se_ogsa": [
+        "hav",
+        "fjord",
+        "oy"
+      ],
+      "bilde": "bilder/geo/ord-kyst.webp"
+    },
+    {
+      "id": "oy",
+      "ord": "øy",
+      "tema": "geografi",
+      "kort": "Land med vann rundt seg på alle sider.",
+      "forklaring": [
+        "En øy kan være liten eller veldig stor.",
+        "Du kommer dit med båt, ferje eller bro.",
+        "Norge har mange tusen øyer."
+      ],
+      "eksempel": "Vi tok ferja ut til øya.",
+      "se_ogsa": [
+        "hav",
+        "kyst",
+        "island"
+      ],
+      "bilde": "bilder/geo/ord-oy.webp"
+    },
+    {
+      "id": "skog",
+      "ord": "skog",
+      "tema": "geografi",
+      "kort": "Et stort område med mange trær.",
+      "forklaring": [
+        "I Norge er det mye skog.",
+        "I skogen bor mange dyr.",
+        "Vi får tre og papir fra skogen."
+      ],
+      "eksempel": "Vi plukket blåbær i skogen.",
+      "se_ogsa": [
+        "fjell",
+        "klima"
+      ],
+      "bilde": "bilder/geo/ord-skog.webp"
+    },
+    {
+      "id": "regn",
+      "ord": "regn",
+      "tema": "geografi",
+      "kort": "Vann som faller ned fra skyene.",
+      "forklaring": [
+        "Regn er dråper av vann.",
+        "Når det er kaldt, kommer det snø i stedet.",
+        "Regnet blir til elver og innsjøer."
+      ],
+      "eksempel": "Ta med paraply, det er meldt regn.",
+      "se_ogsa": [
+        "vaer",
+        "elv",
+        "fjell"
+      ],
+      "bilde": "bilder/geo/ord-regn.webp"
+    },
+    {
+      "id": "skandinavia",
+      "ord": "Skandinavia",
+      "tema": "geografi",
+      "kort": "Norge, Sverige og Danmark sammen.",
+      "forklaring": [
+        "Skandinavia er tre land: Norge, Sverige og Danmark.",
+        "Språkene ligner. Vi kan forstå hverandre.",
+        "Skandinavia er en del av Europa."
+      ],
+      "eksempel": "Norge er et land i Skandinavia.",
+      "se_ogsa": [
+        "norden",
+        "norge",
+        "europa"
+      ],
+      "bilde": "bilder/geo/ord-skandinavia.webp"
+    },
+    {
+      "id": "norden",
+      "ord": "Norden",
+      "tema": "geografi",
+      "kort": "Skandinavia + Finland og Island.",
+      "forklaring": [
+        "Norden er fem land: Norge, Sverige, Danmark, Finland og Island.",
+        "Norden er større enn Skandinavia.",
+        "Landene i Norden samarbeider mye."
+      ],
+      "eksempel": "Finland er med i Norden, men ikke i Skandinavia.",
+      "se_ogsa": [
+        "skandinavia",
+        "finland",
+        "island"
+      ],
+      "bilde": "bilder/geo/ord-norden.webp"
+    },
+    {
+      "id": "sverige",
+      "ord": "Sverige",
+      "tema": "geografi",
+      "kort": "Landet øst for Norge. Hovedstaden er Stockholm.",
+      "forklaring": [
+        "Sverige har en lang grense mot Norge.",
+        "Sverige er med i Skandinavia.",
+        "Svensk ligner mye på norsk."
+      ],
+      "eksempel": "Vi kjørte fra Oslo til Stockholm i Sverige.",
+      "se_ogsa": [
+        "norge",
+        "skandinavia",
+        "grense"
+      ],
+      "bilde": "bilder/geo/ord-sverige.webp"
+    },
+    {
+      "id": "danmark",
+      "ord": "Danmark",
+      "tema": "geografi",
+      "kort": "Landet sør for Norge. Hovedstaden er København.",
+      "forklaring": [
+        "Danmark er et lite og flatt land.",
+        "Mellom Norge og Danmark er det hav.",
+        "Danmark er med i Skandinavia."
+      ],
+      "eksempel": "Vi tok båten fra Oslo til København i Danmark.",
+      "se_ogsa": [
+        "skandinavia",
+        "sor",
+        "norge"
+      ],
+      "bilde": "bilder/geo/ord-danmark.webp"
+    },
+    {
+      "id": "finland",
+      "ord": "Finland",
+      "tema": "geografi",
+      "kort": "Et land i Norden. Hovedstaden er Helsingfors.",
+      "forklaring": [
+        "Finland ligger øst for Sverige.",
+        "Finland har mange tusen innsjøer.",
+        "Finland er med i Norden, men ikke i Skandinavia."
+      ],
+      "eksempel": "Norge har grense mot Finland helt i nord.",
+      "se_ogsa": [
+        "norden",
+        "innsjo",
+        "sverige"
+      ],
+      "bilde": "bilder/geo/ord-finland.webp"
+    },
+    {
+      "id": "island",
+      "ord": "Island",
+      "tema": "geografi",
+      "kort": "En stor øy vest for Norge. Hovedstaden er Reykjavik.",
+      "forklaring": [
+        "Island ligger langt ute i havet.",
+        "På Island er det vulkaner og varme kilder.",
+        "Island er med i Norden."
+      ],
+      "eksempel": "Vi fløy fra Oslo til Island.",
+      "se_ogsa": [
+        "norden",
+        "oy",
+        "vest"
+      ],
+      "bilde": "bilder/geo/ord-island.webp"
+    },
+    {
+      "id": "europa",
+      "ord": "Europa",
+      "tema": "geografi",
+      "kort": "Verdensdelen der Norge ligger.",
+      "forklaring": [
+        "Europa er en av sju verdensdeler.",
+        "Det er rundt 45 land i Europa.",
+        "Skandinavia er den nordlige delen av Europa."
+      ],
+      "eksempel": "Norge, Tyskland og Spania er land i Europa.",
+      "se_ogsa": [
+        "kontinent",
+        "skandinavia",
+        "eu"
+      ],
+      "bilde": "bilder/geo/ord-europa.webp"
+    },
+    {
+      "id": "eu",
+      "ord": "EU",
+      "tema": "geografi",
+      "kort": "Et samarbeid mellom 27 land i Europa.",
+      "forklaring": [
+        "EU betyr Den europeiske union.",
+        "Landene i EU samarbeider om handel og lover.",
+        "Norge er ikke med i EU, men samarbeider mye med EU."
+      ],
+      "eksempel": "Sverige og Danmark er med i EU.",
+      "se_ogsa": [
+        "europa",
+        "land"
+      ],
+      "bilde": "bilder/geo/ord-eu.webp"
+    },
+    {
+      "id": "tyskland",
+      "ord": "Tyskland",
+      "tema": "geografi",
+      "kort": "Et stort land sør for Danmark. Hovedstaden er Berlin.",
+      "forklaring": [
+        "Tyskland ligger midt i Europa.",
+        "Det bor mange mennesker i Tyskland.",
+        "Tyskland har grense mot ni land."
+      ],
+      "eksempel": "Berlin er hovedstaden i Tyskland.",
+      "se_ogsa": [
+        "danmark",
+        "europa",
+        "polen"
+      ],
+      "bilde": "bilder/geo/ord-tyskland.webp"
+    },
+    {
+      "id": "storbritannia",
+      "ord": "Storbritannia",
+      "tema": "geografi",
+      "kort": "Et land på øyer vest i Europa. Hovedstaden er London.",
+      "forklaring": [
+        "Storbritannia ligger på andre siden av Nordsjøen.",
+        "Der snakker de engelsk.",
+        "England og Skottland er deler av Storbritannia."
+      ],
+      "eksempel": "Vi fløy fra Bergen til London i Storbritannia.",
+      "se_ogsa": [
+        "nordsjoen",
+        "oy",
+        "europa"
+      ],
+      "bilde": "bilder/geo/ord-storbritannia.webp"
+    },
+    {
+      "id": "frankrike",
+      "ord": "Frankrike",
+      "tema": "geografi",
+      "kort": "Et stort land vest i Europa. Hovedstaden er Paris.",
+      "forklaring": [
+        "Frankrike ligger vest for Tyskland.",
+        "Der snakker de fransk.",
+        "Frankrike har kyst mot Atlanterhavet og Middelhavet."
+      ],
+      "eksempel": "Eiffeltårnet står i Paris i Frankrike.",
+      "se_ogsa": [
+        "spania",
+        "tyskland",
+        "europa"
+      ],
+      "bilde": "bilder/geo/ord-frankrike.webp"
+    },
+    {
+      "id": "spania",
+      "ord": "Spania",
+      "tema": "geografi",
+      "kort": "Et varmt land sør-vest i Europa. Hovedstaden er Madrid.",
+      "forklaring": [
+        "Spania ligger sør for Frankrike.",
+        "Der snakker de spansk.",
+        "Mange nordmenn reiser til Spania på ferie."
+      ],
+      "eksempel": "Det er varmere i Spania enn i Norge.",
+      "se_ogsa": [
+        "frankrike",
+        "middelhavet",
+        "klima"
+      ],
+      "bilde": "bilder/geo/ord-spania.webp"
+    },
+    {
+      "id": "italia",
+      "ord": "Italia",
+      "tema": "geografi",
+      "kort": "Et land sør i Europa som ligner en støvel. Hovedstaden er Roma.",
+      "forklaring": [
+        "Italia stikker ut i Middelhavet.",
+        "Der snakker de italiensk.",
+        "Pizza og pasta kommer fra Italia."
+      ],
+      "eksempel": "Roma er hovedstaden i Italia.",
+      "se_ogsa": [
+        "middelhavet",
+        "sor",
+        "europa"
+      ],
+      "bilde": "bilder/geo/ord-italia.webp"
+    },
+    {
+      "id": "polen",
+      "ord": "Polen",
+      "tema": "geografi",
+      "kort": "Et land øst for Tyskland. Hovedstaden er Warszawa.",
+      "forklaring": [
+        "Polen ligger ved Østersjøen.",
+        "Der snakker de polsk.",
+        "Mange polakker bor og jobber i Norge."
+      ],
+      "eksempel": "Polen har grense mot Tyskland og Ukraina.",
+      "se_ogsa": [
+        "tyskland",
+        "ukraina",
+        "ostersjoen"
+      ],
+      "bilde": "bilder/geo/ord-polen.webp"
+    },
+    {
+      "id": "ukraina",
+      "ord": "Ukraina",
+      "tema": "geografi",
+      "kort": "Et stort land øst i Europa. Hovedstaden er Kyiv.",
+      "forklaring": [
+        "Ukraina ligger øst for Polen.",
+        "Ukraina er det største landet som ligger helt i Europa.",
+        "Der snakker de ukrainsk."
+      ],
+      "eksempel": "Kyiv er hovedstaden i Ukraina.",
+      "se_ogsa": [
+        "polen",
+        "russland",
+        "ost"
+      ],
+      "bilde": "bilder/geo/ord-ukraina.webp"
+    },
+    {
+      "id": "russland",
+      "ord": "Russland",
+      "tema": "geografi",
+      "kort": "Verdens største land. Det ligger i Europa og Asia.",
+      "forklaring": [
+        "Russland har en kort grense mot Norge helt i nord.",
+        "Hovedstaden er Moskva.",
+        "Den største delen av Russland ligger i Asia."
+      ],
+      "eksempel": "Russland er så stort at det ligger i to verdensdeler.",
+      "se_ogsa": [
+        "grense",
+        "europa",
+        "asia"
+      ],
+      "bilde": "bilder/geo/ord-russland.webp"
+    },
+    {
+      "id": "nordsjoen",
+      "ord": "Nordsjøen",
+      "tema": "geografi",
+      "kort": "Havet mellom Norge og Storbritannia.",
+      "forklaring": [
+        "Nordsjøen ligger sør-vest for Norge.",
+        "I Nordsjøen finner vi olje og gass.",
+        "Det er mye fisk i Nordsjøen."
+      ],
+      "eksempel": "Oljeplattformene står ute i Nordsjøen.",
+      "se_ogsa": [
+        "hav",
+        "storbritannia",
+        "norge"
+      ],
+      "bilde": "bilder/geo/ord-nordsjoen.webp"
+    },
+    {
+      "id": "ostersjoen",
+      "ord": "Østersjøen",
+      "tema": "geografi",
+      "kort": "Havet øst for Sverige.",
+      "forklaring": [
+        "Østersjøen ligger mellom Sverige, Finland, Polen og Tyskland.",
+        "Vannet er lite salt.",
+        "Mange båter går over Østersjøen."
+      ],
+      "eksempel": "Båten gikk fra Stockholm til Helsingfors over Østersjøen.",
+      "se_ogsa": [
+        "sverige",
+        "polen",
+        "hav"
+      ],
+      "bilde": "bilder/geo/ord-ostersjoen.webp"
+    },
+    {
+      "id": "middelhavet",
+      "ord": "Middelhavet",
+      "tema": "geografi",
+      "kort": "Havet mellom Europa og Afrika.",
+      "forklaring": [
+        "Middelhavet ligger sør for Europa.",
+        "Spania, Italia og Hellas ligger ved Middelhavet.",
+        "Det er varmt og mye sol ved Middelhavet."
+      ],
+      "eksempel": "Vi badet i Middelhavet i Spania.",
+      "se_ogsa": [
+        "afrika",
+        "europa",
+        "spania"
+      ],
+      "bilde": "bilder/geo/ord-middelhavet.webp"
+    },
+    {
+      "id": "jorda",
+      "ord": "jorda",
+      "tema": "geografi",
+      "kort": "Planeten vi bor på.",
+      "forklaring": [
+        "Jorda er rund som en ball.",
+        "Det meste av jorda er dekket av hav.",
+        "Jorda går rundt sola på ett år."
+      ],
+      "eksempel": "Det bor over 8 milliarder mennesker på jorda.",
+      "se_ogsa": [
+        "globus",
+        "kontinent",
+        "hav"
+      ],
+      "bilde": "bilder/geo/ord-jorda.webp"
+    },
+    {
+      "id": "globus",
+      "ord": "globus",
+      "tema": "geografi",
+      "kort": "Et rundt kart som ligner jorda.",
+      "forklaring": [
+        "En globus er en modell av jorda.",
+        "Du kan snu den og se alle land og hav.",
+        "På en globus er landene i riktig form."
+      ],
+      "eksempel": "Læreren viste oss Norge på globusen.",
+      "se_ogsa": [
+        "jorda",
+        "kart"
+      ],
+      "bilde": "bilder/geo/ord-globus.webp"
+    },
+    {
+      "id": "kontinent",
+      "ord": "verdensdel",
+      "tema": "geografi",
+      "kort": "En stor del av jorda med land. Et annet ord er kontinent.",
+      "forklaring": [
+        "Det er sju verdensdeler.",
+        "For eksempel Europa, Afrika og Asia.",
+        "Mellom verdensdelene er det ofte hav."
+      ],
+      "eksempel": "Norge ligger i Europa. Europa er en verdensdel.",
+      "se_ogsa": [
+        "europa",
+        "asia",
+        "afrika"
+      ],
+      "bilde": "bilder/geo/ord-kontinent.webp"
+    },
+    {
+      "id": "ekvator",
+      "ord": "ekvator",
+      "tema": "geografi",
+      "kort": "En tenkt linje rundt midten av jorda.",
+      "forklaring": [
+        "Ekvator deler jorda i en nordlig og en sørlig del.",
+        "Ved ekvator er det varmt hele året.",
+        "Linjen finnes ikke i naturen, bare på kartet."
+      ],
+      "eksempel": "Mange land i Afrika ligger ved ekvator.",
+      "se_ogsa": [
+        "nordpolen",
+        "sorpolen",
+        "klima"
+      ],
+      "bilde": "bilder/geo/ord-ekvator.webp"
+    },
+    {
+      "id": "nordpolen",
+      "ord": "Nordpolen",
+      "tema": "geografi",
+      "kort": "Det punktet på jorda som er lengst nord.",
+      "forklaring": [
+        "På Nordpolen er det is og veldig kaldt.",
+        "Det er hav under isen.",
+        "Fra Nordpolen går alle veier mot sør."
+      ],
+      "eksempel": "Isbjørner lever nær Nordpolen.",
+      "se_ogsa": [
+        "nord",
+        "sorpolen",
+        "ekvator"
+      ],
+      "bilde": "bilder/geo/ord-nordpolen.webp"
+    },
+    {
+      "id": "sorpolen",
+      "ord": "Sørpolen",
+      "tema": "geografi",
+      "kort": "Det punktet på jorda som er lengst sør.",
+      "forklaring": [
+        "Sørpolen ligger i Antarktis.",
+        "Det er det kaldeste stedet på jorda.",
+        "Roald Amundsen fra Norge kom først til Sørpolen."
+      ],
+      "eksempel": "Det er is på Sørpolen hele året.",
+      "se_ogsa": [
+        "sor",
+        "antarktis",
+        "nordpolen"
+      ],
+      "bilde": "bilder/geo/ord-sorpolen.webp"
+    },
+    {
+      "id": "asia",
+      "ord": "Asia",
+      "tema": "geografi",
+      "kort": "Den største verdensdelen. Den ligger øst for Europa.",
+      "forklaring": [
+        "Over halvparten av alle mennesker bor i Asia.",
+        "Kina og India ligger i Asia.",
+        "Asia henger sammen med Europa."
+      ],
+      "eksempel": "Afghanistan og Syria er land i Asia.",
+      "se_ogsa": [
+        "europa",
+        "kontinent",
+        "russland"
+      ],
+      "bilde": "bilder/geo/ord-asia.webp"
+    },
+    {
+      "id": "afrika",
+      "ord": "Afrika",
+      "tema": "geografi",
+      "kort": "En stor verdensdel sør for Europa.",
+      "forklaring": [
+        "Mellom Europa og Afrika ligger Middelhavet.",
+        "Ekvator går gjennom Afrika.",
+        "Det er over 50 land i Afrika."
+      ],
+      "eksempel": "Somalia og Eritrea er land i Afrika.",
+      "se_ogsa": [
+        "middelhavet",
+        "ekvator",
+        "kontinent"
+      ],
+      "bilde": "bilder/geo/ord-afrika.webp"
+    },
+    {
+      "id": "nord-amerika",
+      "ord": "Nord-Amerika",
+      "tema": "geografi",
+      "kort": "Verdensdelen vest for Europa, på andre siden av Atlanterhavet.",
+      "forklaring": [
+        "USA, Canada og Mexico ligger i Nord-Amerika.",
+        "Mellom Europa og Nord-Amerika ligger Atlanterhavet.",
+        "Nord-Amerika henger sammen med Sør-Amerika."
+      ],
+      "eksempel": "New York er en stor by i Nord-Amerika.",
+      "se_ogsa": [
+        "sor-amerika",
+        "atlanterhavet",
+        "kontinent"
+      ],
+      "bilde": "bilder/geo/ord-nord-amerika.webp"
+    },
+    {
+      "id": "sor-amerika",
+      "ord": "Sør-Amerika",
+      "tema": "geografi",
+      "kort": "Verdensdelen sør for Nord-Amerika.",
+      "forklaring": [
+        "Brasil er det største landet i Sør-Amerika.",
+        "I Sør-Amerika er det en stor regnskog.",
+        "Mange der snakker spansk eller portugisisk."
+      ],
+      "eksempel": "Brasil og Chile ligger i Sør-Amerika.",
+      "se_ogsa": [
+        "nord-amerika",
+        "ekvator",
+        "kontinent"
+      ],
+      "bilde": "bilder/geo/ord-sor-amerika.webp"
+    },
+    {
+      "id": "oseania",
+      "ord": "Oseania",
+      "tema": "geografi",
+      "kort": "Australia og mange øyer i Stillehavet.",
+      "forklaring": [
+        "Australia er det største landet i Oseania.",
+        "Oseania ligger sør-øst for Asia.",
+        "Et annet navn er Australia og Oseania."
+      ],
+      "eksempel": "Kenguruer lever i Australia i Oseania.",
+      "se_ogsa": [
+        "stillehavet",
+        "asia",
+        "kontinent"
+      ],
+      "bilde": "bilder/geo/ord-oseania.webp"
+    },
+    {
+      "id": "antarktis",
+      "ord": "Antarktis",
+      "tema": "geografi",
+      "kort": "Den kalde verdensdelen helt i sør.",
+      "forklaring": [
+        "Antarktis er dekket av tykk is.",
+        "Ingen bor der fast. Bare forskere bor der en stund.",
+        "Sørpolen ligger i Antarktis."
+      ],
+      "eksempel": "Pingviner lever i Antarktis.",
+      "se_ogsa": [
+        "sorpolen",
+        "sor",
+        "kontinent"
+      ],
+      "bilde": "bilder/geo/ord-antarktis.webp"
+    },
+    {
+      "id": "hav",
+      "ord": "hav",
+      "tema": "geografi",
+      "kort": "Et veldig stort område med saltvann.",
+      "forklaring": [
+        "Havet dekker mesteparten av jorda.",
+        "Vannet i havet er salt.",
+        "Det er fem store hav på jorda."
+      ],
+      "eksempel": "Båten seilte ut på havet.",
+      "se_ogsa": [
+        "atlanterhavet",
+        "fjord",
+        "kyst"
+      ],
+      "bilde": "bilder/geo/ord-hav.webp"
+    },
+    {
+      "id": "atlanterhavet",
+      "ord": "Atlanterhavet",
+      "tema": "geografi",
+      "kort": "Det store havet mellom Europa og Amerika.",
+      "forklaring": [
+        "Atlanterhavet ligger vest for Europa og Afrika.",
+        "Det er det nest største havet.",
+        "Nordsjøen er en del av Atlanterhavet."
+      ],
+      "eksempel": "Flyet fløy over Atlanterhavet til USA.",
+      "se_ogsa": [
+        "hav",
+        "nord-amerika",
+        "europa"
+      ],
+      "bilde": "bilder/geo/ord-atlanterhavet.webp"
+    },
+    {
+      "id": "stillehavet",
+      "ord": "Stillehavet",
+      "tema": "geografi",
+      "kort": "Det største havet på jorda.",
+      "forklaring": [
+        "Stillehavet ligger mellom Asia og Amerika.",
+        "Det er større enn alle verdensdelene til sammen.",
+        "Det er mange små øyer i Stillehavet."
+      ],
+      "eksempel": "Japan ligger ved Stillehavet.",
+      "se_ogsa": [
+        "hav",
+        "asia",
+        "oseania"
+      ],
+      "bilde": "bilder/geo/ord-stillehavet.webp"
+    },
+    {
+      "id": "indiahavet",
+      "ord": "Indiahavet",
+      "tema": "geografi",
+      "kort": "Havet mellom Afrika, Asia og Australia.",
+      "forklaring": [
+        "Indiahavet ligger sør for Asia.",
+        "Vannet er varmt.",
+        "Et annet navn er Det indiske hav."
+      ],
+      "eksempel": "Somalia ligger ved Indiahavet.",
+      "se_ogsa": [
+        "hav",
+        "afrika",
+        "asia"
+      ],
+      "bilde": "bilder/geo/ord-indiahavet.webp"
+    },
+    {
+      "id": "vaer",
+      "ord": "vær",
+      "tema": "geografi",
+      "kort": "Hvordan det er ute akkurat nå.",
+      "forklaring": [
+        "Været kan være sol, regn, vind eller snø.",
+        "Været kan endre seg fort.",
+        "Du kan se været på yr.no."
+      ],
+      "eksempel": "I dag er det fint vær.",
+      "se_ogsa": [
+        "klima",
+        "regn"
+      ]
+    },
+    {
+      "id": "klima",
+      "ord": "klima",
+      "tema": "geografi",
+      "kort": "Hvordan været pleier å være et sted.",
+      "forklaring": [
+        "Klima er været over mange år.",
+        "Ved ekvator er klimaet varmt. I nord er det kaldere.",
+        "Været er i dag. Klima er over lang tid."
+      ],
+      "eksempel": "Det er varmere klima i Spania enn i Norge.",
+      "se_ogsa": [
+        "vaer",
+        "ekvator",
+        "nord"
+      ]
     }
   ],
   "bilder": [
@@ -3073,6 +4404,450 @@
           "x": 83.3,
           "y": 96.8,
           "id": "lungene"
+        }
+      ]
+    },
+    {
+      "id": "kompasset",
+      "tittel": "Kompasset",
+      "tema": "geografi",
+      "fil": "bilder/geo/kompasset.webp",
+      "bredde": 600,
+      "hoyde": 600,
+      "alt": "Et kompass med fire piler. Den røde pila peker mot nord.",
+      "punkter": [
+        {
+          "ord": "nord",
+          "x": 50,
+          "y": 17.5,
+          "id": "nord"
+        },
+        {
+          "ord": "øst",
+          "x": 82.5,
+          "y": 50,
+          "id": "ost"
+        },
+        {
+          "ord": "sør",
+          "x": 50,
+          "y": 82.5,
+          "id": "sor"
+        },
+        {
+          "ord": "vest",
+          "x": 17.5,
+          "y": 50,
+          "id": "vest"
+        }
+      ]
+    },
+    {
+      "id": "kart-norge",
+      "tittel": "Norge på kartet",
+      "tema": "geografi",
+      "fil": "bilder/geo/kart-norge.webp",
+      "bredde": 700,
+      "hoyde": 690,
+      "alt": "Kart over Norge og landene rundt. Norge er oransje.",
+      "punkter": [
+        {
+          "ord": "Oslo",
+          "x": 27.1,
+          "y": 80.7,
+          "id": "oslo"
+        },
+        {
+          "ord": "Bergen",
+          "x": 10.2,
+          "y": 74.9
+        },
+        {
+          "ord": "Trondheim",
+          "x": 28.5,
+          "y": 56.1
+        },
+        {
+          "ord": "Tromsø",
+          "x": 51.7,
+          "y": 13.6
+        },
+        {
+          "ord": "Sverige",
+          "x": 41.4,
+          "y": 67.0,
+          "id": "sverige"
+        },
+        {
+          "ord": "Finland",
+          "x": 73.7,
+          "y": 49.1,
+          "id": "finland"
+        },
+        {
+          "ord": "Russland",
+          "x": 80.0,
+          "y": 19.4,
+          "id": "russland"
+        },
+        {
+          "ord": "Nordsjøen",
+          "x": 4.7,
+          "y": 90.9,
+          "id": "nordsjoen"
+        },
+        {
+          "ord": "Norskehavet",
+          "x": 22.1,
+          "y": 33.6
+        }
+      ]
+    },
+    {
+      "id": "kart-landsdeler",
+      "tittel": "Landsdelene i Norge",
+      "tema": "geografi",
+      "fil": "bilder/geo/kart-landsdeler.webp",
+      "bredde": 700,
+      "hoyde": 690,
+      "alt": "Kart over Norge med fem landsdeler.",
+      "punkter": [
+        {
+          "ord": "Nord-Norge",
+          "x": 50.9,
+          "y": 20.9
+        },
+        {
+          "ord": "Trøndelag",
+          "x": 30.3,
+          "y": 55.1
+        },
+        {
+          "ord": "Vestlandet",
+          "x": 14.9,
+          "y": 71.4
+        },
+        {
+          "ord": "Østlandet",
+          "x": 28.3,
+          "y": 73.2
+        },
+        {
+          "ord": "Sørlandet",
+          "x": 15.4,
+          "y": 89.9
+        }
+      ]
+    },
+    {
+      "id": "naturen",
+      "tittel": "Naturen",
+      "tema": "geografi",
+      "fil": "bilder/geo/naturen.webp",
+      "bredde": 900,
+      "hoyde": 558,
+      "alt": "Tegning av fjell, skog, elv, innsjø, fjord, by, kyst, hav og en øy.",
+      "punkter": [
+        {
+          "ord": "fjell",
+          "x": 40,
+          "y": 29.0,
+          "id": "fjell"
+        },
+        {
+          "ord": "skog",
+          "x": 9,
+          "y": 67.7,
+          "id": "skog"
+        },
+        {
+          "ord": "elv",
+          "x": 37,
+          "y": 59.7,
+          "id": "elv"
+        },
+        {
+          "ord": "innsjø",
+          "x": 30,
+          "y": 80.6,
+          "id": "innsjo"
+        },
+        {
+          "ord": "fjord",
+          "x": 58,
+          "y": 75.0,
+          "id": "fjord"
+        },
+        {
+          "ord": "kyst",
+          "x": 67.5,
+          "y": 91.9,
+          "id": "kyst"
+        },
+        {
+          "ord": "øy",
+          "x": 89,
+          "y": 85.5,
+          "id": "oy"
+        },
+        {
+          "ord": "hav",
+          "x": 88,
+          "y": 64.5,
+          "id": "hav"
+        },
+        {
+          "ord": "by",
+          "x": 60,
+          "y": 58.1,
+          "id": "by"
+        },
+        {
+          "ord": "regn",
+          "x": 20,
+          "y": 19.4,
+          "id": "regn"
+        }
+      ]
+    },
+    {
+      "id": "kart-norden",
+      "tittel": "Skandinavia og Norden",
+      "tema": "geografi",
+      "fil": "bilder/geo/kart-norden.webp",
+      "bredde": 800,
+      "hoyde": 455,
+      "alt": "Kart over Norge, Sverige, Danmark, Finland og Island.",
+      "punkter": [
+        {
+          "ord": "Norge",
+          "x": 57.7,
+          "y": 55.2,
+          "id": "norge"
+        },
+        {
+          "ord": "Sverige",
+          "x": 65.4,
+          "y": 47.9,
+          "id": "sverige"
+        },
+        {
+          "ord": "Danmark",
+          "x": 58.6,
+          "y": 85.0,
+          "id": "danmark"
+        },
+        {
+          "ord": "Finland",
+          "x": 78.5,
+          "y": 38.9,
+          "id": "finland"
+        },
+        {
+          "ord": "Island",
+          "x": 22.8,
+          "y": 28.5,
+          "id": "island"
+        },
+        {
+          "ord": "Østersjøen",
+          "x": 75.1,
+          "y": 78.1,
+          "id": "ostersjoen"
+        }
+      ]
+    },
+    {
+      "id": "kart-europa",
+      "tittel": "Europa på kartet",
+      "tema": "geografi",
+      "fil": "bilder/geo/kart-europa.webp",
+      "bredde": 800,
+      "hoyde": 578,
+      "alt": "Kart over Europa. Norge er oransje.",
+      "punkter": [
+        {
+          "ord": "Norge",
+          "x": 50.7,
+          "y": 26.6,
+          "id": "norge"
+        },
+        {
+          "ord": "Island",
+          "x": 32.9,
+          "y": 11.8,
+          "id": "island"
+        },
+        {
+          "ord": "Storbritannia",
+          "x": 39.0,
+          "y": 48.6,
+          "id": "storbritannia"
+        },
+        {
+          "ord": "Frankrike",
+          "x": 41.7,
+          "y": 65.4,
+          "id": "frankrike"
+        },
+        {
+          "ord": "Spania",
+          "x": 32.0,
+          "y": 80.4,
+          "id": "spania"
+        },
+        {
+          "ord": "Italia",
+          "x": 53.4,
+          "y": 76.5,
+          "id": "italia"
+        },
+        {
+          "ord": "Tyskland",
+          "x": 50.9,
+          "y": 54.4,
+          "id": "tyskland"
+        },
+        {
+          "ord": "Polen",
+          "x": 60.0,
+          "y": 51.2,
+          "id": "polen"
+        },
+        {
+          "ord": "Ukraina",
+          "x": 73.1,
+          "y": 56.3,
+          "id": "ukraina"
+        },
+        {
+          "ord": "Hellas",
+          "x": 66.0,
+          "y": 84.1
+        },
+        {
+          "ord": "Middelhavet",
+          "x": 60.5,
+          "y": 94.8,
+          "id": "middelhavet"
+        },
+        {
+          "ord": "Atlanterhavet",
+          "x": 19.7,
+          "y": 58.8,
+          "id": "atlanterhavet"
+        }
+      ]
+    },
+    {
+      "id": "jordkloden",
+      "tittel": "Jordkloden",
+      "tema": "geografi",
+      "fil": "bilder/geo/jordkloden.webp",
+      "bredde": 600,
+      "hoyde": 600,
+      "alt": "Jorda sett fra verdensrommet, med ekvator som en rød linje.",
+      "punkter": [
+        {
+          "ord": "Nordpolen",
+          "x": 50.0,
+          "y": 7.6,
+          "id": "nordpolen"
+        },
+        {
+          "ord": "Sørpolen",
+          "x": 50.0,
+          "y": 92.4,
+          "id": "sorpolen"
+        },
+        {
+          "ord": "Ekvator",
+          "x": 17.5,
+          "y": 50.0,
+          "id": "ekvator"
+        },
+        {
+          "ord": "Europa",
+          "x": 50.0,
+          "y": 16.6,
+          "id": "europa"
+        },
+        {
+          "ord": "Afrika",
+          "x": 53.7,
+          "y": 44.1,
+          "id": "afrika"
+        }
+      ]
+    },
+    {
+      "id": "kart-verden",
+      "tittel": "Verdenskartet",
+      "tema": "geografi",
+      "fil": "bilder/geo/kart-verden.webp",
+      "bredde": 900,
+      "hoyde": 531,
+      "alt": "Kart over hele verden. Hver verdensdel har sin farge.",
+      "punkter": [
+        {
+          "ord": "Europa",
+          "x": 54.2,
+          "y": 25.8,
+          "id": "europa"
+        },
+        {
+          "ord": "Asia",
+          "x": 75.0,
+          "y": 28.3,
+          "id": "asia"
+        },
+        {
+          "ord": "Afrika",
+          "x": 55.6,
+          "y": 50.4,
+          "id": "afrika"
+        },
+        {
+          "ord": "Nord-Amerika",
+          "x": 22.2,
+          "y": 30.0,
+          "id": "nord-amerika"
+        },
+        {
+          "ord": "Sør-Amerika",
+          "x": 33.3,
+          "y": 58.4,
+          "id": "sor-amerika"
+        },
+        {
+          "ord": "Oseania",
+          "x": 87.2,
+          "y": 64.7,
+          "id": "oseania"
+        },
+        {
+          "ord": "Antarktis",
+          "x": 61.1,
+          "y": 94.3,
+          "id": "antarktis"
+        },
+        {
+          "ord": "Atlanterhavet",
+          "x": 39.4,
+          "y": 40.7,
+          "id": "atlanterhavet"
+        },
+        {
+          "ord": "Stillehavet",
+          "x": 11.1,
+          "y": 50.4,
+          "id": "stillehavet"
+        },
+        {
+          "ord": "Indiahavet",
+          "x": 71.7,
+          "y": 61.3,
+          "id": "indiahavet"
         }
       ]
     }

@@ -391,3 +391,18 @@ main .sok input { border: 2px solid var(--aksent); }
 }
 .rekke-valg img { height: 64px; width: 100%; object-fit: contain; background: #fff; border-radius: 8px; }
 .rekke-valg button.feil { animation: rist .4s; border-color: #d9480f; }
+
+/* Oppgave: hvor ligger det? (retninger) */
+.retning-kart { background: #fff; border: 1px solid var(--kant, #dde3ea); border-radius: 14px; padding: 6px; text-align: center; }
+.retning-kart img { max-width: 100%; max-height: 25vh; width: auto; height: auto; display: inline-block; border-radius: 8px; }
+.retning-tekst { font-size: 1.35rem; font-weight: 700; margin: 14px 0 10px; text-align: center; line-height: 1.6; }
+.retning-tekst .luke { display: inline-block; min-width: 3.2em; margin: 0 .3em; padding: 0 .4em; border-bottom: 3px dashed #1f5f8b; color: #1f5f8b; }
+.retning-tekst .luke.riktig { border-bottom-style: solid; border-color: #2b8a3e; color: #2b8a3e; }
+.kompassvalg { display: grid; grid-template-columns: repeat(3, minmax(0, 96px)); grid-template-areas: ". n ." "v m o" ". s ."; gap: 8px; justify-content: center; margin: 0 auto 10px; }
+.kompassvalg button { font: inherit; font-weight: 700; font-size: 1.05rem; min-height: 64px; border-radius: 14px; border: 2px solid #1f5f8b; background: #fff; color: #1f5f8b; display: flex; flex-direction: column; align-items: center; justify-content: center; cursor: pointer; }
+.kompassvalg button span { font-size: 1.4rem; line-height: 1; }
+.kompassvalg .r-nord { grid-area: n; } .kompassvalg .r-sor { grid-area: s; } .kompassvalg .r-vest { grid-area: v; } .kompassvalg .r-ost { grid-area: o; }
+.kompassvalg .midt { grid-area: m; display: flex; align-items: center; justify-content: center; font-size: 2rem; }
+.kompassvalg button.feil { animation: rist .4s; border-color: #d9480f; color: #d9480f; }
+.kompassvalg button.riktig { background: #2b8a3e; border-color: #2b8a3e; color: #fff; }
+.ferdigmelding { font-size: 1.3rem; font-weight: 700; }

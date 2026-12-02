@@ -75,7 +75,7 @@ function visSpill(temaId) {
   const figur = last('bilder/ord/bevegelse.webp');
   const sporsmal = stokk([...alleOrd]).slice(0, ANTALL).map((b, i) => {
     const andre = stokk(alleOrd.filter((x) => x.id !== b.id)).slice(0, 2);
-    const medBilde = b.bilde && i % 2 === 0;
+    const medBilde = b.bilde && !tema.spill_uten_bilder && i % 2 === 0; // kart er for små som spørsmål
     return { b, valg: stokk([b, ...andre]), medBilde, bilde: medBilde ? last(b.bilde) : null };
   });
 

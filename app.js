@@ -154,7 +154,8 @@ function visDel(temaId, delId) {
         ${ordliste(g.ord.map(finnBegrep).filter(Boolean))}
       </section>`).join('')}
     ${bildeSeksjon((del.bilder || []).map((b) => (data.bilder || []).find((x) => x.id === b)).filter(Boolean),
-      delOrd(del).length >= 3 ? oppgaveLenke(`#/koble/${esc(temaId)}/${esc(delId)}`, '🔗 Koble ord til forklaring', 'Finn riktig forklaring til hvert ord.') : '')}
+      (delOrd(del).length >= 3 ? oppgaveLenke(`#/koble/${esc(temaId)}/${esc(delId)}`, '🔗 Koble ord til forklaring', 'Finn riktig forklaring til hvert ord.') : '') +
+      (del.retninger ? oppgaveLenke(`#/retning/${esc(temaId)}/${esc(delId)}`, '🧭 Hvor ligger det?', 'Se på kartet. Svar med nord, sør, øst eller vest.') : ''))}
   `;
 }
 
@@ -552,6 +553,57 @@ function visRekkefolge(temaId, sh) {
   }));
 }
 
+// Oppgave: retninger. Eleven ser et kart og svarer nord, sør, øst eller vest.
+const RETNING = { nord: { navn: 'nord', pil: '↑', tips: 'Nord er opp på kartet.' }, ost: { navn: 'øst', pil: '→', tips: 'Øst er til høyre på kartet.' },
+  sor: { navn: 'sør', pil: '↓', tips: 'Sør er ned på kartet.' }, vest: { navn: 'vest', pil: '←', tips: 'Vest er til venstre på kartet.' } };
+
+function visRetning(temaId, delId, nr = 0, liste = null, riktige = 0) {
+  const tema = finnTema(temaId);
+  const del = tema && (tema.deler || []).find((d) => d.id === delId);
+  if (!del || !del.retninger) return visIkkeFunnet();
+  document.title = `Hvor ligger det? – Forklar meg`;
+  liste = liste || stokk(del.retninger).slice(0, 5);
+  const tilbake = `<a class="tilbake" href="#/tema/${esc(temaId)}/${esc(delId)}">← ${esc(del.navn)}</a>`;
+  const prikker = `<div class="steg-prikker" aria-label="Spørsmål ${Math.min(nr + 1, liste.length)} av ${liste.length}">${liste.map((_, i) =>
+    `<span class="${i < nr ? 'ferdig' : i === nr ? 'naa' : ''}"></span>`).join('')}</div>`;
+  if (nr >= liste.length) {
+    innhold.innerHTML = `${tilbake}<h1>Hvor ligger det?</h1>${prikker}
+      <p class="ferdigmelding">🎉 Ferdig! Du fikk ${riktige} av ${liste.length} riktig på første forsøk.</p>
+      <p><button type="button" class="knapp" id="igjen">Prøv nye spørsmål</button></p>`;
+    innhold.querySelector('#igjen').addEventListener('click', () => visRetning(temaId, delId));
+    return;
+  }
+  const sp = liste[nr];
+  const kart = (data.bilder || []).find((b) => b.id === sp.bilde);
+  const [foer, etter] = sp.tekst.split('___');
+  const knapp = (r) => `<button type="button" class="r-${r}" data-r="${r}"><span aria-hidden="true">${RETNING[r].pil}</span>${RETNING[r].navn}</button>`;
+  innhold.innerHTML = `${tilbake}<h1>Hvor ligger det?</h1>${prikker}
+    ${kart ? `<div class="retning-kart"><img src="${esc(kart.fil)}" alt="${esc(kart.alt || kart.tittel)}"></div>` : ''}
+    <p class="retning-tekst">${esc(foer)}<span class="luke">?</span>${esc(etter)}</p>
+    <div class="kompassvalg">${knapp('nord')}${knapp('vest')}<span class="midt" aria-hidden="true">🧭</span>${knapp('ost')}${knapp('sor')}</div>
+    <p class="status" aria-live="polite">Trykk på riktig retning.</p>`;
+  const status = innhold.querySelector('.status');
+  let forsoek = 0;
+  innhold.querySelectorAll('.kompassvalg button').forEach((k) => k.addEventListener('click', () => {
+    if (innhold.querySelector('.kompassvalg.ferdig')) return;
+    const r = k.dataset.r;
+    if (r !== sp.svar) {
+      forsoek++;
+      k.classList.add('feil'); setTimeout(() => k.classList.remove('feil'), 500);
+      status.textContent = `Ikke riktig. ${RETNING[r].tips} Prøv igjen.`;
+      return;
+    }
+    if (forsoek === 0) riktige++;
+    k.classList.add('riktig');
+    innhold.querySelector('.kompassvalg').classList.add('ferdig');
+    const luke = innhold.querySelector('.retning-tekst .luke');
+    luke.textContent = RETNING[r].navn; luke.classList.add('riktig');
+    si(sp.tekst.replace('___', RETNING[r].navn));
+    status.innerHTML = `✅ Riktig! <button type="button" class="knapp" id="neste">${nr + 1 < liste.length ? 'Neste →' : 'Se resultat'}</button>`;
+    status.querySelector('#neste').addEventListener('click', () => { visRetning(temaId, delId, nr + 1, liste, riktige); window.scrollTo(0, 0); });
+  }));
+}
+
 function si(tekst) {
   if (!('speechSynthesis' in window)) return;
   speechSynthesis.cancel();
@@ -595,6 +647,7 @@ function ruter() {
   else if (deler[0] === 'bilde' && deler[1]) visBilde(deler[1]);
   else if (deler[0] === 'oppgave' && deler[1]) visOppgave(deler[1], deler[2]);
   else if (deler[0] === 'sammenheng' && deler[1] && deler[2]) visSammenheng(deler[1], deler[2]);
+  else if (deler[0] === 'retning' && deler[1] && deler[2]) visRetning(deler[1], deler[2]);
   else if (deler[0] === 'sok') {
     visForside(deler.slice(1).join('/'));
     return; // behold plassen på siden
