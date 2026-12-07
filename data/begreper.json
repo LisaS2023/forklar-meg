@@ -888,6 +888,413 @@
       ]
     },
     {
+      "id": "historie",
+      "navn": "Norsk historie",
+      "ikon": "📜",
+      "bilde": "bilder/tema-historie.webp",
+      "kort": "Vikinger, 17. mai, krigen og folk som flytter",
+      "spill_uten_bilder": true,
+      "deler": [
+        {
+          "id": "vikingtiden",
+          "navn": "Vikingtiden",
+          "kort": "Ca. år 800–1050. Vikinger reiste over havet.",
+          "bilde": "bilder/hist/ord-vikingskip.webp",
+          "bilder": [
+            "vikingreiser"
+          ],
+          "grupper": [
+            {
+              "navn": "Tid og historie",
+              "ord": [
+                "historie",
+                "tidslinje",
+                "arhundre",
+                "fortid"
+              ]
+            },
+            {
+              "navn": "Vikingene",
+              "ord": [
+                "viking",
+                "vikingskip",
+                "vikingtokt",
+                "handel",
+                "hovding",
+                "konge"
+              ]
+            },
+            {
+              "navn": "Tro",
+              "ord": [
+                "norrone-guder",
+                "kristendom",
+                "kirke",
+                "olav"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "eget-land",
+          "navn": "Norge blir et eget land",
+          "kort": "1349–1905. Fra union med Danmark til eget land.",
+          "bilde": "bilder/hist/ord-grunnloven.webp",
+          "bilder": [
+            "unionene"
+          ],
+          "grupper": [
+            {
+              "navn": "Under Danmark",
+              "ord": [
+                "svartedauden",
+                "union",
+                "bonde",
+                "fattig"
+              ]
+            },
+            {
+              "navn": "1814",
+              "ord": [
+                "eidsvoll",
+                "grunnloven",
+                "syttende-mai",
+                "nasjonaldag",
+                "flagg"
+              ]
+            },
+            {
+              "navn": "1905 og etterpå",
+              "ord": [
+                "selvstendig",
+                "konge",
+                "demokrati",
+                "stemmerett",
+                "stortinget"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "krigen",
+          "navn": "Krigen og etter krigen",
+          "kort": "1940 til i dag. Krig, fred og olje.",
+          "bilde": "bilder/hist/ord-frigjoring.webp",
+          "bilder": [
+            "krigen-europa"
+          ],
+          "grupper": [
+            {
+              "navn": "Andre verdenskrig",
+              "ord": [
+                "krig",
+                "andre-verdenskrig",
+                "nazister",
+                "okkupasjon",
+                "motstandsbevegelse",
+                "frigjoring"
+              ]
+            },
+            {
+              "navn": "Etter krigen",
+              "ord": [
+                "fred",
+                "fn",
+                "gjenoppbygging",
+                "olje",
+                "velferdsstat"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "folk",
+          "navn": "Folk flytter til og fra Norge",
+          "kort": "Utvandring, innvandring og folk i Norge.",
+          "bilde": "bilder/hist/ord-innvandring.webp",
+          "bilder": [
+            "utvandringen",
+            "innvandringen"
+          ],
+          "grupper": [
+            {
+              "navn": "Fra Norge",
+              "ord": [
+                "utvandring",
+                "utvandrer",
+                "amerika",
+                "fattig"
+              ]
+            },
+            {
+              "navn": "Til Norge",
+              "ord": [
+                "innvandring",
+                "innvandrer",
+                "arbeidsinnvandrer",
+                "flyktning",
+                "asyl",
+                "statsborger"
+              ]
+            },
+            {
+              "navn": "Folk i Norge",
+              "ord": [
+                "samer",
+                "urfolk",
+                "minoritet",
+                "mangfold"
+              ]
+            }
+          ]
+        }
+      ],
+      "sammenhenger": [
+        {
+          "id": "vikingene",
+          "tittel": "Vikingene",
+          "kort": "Hvem var de, og hva gjorde de?",
+          "steg": [
+            {
+              "ord": [
+                "viking"
+              ],
+              "tekst": "For over 1000 år siden bodde vikingene i Norden. De fleste var bønder."
+            },
+            {
+              "ord": [
+                "vikingskip"
+              ],
+              "tekst": "Vikingene bygde lange og raske skip av tre."
+            },
+            {
+              "ord": [
+                "vikingtokt"
+              ],
+              "tekst": "De seilte til andre land. Noen ranet byer og klostre."
+            },
+            {
+              "ord": [
+                "handel"
+              ],
+              "tekst": "Andre seilte for å handle. De solgte pels og fisk og kjøpte sølv."
+            },
+            {
+              "ord": [
+                "kristendom",
+                "olav"
+              ],
+              "tekst": "Kongene gjorde Norge kristent. Da sluttet vikingtiden."
+            }
+          ]
+        },
+        {
+          "id": "17-mai",
+          "tittel": "Hvorfor feirer vi 17. mai?",
+          "kort": "Fra union til eget land.",
+          "steg": [
+            {
+              "ord": [
+                "union",
+                "konge"
+              ],
+              "tekst": "I over 400 år var Norge i union med Danmark. Kongen bodde i København."
+            },
+            {
+              "ord": [
+                "eidsvoll"
+              ],
+              "tekst": "I 1814 møttes 112 menn på Eidsvoll. De ville at Norge skulle styre seg selv."
+            },
+            {
+              "ord": [
+                "grunnloven"
+              ],
+              "tekst": "De skrev Grunnloven. Den var ferdig 17. mai 1814."
+            },
+            {
+              "ord": [
+                "selvstendig"
+              ],
+              "tekst": "Norge kom i union med Sverige. I 1905 ble Norge helt selvstendig."
+            },
+            {
+              "ord": [
+                "syttende-mai",
+                "nasjonaldag"
+              ],
+              "tekst": "Nå feirer vi Grunnloven hvert år på 17. mai."
+            }
+          ]
+        },
+        {
+          "id": "krigen",
+          "tittel": "Krigen i Norge",
+          "kort": "Fra 9. april 1940 til 8. mai 1945.",
+          "steg": [
+            {
+              "ord": [
+                "andre-verdenskrig",
+                "nazister"
+              ],
+              "tekst": "I 1939 startet andre verdenskrig. Tyskland angrep mange land."
+            },
+            {
+              "ord": [
+                "okkupasjon"
+              ],
+              "tekst": "9. april 1940 angrep Tyskland Norge. Kongen flyktet til London."
+            },
+            {
+              "ord": [
+                "motstandsbevegelse"
+              ],
+              "tekst": "Mange nordmenn kjempet i hemmelighet mot tyskerne."
+            },
+            {
+              "ord": [
+                "frigjoring"
+              ],
+              "tekst": "8. mai 1945 var krigen slutt. Norge var fritt igjen."
+            },
+            {
+              "ord": [
+                "fred",
+                "fn"
+              ],
+              "tekst": "Etter krigen ble FN laget. FN skal jobbe for fred."
+            }
+          ]
+        },
+        {
+          "id": "rik",
+          "tittel": "Fra fattig til rik",
+          "kort": "Hvordan Norge ble et rikt land.",
+          "steg": [
+            {
+              "ord": [
+                "fattig",
+                "bonde"
+              ],
+              "tekst": "For 150 år siden var Norge et fattig land."
+            },
+            {
+              "ord": [
+                "utvandring",
+                "amerika"
+              ],
+              "tekst": "Mange reiste til Amerika for å få jobb og jord."
+            },
+            {
+              "ord": [
+                "gjenoppbygging"
+              ],
+              "tekst": "Etter krigen bygde alle landet opp igjen."
+            },
+            {
+              "ord": [
+                "olje"
+              ],
+              "tekst": "I 1969 fant Norge olje i Nordsjøen. Landet ble rikt."
+            },
+            {
+              "ord": [
+                "velferdsstat"
+              ],
+              "tekst": "Pengene ga gratis skole og hjelp til alle som er syke."
+            },
+            {
+              "ord": [
+                "innvandring",
+                "arbeidsinnvandrer"
+              ],
+              "tekst": "Norge trengte flere arbeidere. Mange innvandrere kom til Norge."
+            }
+          ]
+        }
+      ],
+      "tidslinje": [
+        {
+          "ar": 800,
+          "vis": "ca. 800",
+          "tekst": "Vikingtiden begynner.",
+          "ord": "viking"
+        },
+        {
+          "ar": 1030,
+          "vis": "1030",
+          "tekst": "Olav den hellige dør på Stiklestad.",
+          "ord": "olav"
+        },
+        {
+          "ar": 1349,
+          "vis": "1349",
+          "tekst": "Svartedauden kommer til Norge.",
+          "ord": "svartedauden"
+        },
+        {
+          "ar": 1380,
+          "vis": "1380",
+          "tekst": "Norge kommer i union med Danmark.",
+          "ord": "union"
+        },
+        {
+          "ar": 1814,
+          "vis": "1814",
+          "tekst": "Norge får Grunnloven.",
+          "ord": "grunnloven"
+        },
+        {
+          "ar": 1825,
+          "vis": "1825",
+          "tekst": "De første utvandrerne reiser til Amerika.",
+          "ord": "utvandring"
+        },
+        {
+          "ar": 1905,
+          "vis": "1905",
+          "tekst": "Norge blir et selvstendig land.",
+          "ord": "selvstendig"
+        },
+        {
+          "ar": 1913,
+          "vis": "1913",
+          "tekst": "Kvinner får stemmerett.",
+          "ord": "stemmerett"
+        },
+        {
+          "ar": 1940,
+          "vis": "1940",
+          "tekst": "Tyskland angriper Norge.",
+          "ord": "okkupasjon"
+        },
+        {
+          "ar": 1945,
+          "vis": "1945",
+          "tekst": "Krigen er slutt. Norge er fritt.",
+          "ord": "frigjoring"
+        },
+        {
+          "ar": 1969,
+          "vis": "1969",
+          "tekst": "Norge finner olje.",
+          "ord": "olje"
+        },
+        {
+          "ar": 1970,
+          "vis": "ca. 1970",
+          "tekst": "Arbeidsinnvandrere kommer til Norge.",
+          "ord": "arbeidsinnvandrer"
+        },
+        {
+          "ar": 1989,
+          "vis": "1989",
+          "tekst": "Sametinget åpner.",
+          "ord": "samer"
+        }
+      ]
+    },
+    {
       "id": "samfunn",
       "navn": "Samfunn",
       "ikon": "🏛️",
@@ -1690,7 +2097,8 @@
       "se_ogsa": [
         "valg",
         "stortinget"
-      ]
+      ],
+      "bilde": "bilder/hist/ord-stemmerett.webp"
     },
     {
       "id": "valg",
@@ -1739,7 +2147,8 @@
         "lov",
         "regjeringen",
         "valg"
-      ]
+      ],
+      "bilde": "bilder/hist/ord-stortinget.webp"
     },
     {
       "id": "regjeringen",
@@ -3703,6 +4112,837 @@
         "ekvator",
         "nord"
       ]
+    },
+    {
+      "id": "historie",
+      "ord": "historie",
+      "tema": "historie",
+      "kort": "Det som har skjedd før.",
+      "forklaring": [
+        "Historie handler om folk og hendelser for lenge siden.",
+        "Vi lærer historie for å forstå hvorfor ting er som de er i dag.",
+        "Hvert land har sin egen historie."
+      ],
+      "eksempel": "Vi lærer om Norges historie på skolen.",
+      "se_ogsa": [
+        "tidslinje",
+        "arhundre",
+        "fortid"
+      ],
+      "bilde": "bilder/hist/ord-historie.webp"
+    },
+    {
+      "id": "tidslinje",
+      "ord": "tidslinje",
+      "tema": "historie",
+      "kort": "En linje som viser hva som skjedde først og sist.",
+      "forklaring": [
+        "På en tidslinje står hendelser i riktig rekkefølge.",
+        "Det som skjedde først, står til venstre eller øverst.",
+        "Ved hver hendelse står et årstall."
+      ],
+      "eksempel": "På tidslinja ser vi at vikingtiden var før 1814.",
+      "se_ogsa": [
+        "historie",
+        "arhundre"
+      ],
+      "bilde": "bilder/hist/ord-tidslinje.webp"
+    },
+    {
+      "id": "arhundre",
+      "ord": "århundre",
+      "tema": "historie",
+      "kort": "Hundre år.",
+      "forklaring": [
+        "Et århundre er 100 år.",
+        "Årene 1900 til 1999 er det 20. århundre.",
+        "Vi lever nå i det 21. århundre."
+      ],
+      "eksempel": "Vikingene levde for over ti århundrer siden.",
+      "se_ogsa": [
+        "tidslinje",
+        "historie"
+      ],
+      "bilde": "bilder/hist/ord-arhundre.webp"
+    },
+    {
+      "id": "fortid",
+      "ord": "fortid",
+      "tema": "historie",
+      "kort": "Tiden før nå.",
+      "forklaring": [
+        "Fortid er alt som har skjedd før i dag.",
+        "Nåtid er nå. Framtid er det som kommer.",
+        "Historie handler om fortiden."
+      ],
+      "eksempel": "I fortiden hadde folk ikke strøm.",
+      "se_ogsa": [
+        "historie",
+        "tidslinje"
+      ]
+    },
+    {
+      "id": "viking",
+      "ord": "viking",
+      "tema": "historie",
+      "kort": "En person fra Norden for over 1000 år siden.",
+      "forklaring": [
+        "Vikingene bodde i Norge, Sverige og Danmark.",
+        "De fleste var bønder og fiskere.",
+        "Noen reiste over havet for å handle eller rane."
+      ],
+      "eksempel": "Vikingene levde fra ca. år 800 til 1050.",
+      "se_ogsa": [
+        "vikingskip",
+        "vikingtokt",
+        "handel"
+      ],
+      "bilde": "bilder/hist/ord-viking.webp"
+    },
+    {
+      "id": "vikingskip",
+      "ord": "vikingskip",
+      "tema": "historie",
+      "kort": "Et langt og raskt skip som vikingene bygde.",
+      "forklaring": [
+        "Vikingskipet var laget av tre.",
+        "Det hadde seil og årer.",
+        "Med skipet kunne vikingene reise langt over havet."
+      ],
+      "eksempel": "Du kan se ekte vikingskip på museum i Oslo.",
+      "se_ogsa": [
+        "viking",
+        "vikingtokt"
+      ],
+      "bilde": "bilder/hist/ord-vikingskip.webp"
+    },
+    {
+      "id": "vikingtokt",
+      "ord": "vikingtokt",
+      "tema": "historie",
+      "kort": "En reise der vikinger angrep og ranet.",
+      "forklaring": [
+        "Vikinger seilte til andre land på tokt.",
+        "De ranet klostre og byer, for eksempel i England.",
+        "De tok med seg gull, sølv og slaver hjem."
+      ],
+      "eksempel": "Det første kjente vikingtoktet var til England i år 793.",
+      "se_ogsa": [
+        "viking",
+        "vikingskip"
+      ],
+      "bilde": "bilder/hist/ord-vikingtokt.webp"
+    },
+    {
+      "id": "handel",
+      "ord": "handel",
+      "tema": "historie",
+      "kort": "Å kjøpe og selge ting.",
+      "forklaring": [
+        "Når folk bytter eller selger varer, er det handel.",
+        "Vikingene solgte pels og fisk.",
+        "De kjøpte sølv, glass og stoff fra andre land."
+      ],
+      "eksempel": "Vikingene drev handel med mange land.",
+      "se_ogsa": [
+        "viking",
+        "vikingtokt"
+      ],
+      "bilde": "bilder/hist/ord-handel.webp"
+    },
+    {
+      "id": "hovding",
+      "ord": "høvding",
+      "tema": "historie",
+      "kort": "En leder for en gruppe folk.",
+      "forklaring": [
+        "I vikingtiden hadde hvert område en høvding.",
+        "Høvdingen var rik og hadde makt.",
+        "Folk måtte gjøre det høvdingen sa."
+      ],
+      "eksempel": "Høvdingen bestemte når de skulle reise på tokt.",
+      "se_ogsa": [
+        "konge",
+        "viking"
+      ]
+    },
+    {
+      "id": "konge",
+      "ord": "konge",
+      "tema": "historie",
+      "kort": "En mann som er sjef for et land.",
+      "forklaring": [
+        "Kongen får makten fra familien sin.",
+        "Før hadde kongen mye makt. I dag bestemmer Stortinget.",
+        "Norge har en konge i dag også. Han heter Harald."
+      ],
+      "eksempel": "Harald Hårfagre var den første kongen over hele Norge.",
+      "se_ogsa": [
+        "hovding",
+        "selvstendig",
+        "stortinget"
+      ],
+      "bilde": "bilder/hist/ord-konge.webp"
+    },
+    {
+      "id": "norrone-guder",
+      "ord": "norrøne guder",
+      "tema": "historie",
+      "kort": "Gudene som vikingene trodde på.",
+      "forklaring": [
+        "Vikingene trodde på mange guder.",
+        "Tor var guden for torden. Han hadde en hammer.",
+        "Odin var den viktigste guden."
+      ],
+      "eksempel": "Ukedagen torsdag har navnet sitt fra guden Tor.",
+      "se_ogsa": [
+        "kristendom",
+        "viking"
+      ]
+    },
+    {
+      "id": "kristendom",
+      "ord": "kristendom",
+      "tema": "historie",
+      "kort": "En religion der folk tror på Jesus.",
+      "forklaring": [
+        "Kristne tror på én Gud og på Jesus.",
+        "Kristendommen kom til Norge i vikingtiden.",
+        "Kongene bestemte at alle skulle bli kristne."
+      ],
+      "eksempel": "Kristendommen erstattet de norrøne gudene.",
+      "se_ogsa": [
+        "kirke",
+        "olav",
+        "norrone-guder"
+      ],
+      "bilde": "bilder/hist/ord-kristendom.webp"
+    },
+    {
+      "id": "kirke",
+      "ord": "kirke",
+      "tema": "historie",
+      "kort": "Et hus der kristne ber til Gud.",
+      "forklaring": [
+        "De første kirkene i Norge var av tre.",
+        "De kalles stavkirker.",
+        "Noen av dem står fortsatt, og er over 800 år gamle."
+      ],
+      "eksempel": "Det står en gammel stavkirke i Heddal.",
+      "se_ogsa": [
+        "kristendom"
+      ],
+      "bilde": "bilder/hist/ord-kristendom.webp"
+    },
+    {
+      "id": "olav",
+      "ord": "Olav den hellige",
+      "tema": "historie",
+      "kort": "En konge som gjorde Norge kristent.",
+      "forklaring": [
+        "Olav Haraldsson var konge i Norge fra 1015.",
+        "Han døde i et slag på Stiklestad i år 1030.",
+        "Etterpå ble han kalt en helgen."
+      ],
+      "eksempel": "Vi minnes Olav den hellige på olsok, 29. juli.",
+      "se_ogsa": [
+        "kristendom",
+        "konge"
+      ]
+    },
+    {
+      "id": "svartedauden",
+      "ord": "svartedauden",
+      "tema": "historie",
+      "kort": "En farlig sykdom som drepte mange i 1349.",
+      "forklaring": [
+        "Svartedauden var en pest. Den spredte seg med rotter og lopper.",
+        "Omtrent halvparten av alle i Norge døde.",
+        "Etterpå var Norge et fattig og svakt land."
+      ],
+      "eksempel": "Svartedauden kom til Bergen med et skip i 1349.",
+      "se_ogsa": [
+        "union",
+        "fattig"
+      ]
+    },
+    {
+      "id": "union",
+      "ord": "union",
+      "tema": "historie",
+      "kort": "Når to land har samme konge.",
+      "forklaring": [
+        "I en union styrer én konge over flere land.",
+        "Norge var i union med Danmark fra 1380 til 1814.",
+        "Etterpå var Norge i union med Sverige til 1905."
+      ],
+      "eksempel": "Under unionen med Danmark bodde kongen i København.",
+      "se_ogsa": [
+        "selvstendig",
+        "konge",
+        "grunnloven"
+      ],
+      "bilde": "bilder/hist/ord-union.webp"
+    },
+    {
+      "id": "bonde",
+      "ord": "bonde",
+      "tema": "historie",
+      "kort": "En person som har en gård med dyr og åker.",
+      "forklaring": [
+        "Før var nesten alle i Norge bønder.",
+        "De dyrket korn og hadde kuer, sauer og geiter.",
+        "De laget nesten alt de trengte selv."
+      ],
+      "eksempel": "Bonden måtte gi en del av kornet til kongen.",
+      "se_ogsa": [
+        "fattig"
+      ]
+    },
+    {
+      "id": "fattig",
+      "ord": "fattig",
+      "tema": "historie",
+      "kort": "Når du har lite penger og lite mat.",
+      "forklaring": [
+        "Før var mange i Norge fattige.",
+        "De hadde lite mat og bodde trangt.",
+        "Derfor reiste mange til Amerika."
+      ],
+      "eksempel": "Familien var fattig og hadde ikke penger til sko.",
+      "se_ogsa": [
+        "bonde",
+        "utvandring"
+      ],
+      "bilde": "bilder/hist/ord-fattig.webp"
+    },
+    {
+      "id": "eidsvoll",
+      "ord": "Eidsvoll",
+      "tema": "historie",
+      "kort": "Stedet der Grunnloven ble skrevet i 1814.",
+      "forklaring": [
+        "Eidsvoll ligger nord for Oslo.",
+        "I 1814 møttes 112 menn i et stort hus der.",
+        "Huset heter Eidsvollsbygningen."
+      ],
+      "eksempel": "Mennene på Eidsvoll kalles eidsvollsmenn.",
+      "se_ogsa": [
+        "grunnloven",
+        "syttende-mai"
+      ],
+      "bilde": "bilder/hist/ord-eidsvoll.webp"
+    },
+    {
+      "id": "grunnloven",
+      "ord": "Grunnloven",
+      "tema": "historie",
+      "kort": "Norges viktigste lov.",
+      "forklaring": [
+        "Grunnloven ble skrevet i 1814.",
+        "Den sier hvem som skal styre landet.",
+        "Den gir alle rettigheter, for eksempel å si hva de mener."
+      ],
+      "eksempel": "Grunnloven ble underskrevet 17. mai 1814.",
+      "se_ogsa": [
+        "eidsvoll",
+        "syttende-mai",
+        "demokrati"
+      ],
+      "bilde": "bilder/hist/ord-grunnloven.webp"
+    },
+    {
+      "id": "syttende-mai",
+      "ord": "17. mai",
+      "tema": "historie",
+      "kort": "Norges nasjonaldag.",
+      "forklaring": [
+        "17. mai feirer vi at Norge fikk Grunnloven i 1814.",
+        "Barna går i tog med flagg.",
+        "Mange har på seg bunad eller fine klær."
+      ],
+      "eksempel": "På 17. mai roper vi «hurra!».",
+      "se_ogsa": [
+        "nasjonaldag",
+        "grunnloven",
+        "flagg"
+      ],
+      "bilde": "bilder/hist/ord-17-mai.webp"
+    },
+    {
+      "id": "nasjonaldag",
+      "ord": "nasjonaldag",
+      "tema": "historie",
+      "kort": "Den viktigste festdagen for et land.",
+      "forklaring": [
+        "Nesten alle land har en nasjonaldag.",
+        "Da feirer folk landet sitt.",
+        "Norges nasjonaldag er 17. mai."
+      ],
+      "eksempel": "Hvilken dag er nasjonaldagen i landet ditt?",
+      "se_ogsa": [
+        "syttende-mai",
+        "flagg"
+      ],
+      "bilde": "bilder/hist/ord-17-mai.webp"
+    },
+    {
+      "id": "flagg",
+      "ord": "flagg",
+      "tema": "historie",
+      "kort": "Et tøystykke med farger som viser et land.",
+      "forklaring": [
+        "Hvert land har sitt eget flagg.",
+        "Det norske flagget er rødt, hvitt og blått.",
+        "Det har et kors."
+      ],
+      "eksempel": "Vi henger opp flagget på 17. mai.",
+      "se_ogsa": [
+        "syttende-mai",
+        "nasjonaldag"
+      ],
+      "bilde": "bilder/hist/ord-flagg.webp"
+    },
+    {
+      "id": "selvstendig",
+      "ord": "selvstendig",
+      "tema": "historie",
+      "kort": "Når et land styrer seg selv.",
+      "forklaring": [
+        "Et selvstendig land bestemmer alt selv.",
+        "Norge ble helt selvstendig i 1905.",
+        "Da fikk Norge sin egen konge, Haakon 7."
+      ],
+      "eksempel": "7. juni 1905 ble Norge et selvstendig land.",
+      "se_ogsa": [
+        "union",
+        "konge"
+      ],
+      "bilde": "bilder/hist/ord-selvstendig.webp"
+    },
+    {
+      "id": "stemmerett",
+      "ord": "stemmerett",
+      "tema": "historie",
+      "kort": "Retten til å stemme ved valg.",
+      "forklaring": [
+        "Før var det bare rike menn som fikk stemme.",
+        "I 1913 fikk alle kvinner i Norge stemmerett.",
+        "I dag har alle norske borgere over 18 år stemmerett."
+      ],
+      "eksempel": "Norge var et av de første landene der kvinner fikk stemmerett.",
+      "se_ogsa": [
+        "demokrati",
+        "valg"
+      ],
+      "bilde": "bilder/hist/ord-stemmerett.webp"
+    },
+    {
+      "id": "krig",
+      "ord": "krig",
+      "tema": "historie",
+      "kort": "Når land eller grupper kjemper med våpen.",
+      "forklaring": [
+        "I en krig blir mange skadet og drept.",
+        "Hus og byer blir ødelagt.",
+        "Mange må flykte."
+      ],
+      "eksempel": "Krigen varte i fem år.",
+      "se_ogsa": [
+        "fred",
+        "andre-verdenskrig",
+        "flyktning"
+      ]
+    },
+    {
+      "id": "andre-verdenskrig",
+      "ord": "andre verdenskrig",
+      "tema": "historie",
+      "kort": "En stor krig fra 1939 til 1945.",
+      "forklaring": [
+        "Mange land i hele verden var med i krigen.",
+        "Tyskland angrep mange land i Europa.",
+        "Over 60 millioner mennesker døde."
+      ],
+      "eksempel": "Andre verdenskrig sluttet i 1945.",
+      "se_ogsa": [
+        "nazister",
+        "okkupasjon",
+        "krig"
+      ],
+      "bilde": "bilder/hist/ord-verdenskrig.webp"
+    },
+    {
+      "id": "nazister",
+      "ord": "nazister",
+      "tema": "historie",
+      "kort": "Partiet som styrte Tyskland under krigen.",
+      "forklaring": [
+        "Lederen for nazistene var Adolf Hitler.",
+        "Nazistene ville ta over andre land.",
+        "De forfulgte og drepte jøder og mange andre."
+      ],
+      "eksempel": "Nazistene kom til makten i Tyskland i 1933.",
+      "se_ogsa": [
+        "andre-verdenskrig",
+        "okkupasjon"
+      ]
+    },
+    {
+      "id": "okkupasjon",
+      "ord": "okkupasjon",
+      "tema": "historie",
+      "kort": "Når et annet land tar over landet ditt med soldater.",
+      "forklaring": [
+        "9. april 1940 angrep Tyskland Norge.",
+        "Tyske soldater styrte Norge i fem år.",
+        "Kongen og regjeringen flyktet til London."
+      ],
+      "eksempel": "Under okkupasjonen var det lite mat i Norge.",
+      "se_ogsa": [
+        "andre-verdenskrig",
+        "motstandsbevegelse",
+        "frigjoring"
+      ],
+      "bilde": "bilder/hist/ord-okkupasjon.webp"
+    },
+    {
+      "id": "motstandsbevegelse",
+      "ord": "motstandsbevegelse",
+      "tema": "historie",
+      "kort": "Folk som kjemper i hemmelighet mot dem som har tatt over landet.",
+      "forklaring": [
+        "Mange nordmenn kjempet mot tyskerne i hemmelighet.",
+        "De laget hemmelige aviser og hørte på radio fra London.",
+        "Noen sprengte fabrikker og jernbaner."
+      ],
+      "eksempel": "Det var farlig å være med i motstandsbevegelsen.",
+      "se_ogsa": [
+        "okkupasjon",
+        "frigjoring"
+      ],
+      "bilde": "bilder/hist/ord-motstand.webp"
+    },
+    {
+      "id": "frigjoring",
+      "ord": "frigjøring",
+      "tema": "historie",
+      "kort": "Når landet blir fritt igjen.",
+      "forklaring": [
+        "8. mai 1945 var krigen i Norge slutt.",
+        "De tyske soldatene ga seg.",
+        "Folk feiret i gatene med flagg."
+      ],
+      "eksempel": "Vi feirer frigjøringsdagen 8. mai.",
+      "se_ogsa": [
+        "okkupasjon",
+        "fred",
+        "flagg"
+      ],
+      "bilde": "bilder/hist/ord-frigjoring.webp"
+    },
+    {
+      "id": "fred",
+      "ord": "fred",
+      "tema": "historie",
+      "kort": "Når det ikke er krig.",
+      "forklaring": [
+        "Fred betyr at folk kan leve trygt.",
+        "Etter andre verdenskrig ville landene ha fred.",
+        "Nobels fredspris deles ut i Oslo hvert år."
+      ],
+      "eksempel": "Alle ønsker å leve i fred.",
+      "se_ogsa": [
+        "krig",
+        "fn"
+      ],
+      "bilde": "bilder/hist/ord-fred.webp"
+    },
+    {
+      "id": "fn",
+      "ord": "FN",
+      "tema": "historie",
+      "kort": "Forente nasjoner. Nesten alle land i verden er med.",
+      "forklaring": [
+        "FN ble laget i 1945, etter krigen.",
+        "FN jobber for fred og for menneskerettigheter.",
+        "Den første lederen i FN var nordmannen Trygve Lie."
+      ],
+      "eksempel": "Norge er med i FN.",
+      "se_ogsa": [
+        "fred",
+        "krig"
+      ]
+    },
+    {
+      "id": "gjenoppbygging",
+      "ord": "gjenoppbygging",
+      "tema": "historie",
+      "kort": "Å bygge opp igjen det som ble ødelagt.",
+      "forklaring": [
+        "Etter krigen var mange hus og byer ødelagt.",
+        "Alle jobbet hardt for å bygge landet opp igjen.",
+        "Det tok mange år."
+      ],
+      "eksempel": "I Finnmark ble nesten alle hus brent. Gjenoppbyggingen tok lang tid.",
+      "se_ogsa": [
+        "krig",
+        "velferdsstat"
+      ],
+      "bilde": "bilder/hist/ord-gjenoppbygging.webp"
+    },
+    {
+      "id": "olje",
+      "ord": "olje",
+      "tema": "historie",
+      "kort": "En væske under havbunnen som er verdt mye penger.",
+      "forklaring": [
+        "I 1969 fant Norge olje i Nordsjøen.",
+        "Oljen gjorde Norge til et rikt land.",
+        "Pengene settes i et stort fond for framtida."
+      ],
+      "eksempel": "Mange jobber på oljeplattformer i Nordsjøen.",
+      "se_ogsa": [
+        "velferdsstat",
+        "nordsjoen"
+      ],
+      "bilde": "bilder/hist/ord-olje.webp"
+    },
+    {
+      "id": "velferdsstat",
+      "ord": "velferdsstat",
+      "tema": "historie",
+      "kort": "Et land der staten hjelper alle som trenger det.",
+      "forklaring": [
+        "I Norge er skolen gratis.",
+        "Alle kan få hjelp hos lege og på sykehus.",
+        "Du får hjelp hvis du blir syk eller mister jobben."
+      ],
+      "eksempel": "Vi betaler skatt, og pengene går til velferdsstaten.",
+      "se_ogsa": [
+        "skatt",
+        "nav",
+        "olje"
+      ],
+      "bilde": "bilder/hist/ord-velferdsstat.webp"
+    },
+    {
+      "id": "utvandring",
+      "ord": "utvandring",
+      "tema": "historie",
+      "kort": "Når folk flytter fra landet sitt til et annet land.",
+      "forklaring": [
+        "Fra 1825 til 1930 reiste nesten 800 000 nordmenn til Amerika.",
+        "De var fattige og ville ha jobb og jord.",
+        "Bare Irland hadde flere som reiste ut."
+      ],
+      "eksempel": "Utvandringen var størst rundt 1880.",
+      "se_ogsa": [
+        "utvandrer",
+        "amerika",
+        "innvandring"
+      ],
+      "bilde": "bilder/hist/ord-utvandring.webp"
+    },
+    {
+      "id": "utvandrer",
+      "ord": "utvandrer",
+      "tema": "historie",
+      "kort": "En person som flytter fra landet sitt.",
+      "forklaring": [
+        "Utvandrere reiser for å få et bedre liv.",
+        "De norske utvandrerne reiste med skip over Atlanterhavet.",
+        "Mange fikk aldri se Norge igjen."
+      ],
+      "eksempel": "Oldefaren min var utvandrer til Amerika.",
+      "se_ogsa": [
+        "utvandring",
+        "innvandrer"
+      ]
+    },
+    {
+      "id": "amerika",
+      "ord": "Amerika",
+      "tema": "historie",
+      "kort": "Her: USA. Landet mange nordmenn reiste til.",
+      "forklaring": [
+        "Mange kaller USA for Amerika.",
+        "Norske utvandrere bodde mest i Midtvesten, for eksempel i Minnesota.",
+        "Der fikk de jord som de kunne dyrke."
+      ],
+      "eksempel": "I dag har over 4 millioner amerikanere familie fra Norge.",
+      "se_ogsa": [
+        "utvandring",
+        "nord-amerika"
+      ],
+      "bilde": "bilder/hist/ord-amerika.webp"
+    },
+    {
+      "id": "innvandring",
+      "ord": "innvandring",
+      "tema": "historie",
+      "kort": "Når folk flytter til et land fra et annet land.",
+      "forklaring": [
+        "Fra rundt 1970 har mange flyttet til Norge.",
+        "Noen kommer for å jobbe eller studere. Noen kommer på grunn av familie.",
+        "Andre kommer fordi de må flykte."
+      ],
+      "eksempel": "Innvandring har gjort Norge mer mangfoldig.",
+      "se_ogsa": [
+        "innvandrer",
+        "arbeidsinnvandrer",
+        "flyktning"
+      ],
+      "bilde": "bilder/hist/ord-innvandring.webp"
+    },
+    {
+      "id": "innvandrer",
+      "ord": "innvandrer",
+      "tema": "historie",
+      "kort": "En person som har flyttet til et nytt land.",
+      "forklaring": [
+        "En innvandrer er født i et annet land.",
+        "I Norge er omtrent 1 av 6 innvandrere.",
+        "De største gruppene kommer fra Polen, Litauen, Ukraina og Syria."
+      ],
+      "eksempel": "Mange innvandrere lærer norsk på skolen.",
+      "se_ogsa": [
+        "innvandring",
+        "statsborger",
+        "utvandrer"
+      ]
+    },
+    {
+      "id": "arbeidsinnvandrer",
+      "ord": "arbeidsinnvandrer",
+      "tema": "historie",
+      "kort": "En person som flytter til et land for å jobbe.",
+      "forklaring": [
+        "Rundt 1970 trengte Norge flere arbeidere.",
+        "Da kom mange fra Pakistan, Tyrkia og Marokko.",
+        "I dag kommer mange fra Polen og Litauen."
+      ],
+      "eksempel": "Faren hennes kom til Norge som arbeidsinnvandrer i 1971.",
+      "se_ogsa": [
+        "innvandring",
+        "innvandrer"
+      ]
+    },
+    {
+      "id": "flyktning",
+      "ord": "flyktning",
+      "tema": "historie",
+      "kort": "En person som må flykte fra landet sitt.",
+      "forklaring": [
+        "Flyktninger flykter fra krig eller fare.",
+        "De kan ikke reise hjem igjen.",
+        "Under andre verdenskrig flyktet mange nordmenn til Sverige."
+      ],
+      "eksempel": "Mange flyktninger fra Ukraina har kommet til Norge.",
+      "se_ogsa": [
+        "asyl",
+        "krig",
+        "innvandring"
+      ]
+    },
+    {
+      "id": "asyl",
+      "ord": "asyl",
+      "tema": "historie",
+      "kort": "Beskyttelse i et nytt land.",
+      "forklaring": [
+        "En flyktning kan søke om asyl.",
+        "Får du asyl, kan du bli boende i landet.",
+        "Da er du trygg."
+      ],
+      "eksempel": "Familien søkte asyl i Norge.",
+      "se_ogsa": [
+        "flyktning",
+        "statsborger"
+      ]
+    },
+    {
+      "id": "statsborger",
+      "ord": "statsborger",
+      "tema": "historie",
+      "kort": "En person som hører til et land og har pass derfra.",
+      "forklaring": [
+        "En norsk statsborger kan få norsk pass.",
+        "Du kan søke om å bli norsk statsborger etter noen år i Norge.",
+        "Statsborgere over 18 år kan stemme ved stortingsvalg."
+      ],
+      "eksempel": "Hun ble norsk statsborger i fjor.",
+      "se_ogsa": [
+        "innvandrer",
+        "stemmerett"
+      ]
+    },
+    {
+      "id": "samer",
+      "ord": "samer",
+      "tema": "historie",
+      "kort": "Et folk som har bodd i Norge i flere tusen år.",
+      "forklaring": [
+        "Samene bor mest i Nord-Norge, Sverige, Finland og Russland.",
+        "De har sitt eget språk, samisk.",
+        "Før ble samene tvunget til å slutte å snakke samisk."
+      ],
+      "eksempel": "Samenes nasjonaldag er 6. februar.",
+      "se_ogsa": [
+        "urfolk",
+        "minoritet"
+      ],
+      "bilde": "bilder/hist/ord-samer.webp"
+    },
+    {
+      "id": "urfolk",
+      "ord": "urfolk",
+      "tema": "historie",
+      "kort": "Et folk som bodde i et område før landet ble laget.",
+      "forklaring": [
+        "Samene er urfolk i Norge.",
+        "Urfolk har sitt eget språk og sin egen kultur.",
+        "Sametinget er samenes egen folkevalgte forsamling."
+      ],
+      "eksempel": "Det finnes urfolk i mange land i verden.",
+      "se_ogsa": [
+        "samer",
+        "minoritet"
+      ],
+      "bilde": "bilder/hist/ord-samer.webp"
+    },
+    {
+      "id": "minoritet",
+      "ord": "minoritet",
+      "tema": "historie",
+      "kort": "En liten gruppe i et land.",
+      "forklaring": [
+        "En minoritet er en gruppe som er annerledes enn de fleste.",
+        "Gruppen kan ha et annet språk eller en annen religion.",
+        "Jøder, kvener og romani er gamle minoriteter i Norge."
+      ],
+      "eksempel": "Jeg er minoritetsspråklig. Jeg snakker et annet språk hjemme.",
+      "se_ogsa": [
+        "samer",
+        "mangfold"
+      ]
+    },
+    {
+      "id": "mangfold",
+      "ord": "mangfold",
+      "tema": "historie",
+      "kort": "Når det er mange forskjellige folk og kulturer.",
+      "forklaring": [
+        "Mangfold betyr at vi er forskjellige.",
+        "Vi har ulike språk, religioner og matvaner.",
+        "I dag er Norge et mangfoldig land."
+      ],
+      "eksempel": "I klassen vår er det stort mangfold. Vi snakker ti språk.",
+      "se_ogsa": [
+        "innvandring",
+        "minoritet"
+      ],
+      "bilde": "bilder/hist/ord-mangfold.webp"
     }
   ],
   "bilder": [
@@ -4848,6 +6088,216 @@
           "x": 71.7,
           "y": 61.3,
           "id": "indiahavet"
+        }
+      ]
+    },
+    {
+      "id": "vikingreiser",
+      "tittel": "Vikingenes reiser",
+      "tema": "historie",
+      "fil": "bilder/hist/kart-vikingreiser.webp",
+      "bredde": 900,
+      "hoyde": 700,
+      "alt": "Kart over Nord-Atlanteren og Europa. Piler viser hvor vikingene reiste fra Norden.",
+      "punkter": [
+        {
+          "ord": "Norge",
+          "x": 62.7,
+          "y": 49.7,
+          "id": "norge"
+        },
+        {
+          "ord": "Island",
+          "x": 43.4,
+          "y": 45.6,
+          "id": "island"
+        },
+        {
+          "ord": "Grønland",
+          "x": 33.3,
+          "y": 27.2
+        },
+        {
+          "ord": "Amerika",
+          "x": 5.2,
+          "y": 55.1,
+          "id": "nord-amerika"
+        },
+        {
+          "ord": "England",
+          "x": 57.7,
+          "y": 70.1,
+          "id": "storbritannia"
+        },
+        {
+          "ord": "Russland",
+          "x": 83.7,
+          "y": 45,
+          "id": "russland"
+        }
+      ]
+    },
+    {
+      "id": "unionene",
+      "tittel": "Norge og Danmark",
+      "tema": "historie",
+      "fil": "bilder/hist/kart-unionene.webp",
+      "bredde": 800,
+      "hoyde": 800,
+      "alt": "Kart over Norden. Norge og Danmark har samme farge fordi de var i union.",
+      "punkter": [
+        {
+          "ord": "Norge",
+          "x": 28.8,
+          "y": 52.8,
+          "id": "norge"
+        },
+        {
+          "ord": "Danmark",
+          "x": 28,
+          "y": 86,
+          "id": "danmark"
+        },
+        {
+          "ord": "Sverige",
+          "x": 44.6,
+          "y": 50.1,
+          "id": "sverige"
+        },
+        {
+          "ord": "København",
+          "x": 37.9,
+          "y": 88.9
+        },
+        {
+          "ord": "Eidsvoll",
+          "x": 34.1,
+          "y": 64.4,
+          "id": "eidsvoll"
+        }
+      ]
+    },
+    {
+      "id": "krigen-europa",
+      "tittel": "Europa i krigen",
+      "tema": "historie",
+      "fil": "bilder/hist/kart-krigen.webp",
+      "bredde": 800,
+      "hoyde": 800,
+      "alt": "Kart over Europa. Tyskland er mørk rød. Landene Tyskland tok over, er lys røde.",
+      "punkter": [
+        {
+          "ord": "Tyskland",
+          "x": 49.6,
+          "y": 58.6,
+          "id": "tyskland"
+        },
+        {
+          "ord": "Norge",
+          "x": 48.2,
+          "y": 28.4,
+          "id": "norge"
+        },
+        {
+          "ord": "Sverige",
+          "x": 57,
+          "y": 25.5,
+          "id": "sverige"
+        },
+        {
+          "ord": "London",
+          "x": 30.7,
+          "y": 55.2
+        },
+        {
+          "ord": "Polen",
+          "x": 65.6,
+          "y": 55,
+          "id": "polen"
+        },
+        {
+          "ord": "Frankrike",
+          "x": 33.4,
+          "y": 69.5,
+          "id": "frankrike"
+        }
+      ]
+    },
+    {
+      "id": "utvandringen",
+      "tittel": "Reisen til Amerika",
+      "tema": "historie",
+      "fil": "bilder/hist/kart-utvandringen.webp",
+      "bredde": 900,
+      "hoyde": 600,
+      "alt": "Kart over Atlanterhavet. En pil går fra Norge til Amerika.",
+      "punkter": [
+        {
+          "ord": "Norge",
+          "x": 72.1,
+          "y": 24.9,
+          "id": "norge"
+        },
+        {
+          "ord": "Amerika",
+          "x": 10.8,
+          "y": 46.7,
+          "id": "amerika"
+        },
+        {
+          "ord": "Atlanterhavet",
+          "x": 50.9,
+          "y": 69.8,
+          "id": "atlanterhavet"
+        },
+        {
+          "ord": "New York",
+          "x": 24.1,
+          "y": 60.3
+        }
+      ]
+    },
+    {
+      "id": "innvandringen",
+      "tittel": "Folk kommer til Norge",
+      "tema": "historie",
+      "fil": "bilder/hist/kart-innvandringen.webp",
+      "bredde": 900,
+      "hoyde": 750,
+      "alt": "Kart. Piler går fra flere land til Norge.",
+      "punkter": [
+        {
+          "ord": "Norge",
+          "x": 36.3,
+          "y": 14.5,
+          "id": "norge"
+        },
+        {
+          "ord": "Polen",
+          "x": 39.7,
+          "y": 29.2,
+          "id": "polen"
+        },
+        {
+          "ord": "Ukraina",
+          "x": 47.2,
+          "y": 34,
+          "id": "ukraina"
+        },
+        {
+          "ord": "Syria",
+          "x": 53,
+          "y": 51.7
+        },
+        {
+          "ord": "Pakistan",
+          "x": 80.9,
+          "y": 51.1
+        },
+        {
+          "ord": "Somalia",
+          "x": 63.3,
+          "y": 89.5
         }
       ]
     }

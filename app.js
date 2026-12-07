@@ -124,6 +124,8 @@ function visTema(id) {
         <span class="deltekst"><strong>${esc(d.navn)}</strong><small>${esc(d.kort)}</small></span>
         ${d.bilde ? `<img class="delbilde" src="${esc(d.bilde)}" alt="" loading="lazy">` : ''}
       </a></li>`).join('')}</ul>
+      ${(tema.tidslinje || []).length ? `<h2>Tidslinje</h2>
+      <ul class="ordliste">${oppgaveLenke(`#/tidslinje/${esc(id)}`, '📅 Se tidslinja', 'Viktige år i historien, fra først til sist.')}${oppgaveLenke(`#/tidsoppgave/${esc(id)}`, '⏳ Hva skjedde først?', 'Sett hendelsene i riktig rekkefølge.')}</ul>` : ''}
       ${(tema.sammenhenger || []).length ? `<h2>Slik henger det sammen</h2>
       <ul class="sammenhenger">${tema.sammenhenger.map((sh) => `
         <li><a href="#/sammenheng/${esc(id)}/${esc(sh.id)}">
@@ -604,6 +606,73 @@ function visRetning(temaId, delId, nr = 0, liste = null, riktige = 0) {
   }));
 }
 
+// Tidslinje: viktige hendelser (tema.tidslinje: {ar, vis, tekst, ord}), fra først til sist
+function tidsliste(temaId) {
+  const tema = finnTema(temaId);
+  return tema && (tema.tidslinje || []).length ? [...tema.tidslinje].sort((a, b) => a.ar - b.ar) : null;
+}
+
+function visTidslinje(temaId) {
+  const liste = tidsliste(temaId);
+  if (!liste) return visIkkeFunnet();
+  const tema = finnTema(temaId);
+  document.title = `Tidslinje: ${tema.navn} – Forklar meg`;
+  innhold.innerHTML = `
+    <a class="tilbake" href="#/tema/${esc(temaId)}">← ${esc(tema.navn)}</a>
+    <h1>Tidslinje</h1>
+    <p class="hjelp">Det som skjedde først, står øverst. Trykk på en hendelse for å lære ordet.</p>
+    <ol class="tidslinje">${liste.map((h) => {
+      const b = finnBegrep(h.ord);
+      return `<li><span class="aar">${esc(h.vis)}</span>
+        <a class="hendelse" href="#/ord/${esc(h.ord)}">${b && b.bilde ? `<img src="${esc(b.bilde)}" alt="" loading="lazy">` : ''}
+          <span><strong>${esc(h.tekst)}</strong>${b ? `<small>${esc(b.ord)}</small>` : ''}</span></a></li>`;
+    }).join('')}</ol>
+    <p><a class="knapp" href="#/tidsoppgave/${esc(temaId)}">⏳ Test deg selv: hva skjedde først?</a></p>
+  `;
+}
+
+// Oppgave: 5 tilfeldige hendelser. Eleven trykker på den som skjedde først, så den neste osv.
+function visTidsoppgave(temaId) {
+  const alle = tidsliste(temaId);
+  if (!alle) return visIkkeFunnet();
+  const tema = finnTema(temaId);
+  document.title = `Hva skjedde først? – Forklar meg`;
+  const utvalg = stokk(alle).slice(0, 5).sort((a, b) => a.ar - b.ar);
+  const n = utvalg.length;
+  const bilde = (h) => { const b = finnBegrep(h.ord); return b && b.bilde ? `<img src="${esc(b.bilde)}" alt="">` : ''; };
+  innhold.innerHTML = `
+    <a class="tilbake" href="#/tema/${esc(temaId)}">← ${esc(tema.navn)}</a>
+    <h1>Hva skjedde først?</h1>
+    <p class="hjelp">Trykk på hendelsene i riktig rekkefølge. Start med det som skjedde først.</p>
+    <ol class="rekke-svar tid-svar">${utvalg.map((_, i) => `<li data-plass="${i}"><span>${i + 1}</span></li>`).join('')}</ol>
+    <ul class="rekke-valg tid-valg">${stokk(utvalg.map((_, i) => i)).map((i) =>
+      `<li><button type="button" data-i="${i}">${bilde(utvalg[i])}<span>${esc(utvalg[i].tekst)}</span></button></li>`).join('')}</ul>
+    <p class="status" aria-live="polite">Hva skjedde først?</p>
+  `;
+  let neste = 0; let feil = 0;
+  const status = innhold.querySelector('.status');
+  innhold.querySelectorAll('.tid-valg button').forEach((k) => k.addEventListener('click', () => {
+    const i = Number(k.dataset.i);
+    if (i !== neste) {
+      feil++;
+      k.classList.add('feil'); setTimeout(() => k.classList.remove('feil'), 500);
+      status.textContent = 'Nei, det skjedde senere. Prøv en annen.';
+      return;
+    }
+    const h = utvalg[i];
+    const plass = innhold.querySelector(`.tid-svar li[data-plass="${i}"]`);
+    plass.innerHTML = `<span class="aar">${esc(h.vis)}</span>${bilde(h)}<small>${esc(h.tekst)}</small>`;
+    plass.classList.add('riktig');
+    k.parentElement.remove();
+    si(`${h.vis}. ${h.tekst}`);
+    neste++;
+    if (neste === n) {
+      status.innerHTML = `🎉 Riktig rekkefølge!${feil ? '' : ' Ingen feil!'} <button type="button" class="knapp" id="igjen">Nye hendelser</button>`;
+      status.querySelector('#igjen').addEventListener('click', () => { visTidsoppgave(temaId); window.scrollTo(0, 0); });
+    } else status.textContent = `✅ Riktig! Hva skjedde etterpå?`;
+  }));
+}
+
 function si(tekst) {
   if (!('speechSynthesis' in window)) return;
   speechSynthesis.cancel();
@@ -648,6 +717,8 @@ function ruter() {
   else if (deler[0] === 'oppgave' && deler[1]) visOppgave(deler[1], deler[2]);
   else if (deler[0] === 'sammenheng' && deler[1] && deler[2]) visSammenheng(deler[1], deler[2]);
   else if (deler[0] === 'retning' && deler[1] && deler[2]) visRetning(deler[1], deler[2]);
+  else if (deler[0] === 'tidslinje' && deler[1]) visTidslinje(deler[1]);
+  else if (deler[0] === 'tidsoppgave' && deler[1]) visTidsoppgave(deler[1]);
   else if (deler[0] === 'sok') {
     visForside(deler.slice(1).join('/'));
     return; // behold plassen på siden

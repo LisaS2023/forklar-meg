@@ -15,7 +15,7 @@ Alle ord ligger i én fil: [`data/begreper.json`](data/begreper.json).
 |---|---|
 | `id` | Kort navn uten mellomrom og uten æøå. Eksempel: `vitnemal` |
 | `ord` | Ordet slik elevene ser det. Eksempel: `vitnemål` |
-| `tema` | Et av temaene: `kroppen`, `geografi`, `samfunn`, `skole`, `hverdag`, `arbeid` |
+| `tema` | Et av temaene: `kroppen`, `geografi`, `historie`, `samfunn`, `skole`, `hverdag`, `arbeid` |
 | `kort` | Én kort setning. Det viktigste. |
 | `forklaring` | 2–4 korte setninger, hver i egne `" "` |
 | `eksempel` | Én setning der ordet brukes |
@@ -82,3 +82,7 @@ Et tema kan ha et bilde i stedet for ikon. Legg bildet i `bilder/` og skriv for 
 ## Deler og grupper i et tema
 
 Et tema kan deles opp, slik som «Kroppen min». Under temaet i `data/begreper.json` står `"deler"`. Hver del har `navn`, `kort` og enten `ord` (en liste med id-er) eller `grupper` (hver med `navn` og `ord`). En del kan også ha `bilder` (id-er fra `"bilder"`), da vises bildene og oppgavene i den delen. Et ord kan stå i flere grupper. Ord i temaet som ikke står i noen gruppe, vises under «Flere ord».
+
+## Tidslinje
+
+Et tema kan ha `"tidslinje"`: en liste med hendelser `{ "ar": 1814, "vis": "1814", "tekst": "Norge får Grunnloven.", "ord": "grunnloven" }`. `ar` brukes til å sortere, `vis` er det eleven ser. Da får temasiden «Se tidslinja» (`#/tidslinje/<tema>`) og oppgaven «Hva skjedde først?» (`#/tidsoppgave/<tema>`), der eleven setter 5 tilfeldige hendelser i riktig rekkefølge.
